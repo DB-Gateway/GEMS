@@ -1,0 +1,262 @@
+﻿{
+  "action": "Product-Variation",
+  "queryString": "dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025&quantity=1",
+  "locale": "en_PH",
+  "product": {
+    "uuid": "0fc554a17fa529c64cfdce7baf",
+    "id": "EC1V_2025_SL1WP",
+    "productName": "VF MPV 7",
+    "productType": "variant",
+    "brand": null,
+    "price": {
+      "sales": {
+        "value": 1239000,
+        "currency": "PHP",
+        "formatted": "â± 1,239,000",
+        "decimalPrice": "1239000.00"
+      },
+      "list": null,
+      "html": "    <div class=\"price\">\n        \n        <span>\n    \n\n    \n\n    \n    <span class=\"sales\">\n        \n        \n        \n            <span class=\"value\" content=\"1239000.00\"></span>\n        \n        â± 1,239,000\n\n\n    </span>\n</span>\n\n    </div>\n\n\n"
+    },
+    "renderedPrice": "    <div class=\"price\">\n        \n        <span>\n    \n\n    \n\n    \n    <span class=\"sales\">\n        \n        \n        \n            <span class=\"value\" content=\"1239000.00\"></span>\n        \n        â± 1,239,000\n\n\n    </span>\n</span>\n\n    </div>\n\n\n",
+    "images": {
+      "large": [
+        {
+          "alt": "VF MPV 7",
+          "url": "/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI11/1.webp",
+          "index": "0",
+          "title": "VF MPV 7",
+          "absURL": "https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI11/1.webp"
+        },
+        {
+          "alt": "VF MPV 7",
+          "url": "/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI18/1.webp",
+          "index": "1",
+          "title": "VF MPV 7",
+          "absURL": "https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI18/1.webp"
+        },
+        {
+          "alt": "VF MPV 7",
+          "url": "/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI18/2.webp",
+          "index": "2",
+          "title": "VF MPV 7",
+          "absURL": "https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI18/2.webp"
+        }
+      ],
+      "small": []
+    },
+    "selectedQuantity": 1,
+    "minOrderQuantity": 1,
+    "maxOrderQuantity": 10,
+    "variationAttributes": [
+      {
+        "attributeId": "edition",
+        "displayName": "Edition",
+        "id": "edition",
+        "swatchable": false,
+        "displayValue": "VF MPV 7",
+        "values": [
+          {
+            "id": "SL1WP",
+            "description": null,
+            "displayValue": "VF MPV 7",
+            "value": "SL1WP",
+            "selected": true,
+            "selectable": true,
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=&pid=EC1V_2025&quantity=1"
+          },
+          {
+            "id": "SL1VP",
+            "description": null,
+            "displayValue": "Limo Green",
+            "value": "SL1VP",
+            "selected": false,
+            "selectable": true,
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1VP&pid=EC1V_2025&quantity=1"
+          }
+        ],
+        "resetUrl": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=&pid=EC1V_2025&quantity=1"
+      }
+    ],
+    "longDescription": null,
+    "shortDescription": "<div class=\"notice\">\r <div class=\"row\">\r <div class=\"col-4\">\r <p>Max Power</p>\r <h4>130 kW</h4>\r </div>\r <div class=\"col-4\">\r <p>Acceleration</p>\r <h4>0-100 Kmh in 10-11 Sec</h4>\r </div>\r <div class=\"col-4\">\r <p>Range (NEDC)</p>\r <h4>430 Km</h4>\r </div>\r </div>\r <p class=\"notice-note\">Product information may change without prior notice</p>\r </div>",
+    "rating": 5,
+    "promotions": null,
+    "attributes": null,
+    "availability": {
+      "messages": [
+        "In Stock"
+      ],
+      "inStockDate": null
+    },
+    "available": true,
+    "options": [
+      {
+        "id": "CE1",
+        "name": "Exterior Color",
+        "htmlName": "dwopt_EC1V__2025__SL1WP_CE1",
+        "values": [
+          {
+            "id": "CE18",
+            "displayValue": "Infinity Blanc",
+            "price": "â± 0",
+            "priceValue": 0,
+            "SKU": "Standard Colors",
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE18&dwopt_EC1V__2025__SL1WP_CI1=CI11&dwopt_EC1V__2025__SL1WP_battery=RENTAIL&dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1"
+          },
+          {
+            "id": "CE11",
+            "displayValue": "Jet Black",
+            "price": "â± 0",
+            "priceValue": 0,
+            "SKU": "Standard Colors",
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&dwopt_EC1V__2025__SL1WP_CI1=CI11&dwopt_EC1V__2025__SL1WP_battery=RENTAIL&dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1"
+          }
+        ],
+        "selectedValueId": "CE11"
+      },
+      {
+        "id": "CI1",
+        "name": "Interior Color",
+        "htmlName": "dwopt_EC1V__2025__SL1WP_CI1",
+        "values": [
+          {
+            "id": "CI11",
+            "displayValue": "Black",
+            "price": "â± 0",
+            "priceValue": 0,
+            "SKU": "CI11",
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&dwopt_EC1V__2025__SL1WP_CI1=CI11&dwopt_EC1V__2025__SL1WP_battery=RENTAIL&dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1"
+          }
+        ],
+        "selectedValueId": "CI11"
+      },
+      {
+        "id": "battery",
+        "name": "Battery",
+        "htmlName": "dwopt_EC1V__2025__SL1WP_battery",
+        "values": [
+          {
+            "id": "RENTAIL",
+            "displayValue": "Battery Subscription",
+            "price": "â± 0",
+            "priceValue": 0,
+            "SKU": "Battery Subscription",
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&dwopt_EC1V__2025__SL1WP_CI1=CI11&dwopt_EC1V__2025__SL1WP_battery=RENTAIL&dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1"
+          },
+          {
+            "id": "PURCHASE",
+            "displayValue": "Battery Included",
+            "price": "â± 279,000",
+            "priceValue": 279000,
+            "SKU": "Battery Included",
+            "url": "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&dwopt_EC1V__2025__SL1WP_CI1=CI11&dwopt_EC1V__2025__SL1WP_battery=PURCHASE&dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1"
+          }
+        ],
+        "selectedValueId": "RENTAIL"
+      }
+    ],
+    "quantities": [
+      {
+        "value": "1",
+        "selected": true,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1"
+      },
+      {
+        "value": "2",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=2"
+      },
+      {
+        "value": "3",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=3"
+      },
+      {
+        "value": "4",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=4"
+      },
+      {
+        "value": "5",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=5"
+      },
+      {
+        "value": "6",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=6"
+      },
+      {
+        "value": "7",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=7"
+      },
+      {
+        "value": "8",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=8"
+      },
+      {
+        "value": "9",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=9"
+      },
+      {
+        "value": "10",
+        "selected": false,
+        "url": "/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=10"
+      }
+    ],
+    "selectedProductUrl": "/EC1V_2025.html?dwopt_EC1V__2025__SL1WP_CE1=CE11&dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025_SL1WP&quantity=1",
+    "readyToOrder": true,
+    "online": true,
+    "pageTitle": null,
+    "pageDescription": null,
+    "pageKeywords": null,
+    "pageMetaTags": [],
+    "template": null,
+    "attributesHtml": "",
+    "promotionsHtml": "",
+    "optionsHtml": "    \n        \n    \n    <div class=\"product-option\" data-option-id=\"CE1\">\n        \n\n    <div class=\"select-attr\">\n        <div class=\"flex-block\">\n            <div class=\"attr-label\">\n                Exterior Color\n            </div>\n            <div class=\"attr-value\">\n                Jet Black\n            </div>\n        </div>\n        \n        \n            <div class=\"attr-list select-CE1\">\n                \n                    \r\n<div class=\"attr-icon \" data-price=\"â± 0\" data-id=\"CE18\" data-name=\"Infinity Blanc\" data-url=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE18&amp;dwopt_EC1V__2025__SL1WP_CI1=CI11&amp;dwopt_EC1V__2025__SL1WP_battery=RENTAIL&amp;dwvar_EC1V__2025_edition=SL1WP&amp;pid=EC1V_2025_SL1WP&amp;quantity=1\">\r\n    <img alt=\"Infinity Blanc\" src=\"/on/demandware.static/-/Sites-vinfast-catalog/default/dw4aafb94b/images/color/CE1/CE18.jpg\"/>\r\n    \r\n</div>\r\n\n                \n                    \r\n<div class=\"attr-icon active\" data-price=\"â± 0\" data-id=\"CE11\" data-name=\"Jet Black\" data-url=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&amp;dwopt_EC1V__2025__SL1WP_CI1=CI11&amp;dwopt_EC1V__2025__SL1WP_battery=RENTAIL&amp;dwvar_EC1V__2025_edition=SL1WP&amp;pid=EC1V_2025_SL1WP&amp;quantity=1\">\r\n    <img alt=\"Jet Black\" src=\"/on/demandware.static/-/Sites-vinfast-catalog/default/dw24bf7548/images/color/CE1/CE11.jpg\"/>\r\n    \r\n</div>\r\n\n                \n            </div>\n        \n    </div>\n    \n        <div class=\"product-images-mb car-image d-block d-xl-none mt-5\">\n            \n\n    \n        <div class=\"static-image mx-auto w-100\" data-product=\"VFMPV7\">\n            <img data-src-tmp=\"https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/PRODUCT.NAME/CE1/PRODUCT.COLOR.webp\"\n                src=\"https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/default/dwa1ae36cf/images/VFMPV7/CE1/CE11.webp\" class=\"w-100 lazy\" alt=\"VF MPV 7\" />\n        </div>\n    \n\n        </div>\n    \n    \n\n    </div>\n\n    \n    <div class=\"product-option\" data-option-id=\"CI1\">\n        \n\n    <div class=\"select-attr\">\n        <div class=\"flex-block\">\n            <div class=\"attr-label\">\n                Interior color\n            </div>\n            <div class=\"attr-value\">\n                Black\n            </div>\n        </div>\n        \n        \n            <div class=\"attr-list select-CI1\">\n                \n                    \r\n<div class=\"attr-icon active\" data-price=\"â± 0\" data-id=\"CI11\" data-name=\"Black\" data-url=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&amp;dwopt_EC1V__2025__SL1WP_CI1=CI11&amp;dwopt_EC1V__2025__SL1WP_battery=RENTAIL&amp;dwvar_EC1V__2025_edition=SL1WP&amp;pid=EC1V_2025_SL1WP&amp;quantity=1\">\r\n    <img alt=\"Black\" src=\"/on/demandware.static/-/Sites-vinfast-catalog/default/dw3abf588d/images/color/CI1/CI11.jpg\"/>\r\n    \r\n</div>\r\n\n                \n            </div>\n        \n    </div>\n    \n    \n        <div class=\"interior interior-CI1 d-block d-xl-none mt-5\">\n            \n<div class=\"static-image\">\n    \n        \n            <img class=\"lazy\" style=\"width: 100%\" src=\"https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI11/1.webp\" alt=\"VF MPV 7\" />\n        \n    \n</div>\n\n        </div>\n    \n\n    </div>\n\n    \n    <div class=\"product-option\" data-option-id=\"battery\">\n        \n\n    <div class=\"select-other select-battery\">\n        \n            <div class=\"flex-block\">\n                <div class=\"attr-label\">\n                    Battery Service\n                </div>\n                <div class=\"attr-value\">\n                    Battery Subscription\n                </div>\n            </div>    \n        \n        \n            \n            <div class=\"form-check  active \">\n                <input class=\"form-check-input\" type=\"radio\" name=\"battery\" id=\"battery-RENTAIL\" value=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&amp;dwopt_EC1V__2025__SL1WP_CI1=CI11&amp;dwopt_EC1V__2025__SL1WP_battery=RENTAIL&amp;dwvar_EC1V__2025_edition=SL1WP&amp;pid=EC1V_2025_SL1WP&amp;quantity=1\"\n                    data-arr=\"\" data-attr-value=\"RENTAIL\" data-sku=\"Battery Subscription\" checked\n                        />\n                <label class=\"form-check-label\" for=\"battery-RENTAIL\">\n                    Battery Subscription\n                </label>\n            </div>\n        \n            \n            <div class=\"form-check  \">\n                <input class=\"form-check-input\" type=\"radio\" name=\"battery\" id=\"battery-PURCHASE\" value=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwopt_EC1V__2025__SL1WP_CE1=CE11&amp;dwopt_EC1V__2025__SL1WP_CI1=CI11&amp;dwopt_EC1V__2025__SL1WP_battery=PURCHASE&amp;dwvar_EC1V__2025_edition=SL1WP&amp;pid=EC1V_2025_SL1WP&amp;quantity=1\"\n                    data-arr=\"\" data-attr-value=\"PURCHASE\" data-sku=\"Battery Included\" \n                        />\n                <label class=\"form-check-label\" for=\"battery-PURCHASE\">\n                    Battery Included\n                </label>\n            </div>\n        \n    </div>\n\n    </div>\n\n",
+    "pbProductId": "PB_EC1V_2025",
+    "dueToday": {
+      "formatted": null,
+      "value": null
+    },
+    "productMasterId": "EC1V_2025",
+    "offers": [
+      {
+        "UUID": "6c3de12ea086ea0bf9913ff715",
+        "creationDate": "2026-07-27T19:15:30.000Z",
+        "lastModified": "2026-07-27T19:15:30.000Z",
+        "ID": "Promo1st",
+        "active": true,
+        "discountAmount": "[\r\n    {\r\n        \"model\": \"GI10P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"GA12P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"CB10P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"CB12P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"GC15P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"GC12P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"NE33P\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"SL1VP\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"GA1XP\",\r\n        \"withBattery\": \"0\",\r\n        \"withOutBattery\": \"0\"\r\n    },\r\n    {\r\n        \"model\": \"SL1WP\",\r\n        \"withBattery\": \"27200\",\r\n        \"withOutBattery\": \"27200\"\r\n    }\r\n]",
+        "modelsApplicable": "[\"EC1V_2025_SL1WP\"]",
+        "name": "VF MPV 7 Promo-1st 1,000 customers"
+      },
+      {
+        "UUID": "08a366f8a2acfa3d8b92baac42",
+        "creationDate": "2026-09-21T10:52:54.000Z",
+        "lastModified": "2026-09-21T11:04:49.000Z",
+        "ID": "VEBP",
+        "active": true,
+        "isVebp": true,
+        "modelsApplicable": "[\r\n\t\"EA15_2023_GA1XP\",\r\n\t\"EC1V_2025_SL1WP\",\r\n\t\"ESNE9LHHHPGNV1PH\",\r\n\t\"ESNEALHHHTWHR2PH\",\r\n\t\"PE1U_2023_NE33P\",\r\n\t\"ESNE9LHHHPBAU2PH\",\r\n\t\"ESNE9LHHHPWHR1PH\",\r\n\t\"ESNEALHHHTWHRPH\",\r\n\t\"ESNEALHHHTYESPH\",\r\n\t\"EC15_2023_GC15P\",\r\n\t\"ESNEFLHHHTWHR2PH\",\r\n\t\"ESNEFLHHHTREQ2PH\",\r\n\t\"ESNEALHHHTBAUPH\",\r\n\t\"ESNEFLHHHTGNV2PH\",\r\n\t\"ESNE9LHHHPBAU1PH\",\r\n\t\"EC15_2023_GC12P\",\r\n\t\"ESNEALHHHTREQ2PH\",\r\n\t\"ESNEALHHHTGRC2PH\",\r\n\t\"ESNEALHHHTREQPH\",\r\n\t\"ESNE9LHHHPREQ1PH\",\r\n\t\"ESNE9LHHHPWHR2PH\",\r\n\t\"ESNE9LHHHPGNV2PH\",\r\n\t\"ESNEFLHHHTBAU2PH\",\r\n\t\"ESNE9LHHHPREQ2PH\",\r\n\t\"ESNEFLHHHTBAUPH\",\r\n\t\"EI13_2024_GI10P\",\r\n\t\"EC1V_2025_SL1VP\",\r\n\t\"EA15_2023_GA12P\",\r\n\t\"EB15_2023_CB12P\",\r\n\t\"EB15_2023_CB10P\",\r\n\t\"ESNEFLHHHTREQPH\",\r\n\t\"ESNEALHHHTGRCPH\",\r\n\t\"ESNEALHHHTYES2PH\",\r\n\t\"ESNEALHHHTBAU2PH\",\r\n\t\"ESNEFLHHHTWHRPH\",\r\n\t\"ESNEFLHHHTGNVPH\"\r\n]",
+        "name": "Vingroup Employee Benefits Program"
+      }
+    ],
+    "isBookable": true,
+    "variantionHtml": "    \n    \n        \n            <div class=\"attribute attribute-edition\">\n                <label class=\"edition\" for=\"edition\">Trim</label>\n                \n                    \n                        <div class=\"form-check active\">\n                            <input class=\"form-check-input\" type=\"radio\" name=\"edition\"\n                                id=\"edition-SL1WP\" value=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=&amp;pid=EC1V_2025&amp;quantity=1\"\n                                data-attr-value=\"SL1WP\" \n                                checked />\n                            <label class=\"form-check-label w-100\" for=\"edition-SL1WP\">\n                                VF MPV 7\n                            </label>\n                        </div>\n                    \n                \n                    \n                        <div class=\"form-check \">\n                            <input class=\"form-check-input\" type=\"radio\" name=\"edition\"\n                                id=\"edition-SL1VP\" value=\"https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1VP&amp;pid=EC1V_2025&amp;quantity=1\"\n                                data-attr-value=\"SL1VP\" \n                                 />\n                            <label class=\"form-check-label w-100\" for=\"edition-SL1VP\">\n                                Limo Green\n                            </label>\n                        </div>\n                    \n                \n            </div>\n        \n    \n",
+    "imageHtml": "    \n        <div class=\"static-image mx-auto w-100\" data-product=\"VFMPV7\">\n            <img data-src-tmp=\"https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/PRODUCT.NAME/CE1/PRODUCT.COLOR.webp\"\n                src=\"https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/default/dwa1ae36cf/images/VFMPV7/CE1/CE11.webp\" class=\"w-100 lazy\" alt=\"VF MPV 7\" />\n        </div>\n    \n",
+    "interiorHtml": "<div class=\"static-image\">\n    \n        \n            <img class=\"lazy\" style=\"width: 100%\" src=\"https://shop.vinfastauto.ph/on/demandware.static/-/Sites-vinfast-ph-catalog/en_PH/v1791965914691/images/VFMPV7/CI1/CI11/1.webp\" alt=\"VF MPV 7\" />\n        \n    \n</div>\n",
+    "isReferralKOL": false
+  },
+  "resources": {
+    "info_selectforstock": "Select Styles for Availability",
+    "assistiveSelectedText": "selected"
+  },
+  "isActiveReducingPrice": false,
+  "reducingPriceLabel": "<p>(Price after a discount of â± 5,600)</p>"
+}

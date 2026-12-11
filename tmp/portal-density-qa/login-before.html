@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gateway Property internal systems portal.">
+<meta name="theme-color" content="#0B0F1A">
+<title>Gateway Property | Sign in</title>
+<link rel="icon" type="image/png" href="http://127.0.0.1:8004/images/G-logo-no-bg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="file:///C:/xampp/htdocs/JR-files/GETMS - Module/tmp/portal-density-qa/before-assets/app-DjIiWYUF.css" /><link rel="modulepreload" as="script" href="http://127.0.0.1:8004/build/assets/app-Ba2HP8nT.js" /><link rel="stylesheet" href="file:///C:/xampp/htdocs/JR-files/GETMS - Module/tmp/portal-density-qa/before-assets/app-DjIiWYUF.css" /><script type="module" src="http://127.0.0.1:8004/build/assets/app-Ba2HP8nT.js"></script></head>
+<body class="login-view login-view--locked">
+    <div class="login-backdrop" aria-hidden="true">
+        <span class="login-beam login-beam--one"></span>
+        <span class="login-beam login-beam--two"></span>
+        <span class="login-beam login-beam--three"></span>
+        <span class="login-beam login-beam--four"></span>
+        <span class="login-beam login-beam--five"></span>
+        <span class="login-beam login-beam--six"></span>
+    </div>
+
+    <main class="login-main">
+        <section class="login-card" aria-labelledby="login-heading">
+            <header class="login-header">
+                <span class="login-logo" aria-hidden="true">
+                    <img src="http://127.0.0.1:8004/images/no-bg-gateway-logo.png" alt="">
+                </span>
+                <p class="login-kicker" id="login-heading">GATEWAY PROPERTY</p>
+                <p class="login-intro">Sign in to your account</p>
+            </header>
+
+            
+            <form class="login-form" method="POST" action="http://127.0.0.1:8004/login">
+                <input type="hidden" name="_token" value="" autocomplete="off">                <div class="login-field">
+                    <label class="sr-only" for="identifier">Username or email</label>
+                    <div class="login-input-shell">
+                        <svg class="login-field-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        <input id="identifier" name="identifier" type="text" value="" placeholder="Enter username" autocomplete="username" maxlength="255" required autofocus
+                            >
+                    </div>
+                </div>
+                <div class="login-field">
+                    <label class="sr-only" for="password">Password</label>
+                    <div class="login-input-shell">
+                        <svg class="login-field-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+                        <input id="password" name="password" type="password" placeholder="••••••••" autocomplete="current-password" required
+                            >
+                        <button class="login-password-toggle" type="button" aria-label="Show password" aria-controls="password" aria-pressed="false">
+                            <svg class="login-eye-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                            <svg class="login-eye-closed" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 3 18 18"></path><path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"></path><path d="M9.4 5.4A10.7 10.7 0 0 1 12 5c6.5 0 10 7 10 7a17.8 17.8 0 0 1-2 2.8"></path><path d="M6.6 6.6C3.6 8.3 2 12 2 12s3.5 7 10 7a9.8 9.8 0 0 0 4.4-1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="login-form-options">
+                    <label class="login-remember" for="remember">
+                        <input id="remember" name="remember" type="checkbox" value="1">
+                        <span>Remember me</span>
+                    </label>
+                    <span class="login-password-help">Forgot your password?</span>
+                </div>
+
+                <button class="login-submit" type="submit">Log in</button>
+            </form>
+
+            <p class="login-copyright">&copy; 2026 Gateway Motors. All Rights Reserved.</p>
+        </section>
+    </main>
+
+    <script>
+        (() => {
+            const password = document.getElementById('password');
+            const toggle = document.querySelector('.login-password-toggle');
+            if (!password || !toggle) return;
+
+            toggle.addEventListener('click', () => {
+                const reveal = password.type === 'password';
+                password.type = reveal ? 'text' : 'password';
+                toggle.classList.toggle('is-visible', reveal);
+                toggle.setAttribute('aria-pressed', String(reveal));
+                toggle.setAttribute('aria-label', reveal ? 'Hide password' : 'Show password');
+                password.focus({ preventScroll: true });
+            });
+        })();
+    </script>
+</body>
+</html>

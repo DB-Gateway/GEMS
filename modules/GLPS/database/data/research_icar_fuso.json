@@ -1,0 +1,176 @@
+{
+  "checked_at": "2026-10-21",
+  "models": [
+    {
+      "brand": "ICAR",
+      "name": "iCAR V23",
+      "colors": [
+        "Orange",
+        "White",
+        "Silver",
+        "Black",
+        "Gray",
+        "Green"
+      ],
+      "sources": [
+        "https://www.icaurglobal.com/ph/iCAURV23/"
+      ],
+      "notes": "Official Philippine model page explicitly names all six exterior colors. Its two BEV specification columns do not publish variant names, so no trim names are inferred. Colors are shown at model level, not per variant. The official Philippine brand name is iCAUR; this application retains its existing ICAR/iCAR preset."
+    },
+    {
+      "brand": "ICAR",
+      "name": "iCAR V27",
+      "colors": [
+        "Desert Bronze",
+        "Moonstone White",
+        "Deep Emerald Green",
+        "Obsidian Black",
+        "Glacier Silver",
+        "Auric Gold Yellow",
+        "Basalt Grey"
+      ],
+      "sources": [
+        "https://www.icaurglobal.com/ph/iCAURV27/"
+      ],
+      "notes": "Official Philippine model page names these three variants and seven exterior colors. Colors are shown at model level, not mapped to individual trims. The page states that configuration is subject to actual local-market models. Official published variants: Classic, Premium, Flagship. The official Philippine brand name is iCAUR; this application retains its existing ICAR/iCAR preset."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO eCanter",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/ecanter/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter FE71",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-fe71/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter FE73",
+      "colors": [
+        "White"
+      ],
+      "sources": [
+        "https://fuso.com.ph/model/canter-fe73/",
+        "https://fuso.com.ph/fuso-fuel-eco-run-challenge-trucks/"
+      ],
+      "notes": "White is explicitly documented on an official Philippine 2023 event vehicle; no complete or exclusive current paint list is published"
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter FE84",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-fe84/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter FE85",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-fe85/"
+      ],
+      "notes": "No complete current paint list is published; a White FE85-S is documented in the official Philippine 2023 eco-run article Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter FE85-S 3.0L M/T",
+      "colors": [
+        "White"
+      ],
+      "sources": [
+        "https://fuso.com.ph/fuso-fuel-eco-run-challenge-trucks/",
+        "https://fuso.com.ph/model/canter-fe85/"
+      ],
+      "notes": "White is explicitly documented on the official Philippine 2023 eco-run FE85-S 3.0L M/T event vehicle. This is a historical published fleet color, not a complete or exclusive current paint catalog; confirm actual cab/body color and availability with the dealer."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter FG83 4x4",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-fg83-light-truck/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO FI 1217R",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/fi-1217r/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO FJ 1823R",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/fj-1823r/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO FJ 2828C",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/fj-2828c/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO FJ 2828R",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/fj-2828r/"
+      ],
+      "notes": "Not published in official Philippine product specifications Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter Commute",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-commute-modern-puv/"
+      ],
+      "notes": "Not published in official Philippine product specifications; bodywork may be separately specified Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter Express",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-express-class-iii-puv/"
+      ],
+      "notes": "Not published in official Philippine product specifications; bodywork may be separately specified Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    },
+    {
+      "brand": "FUSO",
+      "name": "FUSO Canter Cruise",
+      "colors": [],
+      "sources": [
+        "https://fuso.com.ph/model/canter-cruise-minibus/"
+      ],
+      "notes": "Not published in official Philippine product specifications; bodywork may be separately specified Confirm actual cab/body color with the dealer; no color inferred from photographs."
+    }
+  ],
+  "research_notes": {
+    "ICAR": "The existing application preset remains ICAR / iCAR. The manufacturer's Philippine site uses the export brand name iCAUR. Do not silently create a second application brand. The current official Philippine model lineup is V23 and V27; do not import a China-market 03 model or overseas variants as verified Philippine specifications.",
+    "FUSO": "All 13 models below are currently listed by Sojitz Fuso Philippines. The official model pages do not publish an exterior-color selection list. Representative white product photographs do not establish a complete paint catalog. Empty colors means confirm the actual cab/body color with the dealer; it must not be replaced by invented paint names or an assumed single-color restriction.",
+    "FUSO_historical": "FJ 2528R has a White 2023 event-vehicle reference, but the current official catalog uses FJ 2828R. The official December 2025 F-resh Van/F-Lift announcement explicitly calls FJ2528R 'now FJ2828R'. Older Rosa and Super Great brochures remain accessible but are absent from the current main product listing; do not present them as verified current offerings.",
+    "FUSO_historical_source": "https://fuso.com.ph/fuso-philippines-and-centro-manufacturing-corporation-launches-the-new-f-resh-van-and-f-lift-for-the-canter-series/"
+  }
+}

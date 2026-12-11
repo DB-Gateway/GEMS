@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gateway Property internal systems portal.">
+<meta name="theme-color" content="#0B0F1A">
+<title>Gateway Property | Manage portal user</title>
+<link rel="icon" type="image/png" href="http://127.0.0.1:8004/images/G-logo-no-bg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="http://127.0.0.1:8004/build/assets/app-DuIcWF47.css" /><link rel="modulepreload" as="script" href="http://127.0.0.1:8004/build/assets/app-DaBYFETP.js" /><link rel="stylesheet" href="http://127.0.0.1:8004/build/assets/app-DuIcWF47.css" /><script type="module" src="http://127.0.0.1:8004/build/assets/app-DaBYFETP.js"></script></head>
+<body class="management-body">
+        <div class="portal-shell">
+        <header class="topbar"><div class="topbar__inner"><a class="brand" href="http://127.0.0.1:8004" aria-label="Gateway Property">
+    <span class="brand__copy">
+        <span class="gateway-wordmark" aria-hidden="true">
+    <span class="gateway-wordmark__art">
+        <span class="gateway-wordmark__reveal">
+            <img class="gateway-wordmark__image" src="http://127.0.0.1:8004/images/gateway-wordmark-with-trademark.svg" alt="" width="455" height="114">
+        </span>
+        <span class="gateway-wordmark__cursor"></span>
+    </span>
+    <span class="gateway-wordmark__property">
+        <span class="gateway-wordmark__property-letters"><span class="gateway-wordmark__property-letter">P</span><span class="gateway-wordmark__property-letter">R</span><span class="gateway-wordmark__property-letter">O</span><span class="gateway-wordmark__property-letter">P</span><span class="gateway-wordmark__property-letter">E</span><span class="gateway-wordmark__property-letter">R</span><span class="gateway-wordmark__property-letter">T</span><span class="gateway-wordmark__property-letter">Y</span></span>
+        <span class="gateway-wordmark__property-cursor"></span>
+    </span>
+</span>
+    </span>
+</a>
+ <details class="profile" data-profile-dropdown>
+    <summary class="profile__trigger" aria-label="Account options for Alex Morgan">
+        <span class="profile__avatar" aria-hidden="true">AM</span>
+        <span class="profile__copy">
+            <span class="profile__role">ADMINISTRATOR</span>
+            <strong>Alex Morgan</strong>
+        </span>
+        <svg class="profile__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </summary>
+    <div class="profile__dropdown">
+        <div class="profile__context">
+            <strong>Alex Morgan</strong>
+            <span class="profile__source">Gateway Property account</span>
+                    </div>
+        <nav class="profile__actions" aria-label="Account options">
+                            <a href="http://127.0.0.1:8004/admin/users">User Management</a>
+                        <a href="http://127.0.0.1:8004/login?switch=1">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16m-4-4 4 4-4 4M20 17H4m4-4-4 4 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Switch account
+            </a>
+            <form method="POST" action="http://127.0.0.1:8004/logout">
+                <input type="hidden" name="_token" value="" autocomplete="off">                <button type="submit">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 4H5v16h5m4-12 4 4-4 4m-5-4h11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Sign out
+                </button>
+            </form>
+        </nav>
+    </div>
+</details>
+</div></header>
+        <main class="management-main management-workspace">
+            <nav class="management-breadcrumb" aria-label="Breadcrumb"><a href="http://127.0.0.1:8004/admin/users">User Management</a><span aria-hidden="true">/</span><span>Account details</span></nav>
+            <div class="management-hero management-user-hero">
+                <div class="management-user-heading">
+                    <span class="management-detail-avatar" aria-hidden="true">MR</span>
+                    <div class="management-hero-copy">
+                        <span class="section-kicker">Portal user #106</span>
+                        <h1>Morgan Ramos</h1>
+                        <p>Gateway.Morgan.Ramos <span aria-hidden="true">&middot;</span> morgan.ramos@example.test</p>
+                        <div class="management-heading-badges">
+                            <span class="management-role-badge">GM</span>
+                            <span class="management-status management-status--active">Active</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="management-access-overview">
+                    <strong>2 <span>/ 5</span></strong>
+                    <span>Eligible systems assigned</span>
+                    <div class="management-access-track" aria-hidden="true"><span style="width: 40%"></span></div>
+                    <small>Based on the current portal role</small>
+                </div>
+            </div>
+                        
+            <div class="management-account-grid">
+                <section class="management-panel management-account-panel" aria-labelledby="account-details-heading">
+                    <div class="management-section-heading">
+                        <span class="management-section-number" aria-hidden="true">01</span>
+                        <div><h2 id="account-details-heading">Account details</h2><p class="management-muted">Manage identity, portal role, and account status.</p></div>
+                    </div>
+                                            <div class="management-scope"><span>Assigned scope</span><strong>Visayas / Cebu North / Gateway Property Main Branch</strong></div>
+                                        <form method="POST" action="http://127.0.0.1:8004/admin/users/106" class="management-form" data-admin-confirm="Update Morgan Ramos">
+                        <input type="hidden" name="_token" value="" autocomplete="off"> <input type="hidden" name="_method" value="PUT">                        <input type="hidden" name="version" value="visual-fixture-only">
+                        <div class="management-field-grid">
+    <label>Full name<input name="name" required maxlength="255" value="Morgan Ramos" autocomplete="off"></label>
+    <label>Username<input name="username" required maxlength="255" pattern="[A-Za-z0-9._-]+" value="Gateway.Morgan.Ramos" autocomplete="off"></label>
+    <label>Email<input type="email" name="email" required maxlength="255" value="morgan.ramos@example.test" autocomplete="off"></label>
+    <label>Portal role<select name="user_type" required>
+        <option value="ADMIN" >ADMINISTRATOR</option><option value="ITMANAGER" >ITMANAGER</option><option value="ITDIVISIONHEAD" >ITDIVISIONHEAD</option><option value="GM" selected>GM</option><option value="GRM" >GRM</option><option value="BOM" >BOM</option><option value="PM MANAGER" >PM MANAGER</option><option value="DIAL-A" >DIAL-A</option><option value="CE SERVICE" >CE SERVICE</option><option value="JOB CONTROLLER" >JOB CONTROLLER</option><option value="SALES MANAGER" >SALES MANAGER</option><option value="WORKSHOP SUP" >WORKSHOP SUP</option><option value="ASM" >ASM (AFTERSALES MANAGER)</option><option value="PARTS SUPERVISOR" >PARTS SUPERVISOR</option><option value="5S USERS" >5S USERS</option><option value="DEPT SUPPORT" >DEPT SUPPORT</option><option value="DEALER" >DEALER</option><option value="LTO SUPERVISOR" >LTO SUPERVISOR</option><option value="LTO STAFF" >LTO STAFF</option><option value="LTO ADMIN" >LTO ADMIN</option><option value="TECHNICIAN USERS" >TECHNICIAN USERS</option><option value="PICKUP PERSONNEL" >PICKUP PERSONNEL</option><option value="SECURITY OIC" >SECURITY OIC</option><option value="SECURITY GUARD" >SECURITY GUARD</option><option value="USER" >USER</option>    </select></label>
+    <label>Status<select name="is_active" required><option value="1" selected>Active</option><option value="0" >Inactive</option></select></label>
+</div>
+                        <div class="management-form-footer"><p class="management-muted">Role changes take effect immediately after saving.</p><button type="submit" class="management-button">Confirm update user</button></div>
+                    </form>
+                </section>
+
+                <section class="management-panel management-security-panel" aria-labelledby="password-security-heading">
+                    <div class="management-section-heading">
+                        <span class="management-section-number" aria-hidden="true">02</span>
+                        <div><h2 id="password-security-heading">Password &amp; security</h2><p class="management-muted">Change user password with administrator confirmation.</p></div>
+                    </div>
+                    <div class="management-security-note">
+                        <span class="management-security-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+                        <div>
+                            <strong>Password change required</strong>
+                            <p>This user must change their temporary password on their next sign in.</p>
+                        </div>
+                    </div>
+                    <form method="POST" action="http://127.0.0.1:8004/admin/users/106/password" class="management-form" data-admin-confirm="Change the password for Morgan Ramos">
+                        <input type="hidden" name="_token" value="" autocomplete="off">                        <input type="hidden" name="version" value="visual-fixture-only">
+                        <div class="management-field-grid">
+    <label>New temporary password<input type="password" name="password" required minlength="12" maxlength="72" autocomplete="new-password" placeholder="At least 12 characters"></label>
+    <label>Confirm password<input type="password" name="password_confirmation" required minlength="12" maxlength="72" autocomplete="new-password"></label>
+</div>
+<div class="management-actions">
+    <button type="button" class="management-button management-button--secondary" data-password-generator>Generate password</button>
+    <label class="management-checkbox-label"><input type="checkbox" data-show-passwords> Show password</label>
+</div>
+<p class="management-muted" data-generated-password-note role="status" hidden>A secure temporary password has been filled in both fields. Select Show password to copy it for the user before saving.</p>
+                        <div class="management-form-footer"><p class="management-muted">Confirm this change with your administrator password.</p><button type="submit" class="management-button">Confirm password change</button></div>
+                    </form>
+                </section>
+            </div>
+
+            <section class="management-panel management-access-panel" aria-labelledby="module-assignments-heading">
+                <div class="management-panel-heading">
+                    <div class="management-section-heading">
+                        <span class="management-section-number" aria-hidden="true">03</span>
+                        <div><h2 id="module-assignments-heading">Module account assignments</h2><p class="management-muted">Choose an existing account for each system this user can access.</p></div>
+                    </div>
+                    <span class="management-count-badge">6 web systems</span>
+                </div>
+                <div class="management-module-grid">
+                                                                    <article class="management-module-card management-module-card--assigned" aria-labelledby="module-title-pms">
+                            <div class="management-module-card-top">
+                                <span class="management-module-icon management-module-icon--emerald" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none">
+        <path d="M5 27h22M8 27V12l8-4v19m0 0V5l9 4v18M11 16h2m-2 4h2m6-9h2m-2 4h2m-2 4h2m-10 5h2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</span>
+                                <span class="management-assignment-state management-assignment-state--assigned">Assigned</span>
+                            </div>
+                            <div class="management-module-title"><h3 id="module-title-pms">Property Management System</h3><p>Property operations system</p></div>
+                            <div class="management-assigned-account">
+                                <span>Current assignment</span>
+                                <strong>Morgan Ramos</strong>
+                                <small>#40 <span aria-hidden="true">&middot;</span> GM</small>                                <small>Visayas Region</small>                            </div>
+                                                                                                                                <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections" class="management-form management-module-form" data-admin-confirm="Assign Property Management System to Morgan Ramos">
+                                        <input type="hidden" name="_token" value="" autocomplete="off">                                        <input type="hidden" name="version" value="visual-fixture-only"><input type="hidden" name="source" value="pms">
+                                        <label for="module-account-pms">Module account</label>
+                                        <select id="module-account-pms" name="native_user_id" required>
+                                            <option value="">Select an existing module account</option>
+                                                                                            <option value="40" selected>Morgan Ramos &middot; morgan.ramos@module.example.test &middot; GM &middot; #40 &middot; Visayas Region</option>
+                                                                                            <option value="41" >Alex Morgan &middot; alex.morgan@module.example.test &middot; ADMIN &middot; #41</option>
+                                                                                    </select>
+                                        <button type="submit" class="management-button management-button--secondary">Update assignment</button>
+                                    </form>
+                                                                                                                        <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections/pms" class="management-form management-module-remove" data-admin-confirm="Remove Property Management System from Morgan Ramos" data-admin-confirm-danger>
+                                    <input type="hidden" name="_token" value="" autocomplete="off"> <input type="hidden" name="_method" value="DELETE"><input type="hidden" name="version" value="visual-fixture-only">
+                                    <button type="submit" class="management-text-button">Remove assignment</button>
+                                </form>
+                                                    </article>
+                                                                    <article class="management-module-card management-module-card--review" aria-labelledby="module-title-nvpdi">
+                            <div class="management-module-card-top">
+                                <span class="management-module-icon management-module-icon--blue" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none">
+        <path d="m7 20 2.2-7.1a3 3 0 0 1 2.9-2.1h7.8a3 3 0 0 1 2.9 2.1L25 20m-18 0h18v5H7v-5Zm2.5 5v2m13-2v2M10 20h.1M22 20h.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</span>
+                                <span class="management-assignment-state management-assignment-state--review">Needs review</span>
+                            </div>
+                            <div class="management-module-title"><h3 id="module-title-nvpdi">New Vehicle Pre-Delivery Inspection</h3><p>Vehicle Inspection System</p></div>
+                            <div class="management-assigned-account">
+                                <span>Current assignment</span>
+                                <strong>Account #50</strong>
+                                <small>#50 <span aria-hidden="true">&middot;</span> GRM</small>                                                            </div>
+                                                            <p class="management-module-hint">The saved account is unavailable or its role has changed. Select an eligible account to restore this assignment.</p>                                                                    <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections" class="management-form management-module-form" data-admin-confirm="Assign New Vehicle Pre-Delivery Inspection to Morgan Ramos">
+                                        <input type="hidden" name="_token" value="" autocomplete="off">                                        <input type="hidden" name="version" value="visual-fixture-only"><input type="hidden" name="source" value="nvpdi">
+                                        <label for="module-account-nvpdi">Module account</label>
+                                        <select id="module-account-nvpdi" name="native_user_id" required>
+                                            <option value="">Select an existing module account</option>
+                                                                                            <option value="51" >Morgan Ramos &middot; morgan.ramos@module.example.test &middot; GM &middot; #51 &middot; Cebu Vehicle Processing Center</option>
+                                                                                    </select>
+                                        <button type="submit" class="management-button management-button--secondary">Update assignment</button>
+                                    </form>
+                                                                                                                        <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections/nvpdi" class="management-form management-module-remove" data-admin-confirm="Remove New Vehicle Pre-Delivery Inspection from Morgan Ramos" data-admin-confirm-danger>
+                                    <input type="hidden" name="_token" value="" autocomplete="off"> <input type="hidden" name="_method" value="DELETE"><input type="hidden" name="version" value="visual-fixture-only">
+                                    <button type="submit" class="management-text-button">Remove assignment</button>
+                                </form>
+                                                    </article>
+                                                                    <article class="management-module-card management-module-card--unassigned" aria-labelledby="module-title-gac">
+                            <div class="management-module-card-top">
+                                <span class="management-module-icon management-module-icon--rose" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none">
+        <path d="M16 16a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm-9 10a9 9 0 0 1 18 0M7.5 10a3.5 3.5 0 0 0 0 7m-1.7 2.2A6 6 0 0 0 3 24.3M24.5 10a3.5 3.5 0 0 1 0 7m1.7 2.2a6 6 0 0 1 2.8 5.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</span>
+                                <span class="management-assignment-state management-assignment-state--unassigned">Not assigned</span>
+                            </div>
+                            <div class="management-module-title"><h3 id="module-title-gac">Gateway Audit Compliance</h3><p>DOS &amp; 5S Checklist System</p></div>
+                            <div class="management-assigned-account">
+                                <span>Current assignment</span>
+                                <strong>No account assigned</strong>
+                                                                                            </div>
+                                                                                                                                <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections" class="management-form management-module-form" data-admin-confirm="Assign Gateway Audit Compliance to Morgan Ramos">
+                                        <input type="hidden" name="_token" value="" autocomplete="off">                                        <input type="hidden" name="version" value="visual-fixture-only"><input type="hidden" name="source" value="gac">
+                                        <label for="module-account-gac">Module account</label>
+                                        <select id="module-account-gac" name="native_user_id" required>
+                                            <option value="">Select an existing module account</option>
+                                                                                            <option value="61" >Morgan Ramos &middot; morgan.ramos@module.example.test &middot; GM &middot; #61 &middot; Cebu North</option>
+                                                                                    </select>
+                                        <button type="submit" class="management-button management-button--secondary">Confirm assignment</button>
+                                    </form>
+                                                                                                                </article>
+                                                                    <article class="management-module-card management-module-card--restricted" aria-labelledby="module-title-it-asset">
+                            <div class="management-module-card-top">
+                                <span class="management-module-icon management-module-icon--amber" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none">
+        <rect x="5" y="6" width="22" height="16" rx="2" stroke="currentColor" stroke-width="2.2"/>
+        <path d="M12 27h8m-4-5v5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>
+</span>
+                                <span class="management-assignment-state management-assignment-state--restricted">Role restricted</span>
+                            </div>
+                            <div class="management-module-title"><h3 id="module-title-it-asset">Information Technology Inventory Assets </h3><p>IT Management System</p></div>
+                            <div class="management-assigned-account">
+                                <span>Current assignment</span>
+                                <strong>Account #71</strong>
+                                <small>#71 <span aria-hidden="true">&middot;</span> TECHNICIAN USERS</small>                                                            </div>
+                                                            <p class="management-module-hint">This user's portal role does not allow access to this system. Update their portal role first to enable assignments.</p>
+                                                                                        <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections/it-asset" class="management-form management-module-remove" data-admin-confirm="Remove Information Technology Inventory Assets  from Morgan Ramos" data-admin-confirm-danger>
+                                    <input type="hidden" name="_token" value="" autocomplete="off"> <input type="hidden" name="_method" value="DELETE"><input type="hidden" name="version" value="visual-fixture-only">
+                                    <button type="submit" class="management-text-button">Remove assignment</button>
+                                </form>
+                                                    </article>
+                                                                    <article class="management-module-card management-module-card--unassigned" aria-labelledby="module-title-dealer-concern">
+                            <div class="management-module-card-top">
+                                <span class="management-module-icon management-module-icon--rose" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none">
+        <path d="M16 16a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm-9 10a9 9 0 0 1 18 0M7.5 10a3.5 3.5 0 0 0 0 7m-1.7 2.2A6 6 0 0 0 3 24.3M24.5 10a3.5 3.5 0 0 1 0 7m1.7 2.2a6 6 0 0 1 2.8 5.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</span>
+                                <span class="management-assignment-state management-assignment-state--unassigned">Not assigned</span>
+                            </div>
+                            <div class="management-module-title"><h3 id="module-title-dealer-concern">Dealer Concern</h3><p>Dealer support &amp; concerns</p></div>
+                            <div class="management-assigned-account">
+                                <span>Current assignment</span>
+                                <strong>No account assigned</strong>
+                                                                                            </div>
+                                                                                                                                <p class="management-module-hint">No eligible accounts are available. Create or activate an account in this module, then read this user again.</p>
+                                                                                                                </article>
+                                                                    <article class="management-module-card management-module-card--assigned" aria-labelledby="module-title-glps">
+                            <div class="management-module-card-top">
+                                <span class="management-module-icon management-module-icon--blue" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none">
+        <path d="m7 20 2.2-7.1a3 3 0 0 1 2.9-2.1h7.8a3 3 0 0 1 2.9 2.1L25 20m-18 0h18v5H7v-5Zm2.5 5v2m13-2v2M10 20h.1M22 20h.1" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</span>
+                                <span class="management-assignment-state management-assignment-state--assigned">Assigned</span>
+                            </div>
+                            <div class="management-module-title"><h3 id="module-title-glps">Gateway LTO Processing System</h3><p>Vehicle registration &amp; payment requests</p></div>
+                            <div class="management-assigned-account">
+                                <span>Current assignment</span>
+                                <strong>Morgan Ramos</strong>
+                                <small>#81 <span aria-hidden="true">&middot;</span> GM</small>                                <small>Visayas / Gateway Motors / Cebu North</small>                            </div>
+                                                                                                                                <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections" class="management-form management-module-form" data-admin-confirm="Assign Gateway LTO Processing System to Morgan Ramos">
+                                        <input type="hidden" name="_token" value="" autocomplete="off">                                        <input type="hidden" name="version" value="visual-fixture-only"><input type="hidden" name="source" value="glps">
+                                        <label for="module-account-glps">Module account</label>
+                                        <select id="module-account-glps" name="native_user_id" required>
+                                            <option value="">Select an existing module account</option>
+                                                                                            <option value="81" selected>Morgan Ramos &middot; morgan.ramos@module.example.test &middot; GM &middot; #81 &middot; Visayas / Gateway Motors / Cebu North</option>
+                                                                                    </select>
+                                        <button type="submit" class="management-button management-button--secondary">Update assignment</button>
+                                    </form>
+                                                                                                                        <form method="POST" action="http://127.0.0.1:8004/admin/users/106/connections/glps" class="management-form management-module-remove" data-admin-confirm="Remove Gateway LTO Processing System from Morgan Ramos" data-admin-confirm-danger>
+                                    <input type="hidden" name="_token" value="" autocomplete="off"> <input type="hidden" name="_method" value="DELETE"><input type="hidden" name="version" value="visual-fixture-only">
+                                    <button type="submit" class="management-text-button">Remove assignment</button>
+                                </form>
+                                                    </article>
+                                    </div>
+                <p class="management-access-footnote">System access requires an active portal user, an eligible portal role, and a valid module account assignment. The assigned account's permissions and scope apply inside each module. Removing an assignment blocks access immediately.</p>
+            </section>
+
+                            <section class="management-panel management-panel--danger management-danger-panel">
+                    <div><h2>Delete portal user</h2><p>Delete Morgan Ramos and remove their portal connections. This action cannot be undone.</p></div>
+                    <form method="POST" action="http://127.0.0.1:8004/admin/users/106" class="management-form management-inline-form" data-admin-confirm="Permanently delete Morgan Ramos" data-admin-confirm-danger>
+                        <input type="hidden" name="_token" value="" autocomplete="off"> <input type="hidden" name="_method" value="DELETE"><input type="hidden" name="version" value="visual-fixture-only">
+                        <button type="submit" class="management-button management-button--danger">Confirm delete user</button>
+                    </form>
+                </section>
+                        <a class="management-back-link" href="http://127.0.0.1:8004/admin/users">&larr; Back to User Management</a>
+        </main>
+    </div>
+    <dialog class="admin-confirm-dialog" data-admin-confirm-dialog aria-labelledby="admin-confirm-heading" aria-describedby="admin-confirm-description">
+    <span class="section-kicker">Administrator confirmation</span>
+    <h2 id="admin-confirm-heading">Confirm your password</h2>
+    <p class="admin-confirm-action" data-admin-confirm-action></p>
+    <p id="admin-confirm-description">Enter your current administrator password to proceed with this action.</p>
+    <form method="POST" action="http://127.0.0.1:8004/admin/password/confirm" class="management-form" data-admin-confirm-password-form>
+        <input type="hidden" name="_token" value="" autocomplete="off">        <div class="auth-message auth-message--error" role="alert" data-admin-confirm-error hidden></div>
+        <label for="admin-confirm-password">Administrator password</label>
+        <input id="admin-confirm-password" name="admin_password" type="password" required maxlength="1024" autocomplete="current-password" autofocus>
+        <label class="management-checkbox-label"><input type="checkbox" data-admin-confirm-show> Show password</label>
+        <div class="management-actions admin-confirm-actions">
+            <button type="button" class="management-button management-button--secondary" data-admin-confirm-cancel>Cancel</button>
+            <button type="submit" class="management-button" data-admin-confirm-submit>Confirm and continue</button>
+        </div>
+    </form>
+</dialog>
+</body>
+</html>

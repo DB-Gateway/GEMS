@@ -1,0 +1,1853 @@
+/*
+|--------------------------------------------------------------------------
+| NVPDIS Administrator Command Center v5
+|--------------------------------------------------------------------------
+*/
+
+.admin-command-center,
+.admin-command-center * {
+    box-sizing: border-box;
+}
+
+.admin-command-center {
+    --acc-bg: #071827;
+    --acc-panel: #0b2133;
+    --acc-panel-soft: #0e293e;
+    --acc-border: #1c3a50;
+    --acc-text: #eef7ff;
+    --acc-muted: #8ca5b9;
+    --acc-blue: #2f8cff;
+    --acc-green: #22c55e;
+    --acc-yellow: #f59e0b;
+    --acc-red: #ef4455;
+    --acc-purple: #8b5cf6;
+    --acc-cyan: #15b8d1;
+
+    width: 100%;
+    min-width: 0;
+    min-height: calc(100vh - 104px);
+    padding: 10px 12px 14px;
+    border-radius: 12px;
+    background:
+        radial-gradient(
+            circle at 48% -10%,
+            rgba(47, 140, 255, 0.1),
+            transparent 34%
+        ),
+        linear-gradient(145deg, #061421, #071827);
+    color: var(--acc-text);
+    font-family: inherit;
+}
+
+.acc-command-header,
+.acc-control-row,
+.acc-panel,
+.acc-kpi-card {
+    border: 1px solid var(--acc-border);
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15, 43, 64, 0.96),
+            rgba(8, 29, 44, 0.98)
+        );
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.02);
+}
+
+.acc-command-header {
+    display: flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 8px 12px;
+    border-radius: 9px 9px 0 0;
+}
+
+.acc-command-header h2 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 750;
+    letter-spacing: -0.015em;
+}
+
+.acc-command-header p {
+    margin: 2px 0 0;
+    color: var(--acc-muted);
+    font-size: 7px;
+}
+
+.acc-command-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #c5d5e2;
+    font-size: 7px;
+}
+
+.acc-live-badge {
+    display: inline-flex;
+    min-height: 22px;
+    align-items: center;
+    gap: 5px;
+    padding: 0 8px;
+    border: 1px solid rgba(34, 197, 94, 0.25);
+    border-radius: 5px;
+    background: rgba(34, 197, 94, 0.12);
+    color: #58dd86;
+    font-size: 7px;
+}
+
+.acc-live-badge i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 8px #22c55e;
+}
+
+.acc-control-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    padding: 5px 9px;
+    border-top: 0;
+}
+
+.acc-control-filter select,
+.acc-period-tabs a,
+.acc-export-button {
+    min-height: 26px;
+    border: 1px solid #24485f;
+    border-radius: 5px;
+    background: #0a1e2f;
+    color: #d7e6f3;
+    font-size: 6.5px;
+    font-weight: 650;
+}
+
+.acc-control-filter select {
+    min-width: 112px;
+    padding: 0 28px 0 8px;
+}
+
+.acc-period-tabs {
+    display: flex;
+}
+
+.acc-period-tabs a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+    border-radius: 0;
+    text-decoration: none;
+}
+
+.acc-period-tabs a:first-child {
+    border-radius: 5px 0 0 5px;
+}
+
+.acc-period-tabs a:last-child {
+    border-radius: 0 5px 5px 0;
+}
+
+.acc-period-tabs a.active {
+    border-color: #2563eb;
+    background: #1855a6;
+    color: #ffffff;
+}
+
+.acc-export-button {
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+.acc-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 6px;
+}
+
+.acc-kpi-card {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 7px;
+    min-width: 0;
+    min-height: 68px;
+    align-items: center;
+    padding: 8px;
+    border-radius: 7px;
+    color: inherit;
+    text-decoration: none;
+}
+
+a.acc-kpi-card:hover,
+a.acc-kpi-card:focus-visible,
+a.acc-pipeline-stage:hover,
+a.acc-pipeline-stage:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+    text-decoration: none;
+}
+
+.acc-kpi-icon {
+    display: inline-flex;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: color-mix(
+        in srgb,
+        var(--tone) 25%,
+        transparent
+    );
+    color: var(--tone);
+    font-size: 10px;
+    font-weight: 850;
+    box-shadow:
+        inset 0 0 0 1px
+        color-mix(in srgb, var(--tone) 35%, transparent);
+}
+
+.acc-kpi-card small,
+.acc-kpi-card strong,
+.acc-kpi-card em {
+    display: block;
+    min-width: 0;
+}
+
+.acc-kpi-card small {
+    overflow: hidden;
+    color: #d4e0e9;
+    font-size: 5.8px;
+    font-weight: 720;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.acc-kpi-card strong {
+    margin-top: 4px;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.acc-kpi-card em {
+    margin-top: 5px;
+    overflow: hidden;
+    color: #7790a5;
+    font-size: 5.5px;
+    font-style: normal;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.acc-kpi-card.blue {
+    --tone: #2f8cff;
+}
+
+.acc-kpi-card.orange {
+    --tone: #f59e0b;
+}
+
+.acc-kpi-card.purple {
+    --tone: #8b5cf6;
+}
+
+.acc-kpi-card.cyan {
+    --tone: #16b8d4;
+}
+
+.acc-kpi-card.green {
+    --tone: #22c55e;
+}
+
+.acc-kpi-card.red {
+    --tone: #ef4455;
+}
+
+.acc-kpi-card.navy {
+    --tone: #5ca9e6;
+}
+
+.acc-kpi-card.slate {
+    --tone: #76a9d4;
+}
+
+.acc-main-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(300px, 0.9fr)
+        minmax(460px, 1.28fr)
+        minmax(285px, 0.78fr);
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.acc-panel {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.acc-panel-header {
+    display: flex;
+    min-height: 34px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 9px;
+    border-bottom: 1px solid var(--acc-border);
+}
+
+.acc-panel-header h3 {
+    margin: 0;
+    color: #f3f8fc;
+    font-size: 8px;
+    font-weight: 750;
+    text-transform: uppercase;
+}
+
+.acc-panel-header a {
+    color: #56a1ff;
+    font-size: 5.8px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.acc-map-panel,
+.acc-calendar-panel,
+.acc-side-column {
+    min-height: 342px;
+}
+
+.acc-map-body {
+    position: relative;
+    height: 306px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 50% 48%,
+            rgba(39, 111, 177, 0.16),
+            transparent 45%
+        ),
+        #081c2c;
+}
+
+.acc-map-image {
+    position: absolute;
+    top: 10px;
+    left: 44%;
+    width: 185px;
+    height: 280px;
+    object-fit: contain;
+    opacity: 0.8;
+    filter:
+        drop-shadow(0 0 8px rgba(36, 128, 211, 0.28));
+    transform: translateX(-50%);
+}
+
+.acc-map-legend {
+    position: absolute;
+    top: 14px;
+    left: 10px;
+    z-index: 5;
+    display: flex;
+    width: 90px;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px;
+    border: 1px solid #1b3e56;
+    border-radius: 6px;
+    background: rgba(7, 25, 39, 0.88);
+}
+
+.acc-map-legend strong {
+    margin-bottom: 2px;
+    font-size: 6px;
+}
+
+.acc-map-legend span {
+    color: #aec0ce;
+    font-size: 5.5px;
+}
+
+.acc-map-legend span::before,
+.acc-calendar-legend span::before {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #718599;
+    content: "";
+}
+
+.acc-map-legend .normal::before,
+.acc-calendar-legend .normal::before {
+    background: #22c55e;
+}
+
+.acc-map-legend .near::before,
+.acc-calendar-legend .near::before {
+    background: #f59e0b;
+}
+
+.acc-map-legend .full::before,
+.acc-calendar-legend .full::before {
+    background: #ef4455;
+}
+
+.acc-map-legend .ready::before,
+.acc-calendar-legend .ready::before {
+    background: #2f8cff;
+}
+
+.acc-map-marker {
+    position: absolute;
+    z-index: 6;
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #718599;
+    box-shadow:
+        0 0 0 5px rgba(113, 133, 153, 0.15),
+        0 0 14px rgba(113, 133, 153, 0.5);
+    color: #ffffff;
+    font-size: 5.5px;
+    text-decoration: none;
+}
+
+.acc-map-marker.active {
+    background: #22c55e;
+}
+
+.acc-map-marker.warning {
+    background: #f59e0b;
+}
+
+.acc-map-marker.full,
+.acc-map-marker.danger {
+    background: #ef4455;
+}
+
+.acc-map-marker.marker-1 {
+    top: 64px;
+    left: 47%;
+}
+
+.acc-map-marker.marker-2 {
+    top: 92px;
+    left: 50%;
+}
+
+.acc-map-marker.marker-3 {
+    top: 130px;
+    left: 45%;
+}
+
+.acc-map-marker.marker-4 {
+    top: 161px;
+    left: 54%;
+}
+
+.acc-map-marker.marker-5 {
+    top: 194px;
+    left: 47%;
+}
+
+.acc-map-marker.marker-6 {
+    top: 219px;
+    left: 55%;
+}
+
+.acc-map-marker.marker-7 {
+    top: 244px;
+    left: 42%;
+}
+
+.acc-map-marker.marker-8 {
+    top: 267px;
+    left: 51%;
+}
+
+.acc-map-detail {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    z-index: 6;
+    width: 118px;
+    padding: 8px;
+    border: 1px solid #24485f;
+    border-radius: 6px;
+    background: rgba(8, 29, 44, 0.94);
+}
+
+.acc-map-detail-status {
+    color: #ef4455;
+    font-size: 5.4px;
+    font-weight: 750;
+}
+
+.acc-map-detail h4 {
+    margin: 4px 0 6px;
+    font-size: 6.7px;
+    text-transform: uppercase;
+}
+
+.acc-map-detail dl {
+    margin: 0;
+}
+
+.acc-map-detail dl div {
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 3px;
+}
+
+.acc-map-detail dt,
+.acc-map-detail dd {
+    margin: 0;
+    font-size: 5.4px;
+}
+
+.acc-map-detail dt {
+    color: #9eb0bf;
+}
+
+.acc-map-detail dd {
+    color: #f8c24e;
+    font-weight: 750;
+}
+
+.acc-map-capacity {
+    margin-top: 7px;
+}
+
+.acc-map-capacity span {
+    display: flex;
+    justify-content: space-between;
+    font-size: 5.5px;
+}
+
+.acc-map-capacity > i {
+    display: block;
+    height: 3px;
+    margin-top: 4px;
+    overflow: hidden;
+    border-radius: 99px;
+    background: #153449;
+}
+
+.acc-map-capacity > i b {
+    display: block;
+    height: 100%;
+    background: #ef4455;
+}
+
+.acc-map-branch-list {
+    position: absolute;
+    top: 14px;
+    right: 9px;
+    z-index: 7;
+    width: 115px;
+}
+
+.acc-map-branch-list a {
+    display: grid;
+    grid-template-columns:
+        6px minmax(0, 1fr) 14px 14px 14px;
+    gap: 3px;
+    align-items: center;
+    padding: 3px 0;
+    color: #c8d5df;
+    font-size: 5px;
+    text-decoration: none;
+}
+
+.acc-map-branch-list i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #718599;
+}
+
+.acc-map-branch-list i.active {
+    background: #22c55e;
+}
+
+.acc-map-branch-list i.warning {
+    background: #f59e0b;
+}
+
+.acc-map-branch-list i.full,
+.acc-map-branch-list i.danger {
+    background: #ef4455;
+}
+
+.acc-map-branch-list span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.acc-map-branch-list b {
+    color: #36d875;
+}
+
+.acc-map-branch-list em {
+    color: #f5a623;
+    font-style: normal;
+}
+
+.acc-map-branch-list small {
+    color: #59a7ff;
+}
+
+.acc-calendar-header-tools {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.acc-calendar-header-tools a {
+    display: inline-flex;
+    width: 20px;
+    height: 20px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #24485f;
+    border-radius: 4px;
+    color: #dbe7f0;
+}
+
+.acc-calendar-header-tools strong {
+    font-size: 6px;
+}
+
+.acc-calendar-weekdays,
+.acc-calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.acc-calendar-weekdays span {
+    padding: 5px;
+    border-right: 1px solid var(--acc-border);
+    border-bottom: 1px solid var(--acc-border);
+    color: #a9bdcc;
+    font-size: 5.5px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.acc-calendar-cell {
+    min-height: 46px;
+    padding: 4px;
+    border-right: 1px solid var(--acc-border);
+    border-bottom: 1px solid var(--acc-border);
+    background: rgba(14, 47, 48, 0.48);
+    color: #d9e7f1;
+    text-decoration: none;
+}
+
+.acc-calendar-cell.muted {
+    opacity: 0.42;
+}
+
+.acc-calendar-cell.near {
+    background: rgba(94, 66, 16, 0.52);
+}
+
+.acc-calendar-cell.full {
+    background: rgba(95, 24, 36, 0.55);
+}
+
+.acc-calendar-cell.overridden {
+    background: rgba(67, 38, 101, 0.55);
+}
+
+.acc-calendar-cell > span {
+    display: flex;
+    justify-content: space-between;
+    font-size: 4.8px;
+}
+
+.acc-calendar-cell > span small {
+    color: #22c55e;
+    font-size: 4.4px;
+}
+
+.acc-calendar-cell strong {
+    display: block;
+    margin-top: 6px;
+    color: #46d88b;
+    font-size: 9px;
+    text-align: center;
+}
+
+.acc-calendar-cell.near strong {
+    color: #ffc14d;
+}
+
+.acc-calendar-cell.full strong {
+    color: #ff6a78;
+}
+
+.acc-calendar-cell em {
+    display: block;
+    margin-top: 4px;
+    color: #7190a4;
+    font-size: 4.3px;
+    font-style: normal;
+    text-align: center;
+}
+
+.acc-calendar-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 6px 8px;
+    color: #87a0b3;
+    font-size: 4.8px;
+}
+
+.acc-side-column {
+    display: grid;
+    grid-template-rows: 0.72fr 1.28fr;
+    gap: 6px;
+}
+
+.acc-pipeline-flow {
+    display: flex;
+    min-height: 110px;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 9px 5px;
+}
+
+.acc-pipeline-stage {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: inherit;
+    text-decoration: none;
+}
+
+.acc-pipeline-stage > span {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 800;
+}
+
+.acc-pipeline-stage.gm > span {
+    background: #f59e0b;
+}
+
+.acc-pipeline-stage.aa > span {
+    background: #65b63e;
+}
+
+.acc-pipeline-stage.bom > span {
+    background: #16a9c4;
+}
+
+.acc-pipeline-stage.preparation > span {
+    background: #8b5cf6;
+}
+
+.acc-pipeline-stage.ready > span {
+    background: #22a85b;
+}
+
+.acc-pipeline-stage.released > span {
+    background: #2f8cff;
+}
+
+.acc-pipeline-stage small {
+    min-height: 20px;
+    margin-top: 5px;
+    color: #c4d3de;
+    font-size: 4.6px;
+    line-height: 1.15;
+}
+
+.acc-pipeline-stage strong {
+    margin-top: 4px;
+    color: #4ea4ff;
+    font-size: 8px;
+}
+
+.acc-pipeline-flow > i {
+    color: #4c91c9;
+    font-size: 9px;
+    font-style: normal;
+}
+
+.acc-activity-feed {
+    max-height: 196px;
+    padding: 4px 8px 8px;
+    overflow-y: auto;
+}
+
+.acc-activity-feed a {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr) auto;
+    gap: 7px;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(43, 74, 95, 0.65);
+    color: #dbe7f0;
+    text-decoration: none;
+}
+
+.acc-activity-feed a > span {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #2879cc;
+    font-size: 10px;
+}
+
+.acc-activity-feed strong,
+.acc-activity-feed small {
+    display: block;
+}
+
+.acc-activity-feed strong {
+    font-size: 5.8px;
+}
+
+.acc-activity-feed small {
+    margin-top: 2px;
+    color: #839aae;
+    font-size: 5px;
+}
+
+.acc-activity-feed em {
+    color: #879bad;
+    font-size: 4.8px;
+    font-style: normal;
+}
+
+.acc-insight-grid {
+    display: grid;
+    grid-template-columns:
+        minmax(270px, 0.85fr)
+        minmax(430px, 1.5fr)
+        minmax(260px, 0.75fr)
+        minmax(210px, 0.62fr);
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.acc-insight-grid > .acc-panel {
+    min-height: 176px;
+}
+
+.acc-table-wrap {
+    max-height: 144px;
+    overflow: auto;
+}
+
+.acc-dark-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.acc-dark-table th,
+.acc-dark-table td {
+    padding: 5px 7px;
+    border-bottom: 1px solid rgba(42, 73, 94, 0.62);
+    color: #b9cbd9;
+    font-size: 5px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.acc-dark-table th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: #0b2133;
+    color: #7590a5;
+    font-size: 4.7px;
+    font-weight: 650;
+}
+
+.acc-capacity-number.active {
+    color: #42d579;
+}
+
+.acc-capacity-number.warning {
+    color: #f7ba35;
+}
+
+.acc-capacity-number.full,
+.acc-capacity-number.danger {
+    color: #ff5364;
+}
+
+.acc-table-status {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #718599;
+}
+
+.acc-table-status.active {
+    background: #22c55e;
+}
+
+.acc-table-status.warning {
+    background: #f59e0b;
+}
+
+.acc-table-status.full,
+.acc-table-status.danger {
+    background: #ef4455;
+}
+
+.acc-analytics-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr 1fr;
+    height: 142px;
+}
+
+.acc-analytics-grid section {
+    min-width: 0;
+    padding: 8px;
+    border-right: 1px solid var(--acc-border);
+}
+
+.acc-analytics-grid section:last-child {
+    border-right: 0;
+}
+
+.acc-analytics-grid h4 {
+    margin: 0;
+    font-size: 5.7px;
+}
+
+.acc-analytics-grid small {
+    display: block;
+    margin-top: 2px;
+    color: #718ca0;
+    font-size: 4.6px;
+}
+
+.acc-mini-bars {
+    display: flex;
+    height: 92px;
+    align-items: flex-end;
+    gap: 3px;
+    margin-top: 7px;
+    padding: 0 2px;
+    border-bottom: 1px solid #24485f;
+}
+
+.acc-mini-bars i {
+    flex: 1;
+    min-height: 4px;
+    border-radius: 2px 2px 0 0;
+    background:
+        linear-gradient(#3aa1ff, #175a9f);
+}
+
+.acc-approval-bars {
+    display: flex;
+    height: 99px;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 5px;
+}
+
+.acc-approval-bars > div {
+    display: grid;
+    grid-template-rows: 10px 70px 10px;
+    justify-items: center;
+    gap: 2px;
+}
+
+.acc-approval-bars span,
+.acc-approval-bars strong {
+    font-size: 4.8px;
+}
+
+.acc-approval-bars i {
+    position: relative;
+    display: block;
+    width: 22px;
+    height: 70px;
+    background: #102d42;
+}
+
+.acc-approval-bars b {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background:
+        linear-gradient(#4fb2ff, #2169b4);
+}
+
+.acc-top-branches {
+    margin-top: 9px;
+}
+
+.acc-top-branches > div {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr) 18px;
+    gap: 5px;
+    align-items: center;
+    margin-top: 7px;
+}
+
+.acc-top-branches span {
+    overflow: hidden;
+    font-size: 4.8px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.acc-top-branches i {
+    height: 7px;
+    overflow: hidden;
+    background: #102d42;
+}
+
+.acc-top-branches b {
+    display: block;
+    height: 100%;
+    background: #277fd1;
+}
+
+.acc-top-branches strong {
+    color: #71b8ff;
+    font-size: 5px;
+}
+
+.acc-alert-feed,
+.acc-user-list {
+    max-height: 142px;
+    padding: 5px 8px;
+    overflow-y: auto;
+}
+
+.acc-alert-feed a {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr) 18px;
+    gap: 7px;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(42, 73, 94, 0.62);
+    color: #dbe7f0;
+    text-decoration: none;
+}
+
+.acc-alert-feed a > span {
+    display: inline-flex;
+    width: 24px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ef4455;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.acc-alert-feed strong,
+.acc-alert-feed small {
+    display: block;
+}
+
+.acc-alert-feed strong {
+    font-size: 5.5px;
+}
+
+.acc-alert-feed small {
+    margin-top: 2px;
+    color: #899fb1;
+    font-size: 4.8px;
+}
+
+.acc-alert-feed a > b {
+    display: inline-flex;
+    height: 17px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 99px;
+    background: #7f2733;
+    font-size: 5px;
+}
+
+.acc-normal-state {
+    display: flex;
+    min-height: 118px;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #a9bdcc;
+}
+
+.acc-normal-state > span {
+    display: inline-flex;
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(34, 197, 94, 0.15);
+    color: #4cdd82;
+}
+
+.acc-normal-state strong,
+.acc-normal-state small {
+    display: block;
+}
+
+.acc-normal-state strong {
+    font-size: 6.5px;
+}
+
+.acc-normal-state small {
+    margin-top: 2px;
+    font-size: 4.8px;
+}
+
+.acc-user-list > div {
+    display: grid;
+    grid-template-columns: 23px minmax(0, 1fr) auto;
+    gap: 6px;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(42, 73, 94, 0.62);
+}
+
+.acc-user-list > div > span {
+    display: inline-flex;
+    width: 23px;
+    height: 23px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #17466b;
+    color: #80bfff;
+    font-size: 6px;
+    font-weight: 750;
+}
+
+.acc-user-list strong,
+.acc-user-list small {
+    display: block;
+}
+
+.acc-user-list strong {
+    font-size: 5.3px;
+}
+
+.acc-user-list small {
+    margin-top: 2px;
+    color: #7f96a8;
+    font-size: 4.5px;
+}
+
+.acc-user-list em {
+    color: #51d779;
+    font-size: 4.5px;
+    font-style: normal;
+}
+
+.acc-bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr 1.25fr;
+    gap: 6px;
+    margin-top: 6px;
+}
+
+.acc-bottom-grid > .acc-panel {
+    min-height: 157px;
+}
+
+.acc-status-pill {
+    display: inline-flex;
+    min-height: 15px;
+    align-items: center;
+    padding: 0 6px;
+    border-radius: 3px;
+    background: #164a2e;
+    color: #74e89a;
+    font-size: 4.8px;
+    font-weight: 650;
+}
+
+.acc-status-pill.gm {
+    background: #5c4515;
+    color: #ffbd30;
+}
+
+.acc-status-pill.aa {
+    background: #4f2978;
+    color: #d0a2ff;
+}
+
+.acc-notification-list {
+    padding: 4px 8px;
+}
+
+.acc-notification-list > div {
+    display: grid;
+    grid-template-columns: 105px minmax(0, 1fr) auto;
+    gap: 7px;
+    align-items: center;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(42, 73, 94, 0.62);
+}
+
+.acc-notification-list strong,
+.acc-notification-list span,
+.acc-notification-list small {
+    font-size: 5px;
+}
+
+.acc-notification-list .danger strong,
+.acc-notification-list .danger span {
+    color: #ff5a68;
+}
+
+.acc-notification-list .warning strong,
+.acc-notification-list .warning span {
+    color: #f8b832;
+}
+
+.acc-notification-list .success strong,
+.acc-notification-list .success span {
+    color: #4bd178;
+}
+
+.acc-notification-list .info strong,
+.acc-notification-list .info span {
+    color: #5caeff;
+}
+
+.acc-empty-state {
+    padding: 24px 12px;
+    color: #7790a5;
+    font-size: 5.5px;
+    text-align: center;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Responsive
+|--------------------------------------------------------------------------
+*/
+
+@media (max-width: 1450px) {
+    .acc-kpi-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .acc-main-grid {
+        grid-template-columns: 0.9fr 1.2fr;
+    }
+
+    .acc-side-column {
+        grid-column: 1 / -1;
+        grid-template-columns: 0.75fr 1.25fr;
+        grid-template-rows: none;
+        min-height: auto;
+    }
+
+    .acc-insight-grid {
+        grid-template-columns: 1fr 1.4fr;
+    }
+
+    .acc-users-panel,
+    .acc-alert-center {
+        min-height: 170px;
+    }
+}
+
+@media (max-width: 1000px) {
+    .acc-main-grid,
+    .acc-insight-grid,
+    .acc-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .acc-side-column {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .acc-command-header,
+    .acc-control-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 650px) {
+    .acc-kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .acc-map-branch-list,
+    .acc-map-detail {
+        display: none;
+    }
+
+    .acc-map-image {
+        left: 50%;
+    }
+
+    .acc-pipeline-flow {
+        flex-wrap: wrap;
+    }
+}
+
+@media print {
+    .admin-command-center {
+        min-height: auto;
+        background: #071827 !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .acc-control-row,
+    .app-sidebar,
+    .app-footer {
+        display: none !important;
+    }
+}
+
+
+/*
+|--------------------------------------------------------------------------
+| v6 Full Dark Shell and Readability Overrides
+|--------------------------------------------------------------------------
+| These rules intentionally affect only the Administrator Command Center.
+| Other role dashboards retain their current light design.
+*/
+
+html:has(body.administrator-command-center-page),
+body.administrator-command-center-page {
+    min-height: 100%;
+    background: #061421 !important;
+    color: #eef7ff;
+}
+
+body.administrator-command-center-page .app-shell,
+body.administrator-command-center-page .app-main {
+    min-height: 100vh;
+    background:
+        radial-gradient(
+            circle at 58% -12%,
+            rgba(32, 112, 191, 0.13),
+            transparent 34%
+        ),
+        #061421 !important;
+}
+
+body.administrator-command-center-page .app-header {
+    min-height: 64px;
+    border-bottom: 1px solid #1b3b52 !important;
+    background:
+        linear-gradient(
+            135deg,
+            #081d2d,
+            #071827
+        ) !important;
+    box-shadow: none !important;
+    color: #eef7ff !important;
+}
+
+body.administrator-command-center-page .app-header h1,
+body.administrator-command-center-page .app-header h2,
+body.administrator-command-center-page .app-header strong,
+body.administrator-command-center-page .app-header a,
+body.administrator-command-center-page .app-header button {
+    color: #eef7ff !important;
+}
+
+body.administrator-command-center-page .app-header p,
+body.administrator-command-center-page .app-header span,
+body.administrator-command-center-page .app-header small {
+    color: #9db3c5 !important;
+}
+
+body.administrator-command-center-page .app-content {
+    padding: 10px 12px 12px !important;
+    background: #061421 !important;
+}
+
+body.administrator-command-center-page .app-footer {
+    min-height: 30px;
+    border-top: 1px solid #1b3b52 !important;
+    background: #071827 !important;
+    color: #8da5b8 !important;
+}
+
+body.administrator-command-center-page .app-footer strong {
+    color: #b9cad7 !important;
+}
+
+body.administrator-command-center-page .admin-command-center {
+    min-height: calc(100vh - 116px);
+    padding: 10px;
+    border: 1px solid #16364c;
+    border-radius: 10px;
+    background:
+        radial-gradient(
+            circle at 48% -15%,
+            rgba(37, 99, 235, 0.12),
+            transparent 37%
+        ),
+        linear-gradient(
+            145deg,
+            #061421,
+            #071827
+        );
+}
+
+/*
+|--------------------------------------------------------------------------
+| Readable typography
+|--------------------------------------------------------------------------
+*/
+
+body.administrator-command-center-page .acc-command-header {
+    min-height: 58px;
+    padding: 10px 14px;
+}
+
+body.administrator-command-center-page .acc-command-header h2 {
+    font-size: 19px;
+}
+
+body.administrator-command-center-page .acc-command-header p {
+    margin-top: 4px;
+    font-size: 10px;
+}
+
+body.administrator-command-center-page .acc-command-meta {
+    font-size: 10px;
+}
+
+body.administrator-command-center-page .acc-live-badge {
+    min-height: 27px;
+    padding: 0 10px;
+    font-size: 9px;
+}
+
+body.administrator-command-center-page .acc-control-row {
+    min-height: 42px;
+    padding: 7px 10px;
+}
+
+body.administrator-command-center-page .acc-control-filter select,
+body.administrator-command-center-page .acc-period-tabs a,
+body.administrator-command-center-page .acc-export-button {
+    min-height: 31px;
+    font-size: 9px;
+}
+
+body.administrator-command-center-page .acc-kpi-grid {
+    gap: 7px;
+    margin-top: 7px;
+}
+
+body.administrator-command-center-page .acc-kpi-card {
+    min-height: 82px;
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 9px;
+    padding: 10px;
+}
+
+body.administrator-command-center-page .acc-kpi-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+}
+
+body.administrator-command-center-page .acc-kpi-card small {
+    font-size: 8px;
+}
+
+body.administrator-command-center-page .acc-kpi-card strong {
+    margin-top: 5px;
+    font-size: 24px;
+}
+
+body.administrator-command-center-page .acc-kpi-card em {
+    margin-top: 6px;
+    font-size: 7.5px;
+}
+
+body.administrator-command-center-page .acc-panel-header {
+    min-height: 42px;
+    padding: 9px 11px;
+}
+
+body.administrator-command-center-page .acc-panel-header h3 {
+    font-size: 10px;
+}
+
+body.administrator-command-center-page .acc-panel-header a {
+    font-size: 8px;
+}
+
+body.administrator-command-center-page .acc-main-grid {
+    gap: 7px;
+    margin-top: 7px;
+}
+
+body.administrator-command-center-page .acc-map-panel,
+body.administrator-command-center-page .acc-calendar-panel,
+body.administrator-command-center-page .acc-side-column {
+    min-height: 385px;
+}
+
+body.administrator-command-center-page .acc-map-body {
+    height: 341px;
+}
+
+body.administrator-command-center-page .acc-map-legend {
+    width: 106px;
+    gap: 7px;
+    padding: 10px;
+}
+
+body.administrator-command-center-page .acc-map-legend strong {
+    font-size: 8px;
+}
+
+body.administrator-command-center-page .acc-map-legend span {
+    font-size: 7px;
+}
+
+body.administrator-command-center-page .acc-map-image {
+    width: 215px;
+    height: 315px;
+}
+
+body.administrator-command-center-page .acc-map-detail {
+    width: 140px;
+    padding: 10px;
+}
+
+body.administrator-command-center-page .acc-map-detail-status,
+body.administrator-command-center-page .acc-map-detail dt,
+body.administrator-command-center-page .acc-map-detail dd,
+body.administrator-command-center-page .acc-map-capacity span {
+    font-size: 7px;
+}
+
+body.administrator-command-center-page .acc-map-detail h4 {
+    font-size: 9px;
+}
+
+body.administrator-command-center-page .acc-map-branch-list {
+    width: 142px;
+}
+
+body.administrator-command-center-page .acc-map-branch-list a {
+    grid-template-columns:
+        7px minmax(0, 1fr) 18px 18px 18px;
+    gap: 4px;
+    padding: 4px 0;
+    font-size: 6.7px;
+}
+
+body.administrator-command-center-page .acc-map-marker {
+    width: 27px;
+    height: 27px;
+    font-size: 7px;
+}
+
+body.administrator-command-center-page .acc-calendar-weekdays span {
+    padding: 7px;
+    font-size: 7px;
+}
+
+body.administrator-command-center-page .acc-calendar-cell {
+    min-height: 52px;
+    padding: 6px;
+}
+
+body.administrator-command-center-page .acc-calendar-cell > span {
+    font-size: 6.5px;
+}
+
+body.administrator-command-center-page .acc-calendar-cell > span small {
+    font-size: 5.7px;
+}
+
+body.administrator-command-center-page .acc-calendar-cell strong {
+    margin-top: 7px;
+    font-size: 12px;
+}
+
+body.administrator-command-center-page .acc-calendar-cell em {
+    margin-top: 5px;
+    font-size: 5.8px;
+}
+
+body.administrator-command-center-page .acc-calendar-legend {
+    gap: 10px;
+    padding: 8px 10px;
+    font-size: 6px;
+}
+
+body.administrator-command-center-page .acc-pipeline-flow {
+    min-height: 132px;
+    gap: 5px;
+    padding: 12px 7px;
+}
+
+body.administrator-command-center-page .acc-pipeline-stage > span {
+    width: 31px;
+    height: 31px;
+    font-size: 10px;
+}
+
+body.administrator-command-center-page .acc-pipeline-stage small {
+    min-height: 25px;
+    margin-top: 6px;
+    font-size: 6.2px;
+}
+
+body.administrator-command-center-page .acc-pipeline-stage strong {
+    font-size: 10px;
+}
+
+body.administrator-command-center-page .acc-activity-feed {
+    max-height: 205px;
+    padding: 6px 10px 10px;
+}
+
+body.administrator-command-center-page .acc-activity-feed a {
+    grid-template-columns: 29px minmax(0, 1fr) auto;
+    gap: 9px;
+    padding: 8px 0;
+}
+
+body.administrator-command-center-page .acc-activity-feed a > span {
+    width: 29px;
+    height: 29px;
+    font-size: 12px;
+}
+
+body.administrator-command-center-page .acc-activity-feed strong {
+    font-size: 7.5px;
+}
+
+body.administrator-command-center-page .acc-activity-feed small {
+    font-size: 6.5px;
+}
+
+body.administrator-command-center-page .acc-activity-feed em {
+    font-size: 6px;
+}
+
+body.administrator-command-center-page .acc-insight-grid {
+    gap: 7px;
+    margin-top: 7px;
+}
+
+body.administrator-command-center-page .acc-insight-grid > .acc-panel {
+    min-height: 205px;
+}
+
+body.administrator-command-center-page .acc-table-wrap {
+    max-height: 169px;
+}
+
+body.administrator-command-center-page .acc-dark-table th,
+body.administrator-command-center-page .acc-dark-table td {
+    padding: 7px 8px;
+    font-size: 6.7px;
+}
+
+body.administrator-command-center-page .acc-dark-table th {
+    font-size: 6.2px;
+}
+
+body.administrator-command-center-page .acc-analytics-grid {
+    height: 169px;
+}
+
+body.administrator-command-center-page .acc-analytics-grid h4 {
+    font-size: 7.5px;
+}
+
+body.administrator-command-center-page .acc-analytics-grid small {
+    font-size: 6px;
+}
+
+body.administrator-command-center-page .acc-mini-bars {
+    height: 108px;
+}
+
+body.administrator-command-center-page .acc-top-branches span,
+body.administrator-command-center-page .acc-top-branches strong,
+body.administrator-command-center-page .acc-approval-bars span,
+body.administrator-command-center-page .acc-approval-bars strong {
+    font-size: 6px;
+}
+
+body.administrator-command-center-page .acc-alert-feed,
+body.administrator-command-center-page .acc-user-list {
+    max-height: 169px;
+}
+
+body.administrator-command-center-page .acc-alert-feed strong,
+body.administrator-command-center-page .acc-user-list strong {
+    font-size: 7px;
+}
+
+body.administrator-command-center-page .acc-alert-feed small,
+body.administrator-command-center-page .acc-user-list small,
+body.administrator-command-center-page .acc-user-list em {
+    font-size: 6px;
+}
+
+body.administrator-command-center-page .acc-bottom-grid {
+    gap: 7px;
+    margin-top: 7px;
+}
+
+body.administrator-command-center-page .acc-bottom-grid > .acc-panel {
+    min-height: 185px;
+}
+
+body.administrator-command-center-page .acc-notification-list > div {
+    grid-template-columns: 125px minmax(0, 1fr) auto;
+    padding: 9px 0;
+}
+
+body.administrator-command-center-page .acc-notification-list strong,
+body.administrator-command-center-page .acc-notification-list span,
+body.administrator-command-center-page .acc-notification-list small {
+    font-size: 6.5px;
+}
+
+body.administrator-command-center-page .acc-empty-state {
+    font-size: 7px;
+}
+
+/*
+|--------------------------------------------------------------------------
+| Desktop fit
+|--------------------------------------------------------------------------
+*/
+
+@media (min-width: 1451px) {
+    body.administrator-command-center-page .admin-command-center {
+        zoom: 0.96;
+    }
+}
+
+@media (max-width: 1450px) {
+    body.administrator-command-center-page .acc-kpi-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    body.administrator-command-center-page .acc-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body.administrator-command-center-page .acc-side-column {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: none;
+    }
+}
+
+@media print {
+    body.administrator-command-center-page .app-header,
+    body.administrator-command-center-page .app-sidebar,
+    body.administrator-command-center-page .app-footer {
+        display: none !important;
+    }
+
+    body.administrator-command-center-page .app-main {
+        margin-left: 0 !important;
+    }
+
+    body.administrator-command-center-page .app-content {
+        padding: 0 !important;
+    }
+}
+
+
+/*
+|--------------------------------------------------------------------------
+| v7 Branch-map selection behavior
+|--------------------------------------------------------------------------
+*/
+
+body.administrator-command-center-page .acc-map-marker {
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        filter 0.18s ease;
+}
+
+body.administrator-command-center-page .acc-map-marker:hover,
+body.administrator-command-center-page .acc-map-marker.selected {
+    z-index: 20;
+    transform: scale(1.18);
+    filter: brightness(1.15);
+    box-shadow:
+        0 0 0 6px rgba(47, 140, 255, 0.2),
+        0 0 22px rgba(47, 140, 255, 0.88);
+}
+
+body.administrator-command-center-page .acc-map-branch-list a {
+    padding-right: 4px;
+    padding-left: 4px;
+    border-radius: 4px;
+    transition:
+        background 0.16s ease,
+        color 0.16s ease;
+}
+
+body.administrator-command-center-page .acc-map-branch-list a:hover,
+body.administrator-command-center-page .acc-map-branch-list a.selected {
+    background: rgba(47, 140, 255, 0.13);
+    color: #ffffff;
+}
+
+body.administrator-command-center-page .acc-map-detail h4,
+body.administrator-command-center-page .acc-map-detail-status {
+    color: #ffffff;
+}

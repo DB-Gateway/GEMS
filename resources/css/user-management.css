@@ -1,0 +1,263 @@
+/* User management workspace. Shared form and confirmation styles live in app.css. */
+.management-body { background: #f4f6f9; }
+.management-main.management-workspace { max-width: 1500px; padding: 20px 24px 28px; font-size: 14px; }
+.management-workspace .management-heading { margin-bottom: 16px; }
+.management-workspace .management-form { gap: 12px; }
+.management-workspace .management-panel { margin: 0; padding: 18px; border-color: #e1e5ec; border-radius: 18px; box-shadow: 0 2px 3px #11182703, 0 10px 28px #11182705; }
+.management-workspace .management-button { gap: 8px; font-size: 14px; transition: background 150ms, border-color 150ms, box-shadow 150ms; }
+.management-button svg { width: 17px; height: 17px; flex: none; }
+.management-workspace .management-button:disabled { opacity: .4; cursor: default; pointer-events: none; }
+.management-workspace .management-button--compact { min-height: 40px; padding: 8px 11px; font-size: 13px; }
+.management-workspace .management-form label { min-width: 0; gap: 6px; font-size: 13px; }
+.management-workspace .management-form input, .management-workspace .management-form select { min-width: 0; font-size: 14px; }
+.management-workspace .management-form select { text-overflow: ellipsis; }
+.management-workspace .management-field-grid { gap: 12px; }
+.management-workspace .management-muted { font-size: 13px; line-height: 1.65; }
+.management-workspace .management-table-wrap { position: relative; }
+.management-workspace .management-form > .management-muted { margin: 0; }
+.management-hero { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 16px; }
+.management-hero-copy { min-width: 0; }
+.management-hero .section-kicker { margin-bottom: 9px; font-size: 11px; letter-spacing: .14em; }
+.management-workspace .management-hero h1 { margin: 0; font-size: clamp(26px, 2.5vw, 34px); font-weight: 750; letter-spacing: -.045em; line-height: 1.22; overflow-wrap: anywhere; }
+.management-hero p { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
+.management-hero > .management-button { flex-shrink: 0; align-self: center; box-shadow: 0 2px 3px #11182704; }
+.management-summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0 0 16px; }
+.management-stat { position: relative; display: grid; gap: 4px; padding: 12px 16px; overflow: hidden; border: 1px solid #e1e5ec; border-radius: 15px; background: #fff; box-shadow: 0 4px 12px #11182703; }
+.management-stat::after { position: absolute; top: 22px; right: 20px; width: 9px; height: 9px; border: 2px solid #f9eaed; border-radius: 50%; background: var(--gateway-red); box-shadow: 0 0 0 4px #fff3f5; content: ''; }
+.management-stat--success::after { background: #188562; box-shadow: 0 0 0 4px #eff9f4; border-color: #e4f4ec; }
+.management-stat--warning::after { background: #b77916; box-shadow: 0 0 0 4px #fff9ed; border-color: #fcf0d8; }
+.management-stat-label { padding-right: 20px; color: #4d5668; font-size: 13px; font-weight: 600; }
+.management-stat-value { font-size: 30px; line-height: 1.25; font-weight: 750; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+.management-stat-note { color: var(--muted); font-size: 12px; }
+.management-summary-form { margin: 0; min-width: 0; }
+.management-summary-form .management-stat { width: 100%; height: 100%; text-align: left; font-family: inherit; cursor: pointer; transition: border-color 150ms, box-shadow 150ms; }
+.management-summary-form .management-stat:hover, .management-summary-form .management-stat:focus-visible { border-color: #e6a4b2; box-shadow: 0 6px 20px #b8213e0c; }
+.management-summary-form .management-stat.is-selected { border-color: #de899a; box-shadow: inset 0 3px 0 var(--gateway-red), 0 4px 12px #11182703; }
+.management-stat-action { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 7px; margin-top: 3px; border-top: 1px solid #f0e9ec; color: var(--gateway-red-dark); font-size: 12px; font-weight: 600; }
+.management-user-results { scroll-margin-top: 20px; }
+.management-user-results:focus { outline: none; }
+.management-workspace .management-result-title { margin: 0 0 5px; font-size: 15px; font-weight: 650; }
+.management-user-name { padding: 0; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: 14px; font-weight: 650; line-height: 1.5; text-align: left; overflow-wrap: anywhere; text-underline-offset: 3px; }
+.management-user-name:hover, .management-user-name:focus-visible { color: var(--gateway-red-dark); text-decoration: underline; }
+.management-clickable-row { cursor: pointer; }
+.management-clickable-row:focus-within { background: #fffafb; }
+.management-workspace .management-pagination--top { border-top: 0; margin: 0 0 6px; padding: 6px 0 10px; }
+.management-directory-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(340px, 390px); align-items: start; gap: 16px; }
+.management-directory-main { min-width: 0; }
+.management-section-heading { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
+.management-section-heading > div { min-width: 0; }
+.management-workspace .management-section-heading h2 { margin: 2px 0 0; font-size: 16px; font-weight: 700; letter-spacing: -.025em; line-height: 1.4; }
+.management-workspace .management-section-heading p { margin: 5px 0 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
+.management-section-icon, .management-section-number { display: grid; flex: 0 0 auto; place-items: center; width: 38px; height: 38px; border: 1px solid #f4dfe4; border-radius: 11px; background: #fff3f5; color: var(--gateway-red-dark); }
+.management-section-icon svg { width: 20px; height: 20px; }
+.management-section-number { font-size: 13px; font-weight: 750; }
+.management-database { display: flex; align-items: center; gap: 9px; min-width: 0; max-width: 100%; padding: 9px 12px; border: 1px solid #e5e8ee; border-radius: 9px; background: #f8f9fc; }
+.management-database svg { flex: none; width: 18px; height: 18px; color: #7b8595; }
+.management-database > div { display: grid; gap: 3px; min-width: 0; }
+.management-database span { color: var(--muted); font-size: 11px; font-weight: 500; }
+.management-database strong { color: #3e4859; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.management-workspace .management-directory-toolbar { display: flex; flex-direction: row; align-items: end; gap: 12px; margin: 14px 0 0; padding: 12px; border: 1px solid #e8ebf0; border-radius: 11px; background: #f8f9fb; }
+.management-directory-toolbar label { flex: 1; }
+.management-directory-toolbar .management-button { flex-shrink: 0; }
+.management-directory-results { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 14px 0 8px; }
+.management-search-term { max-width: 50%; padding: 5px 9px; border-radius: 5px; background: #fff0f3; color: #a71831; font-size: 12px; overflow-wrap: anywhere; }
+.management-directory-table { table-layout: fixed; }
+.management-directory-table th:first-child { width: 43%; }
+.management-directory-table th:nth-child(2) { width: 22%; }
+.management-directory-table th:nth-child(3) { width: 19%; }
+.management-directory-table th:last-child { width: 16%; }
+.management-workspace .management-directory-table th { padding: 9px 8px; background: #fafbfc; font-size: 11px; font-weight: 600; }
+.management-workspace .management-directory-table td { padding: 10px 8px; }
+.management-directory-table tbody tr:hover { background: #fcfcfe; }
+.management-directory-table tr:last-child td { border-bottom: 0; }
+.management-user-identity { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+.management-user-avatar { display: grid; place-items: center; flex: none; width: 34px; height: 36px; border: 1px solid #e4e7ef; border-radius: 10px; background: linear-gradient(135deg, #f2f4f9, #e9edf5); color: #68738c; font-size: 14px; font-weight: 700; }
+.management-user-details { min-width: 0; }
+.management-user-details > strong { font-size: 14px; font-weight: 650; line-height: 1.5; }
+.management-user-details .management-table-secondary { margin-top: 3px; font-size: 12px; line-height: 1.45; }
+.management-user-scope { display: block; margin-top: 7px; color: #6c5860; font-size: 11px; line-height: 1.5; }
+.management-role-badge { display: inline-block; padding: 5px 8px; border: 1px solid #e3e7ef; border-radius: 6px; background: #f6f7fb; color: #526078; font-size: 11px; font-weight: 650; line-height: 1.5; overflow-wrap: anywhere; }
+.management-workspace .management-status { display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; font-size: 11px; line-height: 1.5; }
+.management-status::before { width: 5px; height: 5px; flex: none; border-radius: 50%; background: currentColor; content: ''; }
+.management-workspace .management-status--active { color: #287553; background: #edf7f1; }
+.management-workspace .management-status--inactive { color: #747b88; background: #f0f1f4; }
+.management-directory-table td > .management-table-secondary { max-width: 95px; font-size: 11px; line-height: 1.5; }
+.management-pagination { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; padding-top: 18px; margin-top: 8px; border-top: 1px solid var(--line); }
+.management-pagination > .management-muted { font-size: 12px; }
+.management-workspace .management-pagination-form { display: flex; flex-direction: row; gap: 7px; }
+.management-create-panel { scroll-margin-top: 20px; }
+.management-create-panel > .management-section-heading { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+.management-create-panel .management-field-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.management-create-panel .management-field-grid:first-of-type label:first-child { grid-column: 1 / -1; }
+.management-create-panel .management-actions { align-items: center; gap: 10px 16px; }
+.management-create-panel .management-actions .management-button { min-height: 40px; padding: 8px 10px; font-size: 12px; }
+.management-create-panel .management-form > .management-button { align-self: stretch; }
+.management-create-note { padding: 12px; border: 1px solid #e5e9ef; border-radius: 8px; background: #f8f9fb; color: #667085; font-size: 12px; line-height: 1.7; }
+.management-empty-state { display: flex; align-items: center; flex-direction: column; padding: 32px 18px; text-align: center; }
+.management-empty-icon { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 20px; border: 1px solid #e3e7ef; border-radius: 18px; background: linear-gradient(140deg, #f9fafc, #edf0f7); color: #8b95aa; box-shadow: 0 8px 18px #11182705; transform: rotate(-4deg); }
+.management-empty-icon svg { width: 27px; height: 27px; transform: rotate(4deg); }
+.management-empty-state h3 { font-size: 16px; font-weight: 650; letter-spacing: -.02em; }
+.management-empty-state p { max-width: 340px; margin: 10px 0 17px; color: var(--muted); font-size: 14px; }
+.management-empty-caption { max-width: 350px; color: #8b93a1; font-size: 12px; line-height: 1.65; }
+.management-empty-state--compact { padding: 28px 14px; }
+.management-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+/* Account editor and module assignments. */
+.management-breadcrumb { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; color: #8b93a1; font-size: 13px; }
+.management-breadcrumb a { color: #687182; text-decoration: none; }
+.management-breadcrumb a:hover { color: var(--gateway-red-dark); }
+.management-user-hero { padding: 18px 20px; border: 1px solid #e1e5ec; border-radius: 18px; background: radial-gradient(ellipse at 85% 20%, #fceef2, transparent 45%), #fff; box-shadow: 0 10px 28px #11182704; }
+.management-user-heading { display: flex; align-items: center; gap: 20px; min-width: 0; }
+.management-detail-avatar { display: grid; place-items: center; flex: none; width: 70px; height: 76px; border: 1px solid #e8ced6; border-radius: 20px; background: linear-gradient(145deg, #fff1f4, #f2dce3); color: #ad3854; box-shadow: inset 0 1px 0 #fff, 0 4px 12px #aa24460a; font-size: 23px; font-weight: 700; letter-spacing: -.05em; }
+.management-workspace .management-user-hero h1 { font-size: clamp(24px, 2.4vw, 30px); }
+.management-user-hero p { margin-top: 7px; font-size: 13px; }
+.management-heading-badges { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; }
+.management-access-overview { display: flex; flex-direction: column; flex: 0 0 190px; gap: 6px; padding-left: 24px; border-left: 1px solid #e7dfe4; }
+.management-access-overview > strong { color: #ad243f; font-size: 30px; font-weight: 700; line-height: 1.2; letter-spacing: -.05em; font-variant-numeric: tabular-nums; }
+.management-access-overview > strong span { color: #a39199; font-size: 17px; font-weight: 500; }
+.management-access-overview > span { color: #7a626c; font-size: 12px; }
+.management-access-overview > small { color: #9b858e; font-size: 11px; line-height: 1.5; }
+.management-access-track { width: 100%; height: 4px; overflow: hidden; margin-top: 6px; border-radius: 4px; background: #f0dfe5; }
+.management-access-track > span { display: block; height: 100%; border-radius: inherit; background: var(--gateway-red); }
+.management-account-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; margin: 0 0 16px; }
+.management-account-grid .management-section-heading { margin-bottom: 22px; }
+.management-account-panel, .management-security-panel { display: flex; flex-direction: column; }
+.management-account-panel > .management-form { flex: 1; }
+.management-form-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); }
+.management-form-footer > .management-button { margin-left: auto; }
+.management-form-footer > .management-muted { max-width: 180px; font-size: 12px; }
+.management-scope { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 18px; padding: 11px 13px; border: 1px solid #e7eaf1; border-radius: 8px; background: #f8f9fc; font-size: 13px; }
+.management-scope span { color: var(--muted); font-size: 12px; }
+.management-scope strong { color: #526078; font-weight: 600; overflow-wrap: anywhere; }
+.management-security-note { display: flex; align-items: flex-start; gap: 11px; padding: 14px; margin-bottom: 20px; border: 1px solid #e6eaf1; border-radius: 10px; background: #f7f9fc; }
+.management-security-icon { flex: none; color: #7b88a0; }
+.management-security-icon svg { width: 21px; height: 21px; }
+.management-security-note strong { font-size: 13px; font-weight: 650; }
+.management-workspace .management-security-note p { margin: 5px 0 0; font-size: 13px; color: var(--muted); }
+.management-security-panel > .management-form { flex: 1; }
+.management-security-panel .management-actions { align-items: center; }
+.management-security-panel .management-actions .management-button { min-height: 40px; padding: 8px 10px; font-size: 12px; }
+.management-notice { padding: 14px 18px; margin: 0 0 24px; border: 1px solid #eed7ae; border-radius: 10px; background: #fffaef; color: #8b632c; font-size: 14px; line-height: 1.65; }
+.management-access-heading { margin-bottom: 16px; }
+.management-count-badge { padding: 7px 10px; border: 1px solid #e5e8ee; border-radius: 7px; background: #f7f8fb; color: #687182; font-size: 12px; white-space: nowrap; }
+.management-module-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.management-module-card { display: flex; flex-direction: column; min-width: 0; padding: 20px; border: 1px solid #dfe5ed; border-radius: 13px; background: linear-gradient(150deg, #fff, #fafbfd); box-shadow: 0 3px 6px #11182703; }
+.management-module-card--assigned { border-top: 3px solid #77b89a; padding-top: 18px; }
+.management-module-card--review { border-top: 3px solid #d6a952; padding-top: 18px; }
+.management-module-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; }
+.management-module-icon { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border: 1px solid #f0dce2; border-radius: 11px; background: #fff0f3; color: #b84460; }
+.management-module-icon svg { width: 25px; height: 25px; }
+.management-module-icon--emerald { color: #34856a; background: #eef8f3; border-color: #dbede3; }
+.management-module-icon--blue { color: #557cae; background: #eff4fc; border-color: #dce5f4; }
+.management-module-icon--amber { color: #ab7a35; background: #fff8eb; border-color: #f1e5ce; }
+.management-assignment-state { padding: 5px 8px; border-radius: 6px; background: #edf0f5; color: #68748a; font-size: 11px; font-weight: 600; line-height: 1.4; }
+.management-assignment-state--assigned { color: #317353; background: #eaf5ee; }
+.management-assignment-state--review { color: #936e26; background: #fff2d8; }
+.management-module-title { margin-bottom: 10px; }
+.management-workspace .management-module-title h3 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -.015em; line-height: 1.55; }
+.management-module-title p { margin: 4px 0 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+.management-assigned-account { display: grid; align-content: start; gap: 5px; padding: 10px; margin-bottom: 12px; border: 1px solid #e7ebf1; border-radius: 8px; background: #fff; overflow-wrap: anywhere; }
+.management-assigned-account > span { color: #8a93a1; font-size: 11px; }
+.management-assigned-account strong { color: #45516a; font-size: 13px; font-weight: 600; line-height: 1.5; }
+.management-assigned-account small { color: #7b8595; font-size: 11px; line-height: 1.6; }
+.management-workspace .management-module-form { margin-top: auto; gap: 12px; }
+.management-module-form .management-button { align-self: stretch; min-height: 38px; padding: 10px; }
+.management-workspace .management-module-form select { font-size: 13px; }
+.management-module-hint { margin: 0 0 14px; color: #818a9a; font-size: 13px; line-height: 1.7; }
+.management-module-hint--warning { color: #99732d; }
+.management-module-remove { align-items: center; padding-top: 11px; }
+.management-text-button { padding: 5px; border: 0; background: transparent; color: #af5165; font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
+.management-text-button:hover { color: var(--gateway-red-dark); }
+.management-access-footnote { padding: 16px 0 0; margin: 20px 0 0; border-top: 1px solid var(--line); color: #8790a0; font-size: 12px; }
+.management-workspace .management-danger-panel { display: flex; align-items: center; justify-content: space-between; gap: 22px; padding: 20px 24px; margin: 24px 0; border-color: #efdae0; background: #fffcfd; box-shadow: none; }
+.management-danger-panel > div { min-width: 0; }
+.management-workspace .management-danger-panel h2 { margin: 0 0 5px; color: #9d3e53; font-size: 15px; font-weight: 650; }
+.management-danger-panel p { margin: 0; color: #957c84; font-size: 13px; overflow-wrap: anywhere; }
+.management-danger-panel > form { flex: none; }
+.management-workspace > .management-back-link { display: inline-block; margin-top: 10px; font-size: 13px; text-decoration: none; }
+.management-workspace > .management-back-link:hover { text-decoration: underline; }
+
+@media (min-width: 1350px) {
+    .management-create-panel .management-field-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .management-create-panel .management-field-grid:first-of-type label:nth-child(2), .management-create-panel .management-field-grid:first-of-type label:nth-child(3) { grid-column: 1 / -1; }
+    .management-create-panel .management-field-grid:has(input[name="password"]) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1150px) {
+    .management-main.management-workspace { padding-inline: 24px; }
+    .management-directory-layout { grid-template-columns: minmax(0, 1fr) 310px; gap: 18px; }
+    .management-workspace .management-panel { padding: 20px; }
+    .management-user-avatar { display: none; }
+    .management-workspace .management-directory-table td { padding-inline: 5px; }
+    .management-directory-table th:first-child { width: 39%; }
+    .management-directory-table th:nth-child(2) { width: 22%; }
+    .management-directory-table th:nth-child(3) { width: 20%; }
+    .management-directory-table th:last-child { width: 19%; }
+    .management-module-grid { gap: 14px; }
+    .management-module-card { padding: 16px; }
+    .management-module-card--assigned, .management-module-card--review { padding-top: 14px; }
+}
+@media (max-width: 950px) {
+    .management-directory-layout { grid-template-columns: minmax(0, 1fr); }
+    .management-create-panel .management-field-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .management-create-panel .management-field-grid:first-of-type label:first-child { grid-column: auto; }
+    .management-create-panel .management-form > .management-button { align-self: flex-end; }
+    .management-user-avatar { display: grid; }
+    .management-account-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+    .management-account-grid .management-field-grid { grid-template-columns: minmax(0, 1fr); }
+    .management-module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .management-summary-grid { gap: 12px; }
+    .management-stat { padding: 18px; }
+    .management-stat-label { font-size: 12px; }
+    .management-stat-note { font-size: 11px; }
+}
+@media (max-width: 700px) {
+    .management-main.management-workspace { padding: 16px 14px 20px; }
+    .management-hero { align-items: flex-start; gap: 16px; }
+    .management-hero > .management-button { align-self: flex-start; min-height: 40px; padding: 9px 11px; font-size: 12px; }
+    .management-hero > .management-button svg { width: 13px; height: 13px; }
+    .management-hero p { font-size: 13px; }
+    .management-workspace .management-panel { padding: 18px; }
+    .management-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .management-stat-value { font-size: 27px; }
+    .management-stat-note { font-size: 12px; }
+    .management-workspace .management-directory-toolbar { flex-wrap: wrap; padding: 13px; }
+    .management-directory-toolbar label { flex: 1 1 100%; }
+    .management-directory-toolbar .management-button { width: 100%; }
+    .management-directory-table { min-width: 560px; }
+    .management-user-avatar { display: none; }
+    .management-pagination { align-items: stretch; }
+    .management-pagination-form { justify-content: flex-end; flex: 1 1 100%; }
+    .management-account-grid { grid-template-columns: minmax(0, 1fr); }
+    .management-account-grid .management-field-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .management-user-hero { align-items: stretch; flex-direction: column; padding: 20px; }
+    .management-detail-avatar { width: 50px; height: 56px; border-radius: 15px; font-size: 18px; }
+    .management-user-heading { align-items: flex-start; gap: 13px; }
+    .management-access-overview { flex-basis: auto; padding: 16px 0 0; border-left: 0; border-top: 1px solid #ede2e6; }
+    .management-access-overview > strong { font-size: 24px; }
+    .management-module-card { padding: 15px; }
+    .management-module-card--assigned, .management-module-card--review { padding-top: 13px; }
+    .management-module-title { min-height: 0; }
+    .management-module-card-top { flex-wrap: wrap; }
+    .management-danger-panel { align-items: flex-start; flex-direction: column; }
+    .management-danger-panel .management-button { white-space: normal; }
+}
+@media (max-width: 480px) {
+    .management-workspace .management-hero h1 { font-size: 26px; }
+    .management-hero:not(.management-user-hero) { flex-direction: column; }
+    .management-hero > .management-button { align-self: auto; }
+    .management-directory-panel > .management-panel-heading { gap: 18px; }
+    .management-database { width: 100%; }
+    .management-create-panel .management-field-grid, .management-account-grid .management-field-grid { grid-template-columns: minmax(0, 1fr); }
+    .management-create-panel .management-form > .management-button { align-self: stretch; }
+    .management-module-grid { grid-template-columns: minmax(0, 1fr); }
+    .management-module-title { min-height: auto; }
+    .management-module-card { padding: 18px; }
+    .management-module-card--assigned, .management-module-card--review { padding-top: 16px; }
+    .management-workspace .management-form input, .management-workspace .management-form select { font-size: 16px; }
+    .management-form-footer { align-items: stretch; }
+    .management-form-footer > .management-button { width: 100%; }
+    .management-form-footer > .management-muted { max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .management-workspace .management-button { transition: none; }
+}

@@ -1,0 +1,12 @@
+
+   PASS  Tests\Feature\VehicleRegistrationWorkflowTest
+  ✓ rfp show renders drag and drop zones and undo button once uploaded                                           0.40s  
+  ✓ active lto staff can undo uploaded document and upload replacement                                           0.05s  
+  ✓ undo requires active lto staff and valid ownership with data set " i t administrator"                        0.10s  
+  ✓ undo requires active lto staff and valid ownership with data set " l t o supervisor"                         0.04s  
+  ✓ undo requires active lto staff and valid ownership with data set "dealer"                                    0.04s  
+  ✓ undo requires active lto staff and valid ownership with data set "inactive staff"                            0.04s  
+
+  Tests:    6 passed (81 assertions)
+  Duration: 0.80s
+

@@ -1,0 +1,9 @@
+﻿chrome.exe : 130643 bytes written to file C:\xampp\htdocs\JR-files\GETMS - Module\tmp\management-qa\locked-desktop.png
+At C:\xampp\htdocs\JR-files\GETMS - Module\tmp\management-qa\capture.ps1:13 char:1
++ & 'C:/Program Files/Google/Chrome/Application/chrome.exe' --headless  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (130643 bytes wr...ked-desktop.png:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[3508:12788:1026/151807.800:ERROR:chrome\browser\web_applications\externally_managed_app_manager.cc:680] 
+https://mail.google.com/mail/installwebapp?usp=chrome_default from install source 1 failed to install with reason 21

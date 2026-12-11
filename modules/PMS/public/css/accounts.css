@@ -1,0 +1,48 @@
+.users-table { min-width: 850px; }
+.user-heading-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+.user-row-actions { display: flex; align-items: center; gap: 8px; }
+.user-row-actions form { margin: 0; }
+.preset-password-note { margin-top: 20px; padding: 16px; border: 1px solid #c5d9fa; border-radius: 8px; background: #f3f7ff; line-height: 1.6; }
+.preset-password-note code { font-size: 14px; }
+.preset-password-note p { margin: 5px 0 0; color: var(--muted); font-size: 12px; }
+.dealer-information { margin-top: 22px; padding: 18px; border: 1px solid var(--line); border-radius: 10px; background: #f8fafc; }
+.dealer-information-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.dealer-information-heading .eyebrow { margin-bottom: 4px; }
+.dealer-information-heading h3 { margin: 0; font: 700 16px/1.35 Montserrat, Inter, sans-serif; }
+.dealer-information-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; margin: 0; }
+.dealer-information-grid div { min-width: 0; }
+.dealer-information-grid dt { margin-bottom: 3px; color: var(--muted); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.dealer-information-grid dd { margin: 0; overflow-wrap: anywhere; line-height: 1.45; }
+.dealer-information-wide { grid-column: 1 / -1; }
+.password-access-panel { margin-top: 20px; }
+.password-access-panel .section-help { margin: 4px 0 18px; color: var(--muted); line-height: 1.6; }
+.password-access-alert { margin-bottom: 16px; }
+.password-option-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.password-option-card { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-width: 0; padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: #f8fafc; }
+.password-option-card h3 { margin: 4px 0 8px; font: 700 16px/1.35 Montserrat, Inter, sans-serif; }
+.password-option-card p:not(.eyebrow) { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.password-option-card form { display: grid; gap: 14px; }
+.password-option-card .form-field { margin: 0; }
+.password-option-card .button { justify-self: start; }
+.password-change-check { display: flex; align-items: flex-start; gap: 9px; color: var(--ink); font-size: 12px; line-height: 1.5; cursor: pointer; }
+.password-change-check input { margin-top: 2px; }
+.account-dialog { width: min(480px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow-y: auto; padding: 28px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink); background: #fff; box-shadow: 0 24px 80px rgba(4,21,35,.25); }
+.account-dialog::backdrop { background: rgba(4,21,35,.65); backdrop-filter: blur(4px); }
+.account-dialog h1, .account-dialog h2 { margin: 10px 0 12px; font: 800 24px/1.25 Montserrat, Inter, sans-serif; }
+.account-dialog > p:not(.eyebrow) { margin: 0 0 22px; color: #56708f; line-height: 1.6; overflow-wrap: anywhere; }
+.account-dialog .form-actions { margin-top: 6px; }
+.account-dialog .form-field small { font-size: 11px; line-height: 1.5; }
+.first-login-dialog[open] { position: fixed; inset: 0; margin: auto; height: fit-content; z-index: 1000; }
+.first-login-dialog[open]:not(:modal) { box-shadow: 0 0 0 100vmax rgba(4,21,35,.65); }
+.first-login-dialog .form-actions .button { width: 100%; }
+.first-login-logout { margin-top: 12px; text-align: center; }
+@media (max-width: 520px) {
+    .user-heading-actions { width: 100%; }
+    .user-heading-actions .button { flex: 1 1 auto; }
+    .account-dialog { padding: 22px 18px; }
+    .account-dialog h1 { font-size: 22px; }
+    .dealer-information-heading { align-items: stretch; flex-direction: column; }
+    .dealer-information-grid { grid-template-columns: 1fr; }
+    .dealer-information-wide { grid-column: auto; }
+    .password-option-grid { grid-template-columns: 1fr; }
+}

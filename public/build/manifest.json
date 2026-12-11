@@ -1,0 +1,21 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-I7HzP9cY.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/fonts/EurostileExtendedBlack.ttf": {
+    "file": "assets/EurostileExtendedBlack-2aYxvR2n.ttf",
+    "src": "resources/fonts/EurostileExtendedBlack.ttf"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Ba2HP8nT.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}

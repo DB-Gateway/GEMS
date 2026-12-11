@@ -1,0 +1,830 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>//common/scripts.isml</script>
+<script defer type="text/javascript" src="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/js/main.js"></script>
+
+    
+        <script defer type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    
+
+    
+        <script defer type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    
+
+    
+        <script defer type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+    
+
+    
+        <script defer type="text/javascript" src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+
+    
+        <script defer type="text/javascript" src="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/js.min/select2.min.js"></script>
+    
+
+    
+        <script defer type="text/javascript" src="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/js/vf3.js"></script>
+    
+
+
+<meta charset=UTF-8>
+
+<meta http-equiv="x-ua-compatible" content="ie=edge">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+    <title>VF 3 | VinFast</title>
+
+
+<meta name="description" content="Commerce Cloud Storefront Reference Architecture"/>
+<meta name="keywords" content="Commerce Cloud Storefront Reference Architecture"/>
+
+
+
+
+<link rel="icon" type="image/x-icon" href="/on/demandware.static/Sites-Vinfast-PH-Site/-/default/dwf7d57515/images/favicon.ico" />
+
+<link rel="stylesheet" href="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/css/global.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"  />
+
+    <link rel="stylesheet" href="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/css.min/select2.min.css"  />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"  />
+
+    <link rel="stylesheet" href="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/css/vf3.css"  />
+
+
+
+
+
+
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5XLBBRDQ');</script>
+<!-- End Google Tag Manager -->
+
+
+
+    
+    <!-- ga4: no events -->
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=null"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'null');
+</script>
+<!-- End Google tag (gtag.js) -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', "895331989318263");
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=895331989318263&ev=PageView&noscript=1" /></noscript>
+<!-- End Meta Pixel Code -->
+
+
+<script type="text/javascript">//<!--
+/* <![CDATA[ (head-active_data.js) */
+var dw = (window.dw || {});
+dw.ac = {
+    _analytics: null,
+    _events: [],
+    _category: "",
+    _searchData: "",
+    _anact: "",
+    _anact_nohit_tag: "",
+    _analytics_enabled: "true",
+    _timeZone: "Asia/Manila",
+    _capture: function(configs) {
+        if (Object.prototype.toString.call(configs) === "[object Array]") {
+            configs.forEach(captureObject);
+            return;
+        }
+        dw.ac._events.push(configs);
+    },
+	capture: function() { 
+		dw.ac._capture(arguments);
+		// send to CQ as well:
+		if (window.CQuotient) {
+			window.CQuotient.trackEventsFromAC(arguments);
+		}
+	},
+    EV_PRD_SEARCHHIT: "searchhit",
+    EV_PRD_DETAIL: "detail",
+    EV_PRD_RECOMMENDATION: "recommendation",
+    EV_PRD_SETPRODUCT: "setproduct",
+    applyContext: function(context) {
+        if (typeof context === "object" && context.hasOwnProperty("category")) {
+        	dw.ac._category = context.category;
+        }
+        if (typeof context === "object" && context.hasOwnProperty("searchData")) {
+        	dw.ac._searchData = context.searchData;
+        }
+    },
+    setDWAnalytics: function(analytics) {
+        dw.ac._analytics = analytics;
+    },
+    eventsIsEmpty: function() {
+        return 0 == dw.ac._events.length;
+    }
+};
+/* ]]> */
+// -->
+</script>
+<script type="text/javascript">//<!--
+/* <![CDATA[ (head-cquotient.js) */
+var CQuotient = window.CQuotient = {};
+CQuotient.clientId = 'blgx-Vinfast-PH';
+CQuotient.realm = 'BLGX';
+CQuotient.siteId = 'Vinfast-PH';
+CQuotient.instanceType = 'prd';
+CQuotient.locale = 'en_PH';
+CQuotient.fbPixelId = '__UNKNOWN__';
+CQuotient.activities = [];
+CQuotient.cqcid='';
+CQuotient.cquid='';
+CQuotient.cqeid='';
+CQuotient.cqlid='';
+CQuotient.apiHost='api.cquotient.com';
+/* Turn this on to test against Staging Einstein */
+/* CQuotient.useTest= true; */
+CQuotient.useTest = ('true' === 'false');
+CQuotient.initFromCookies = function () {
+	var ca = document.cookie.split(';');
+	for(var i=0;i < ca.length;i++) {
+	  var c = ca[i];
+	  while (c.charAt(0)==' ') c = c.substring(1,c.length);
+	  if (c.indexOf('cqcid=') == 0) {
+		CQuotient.cqcid=c.substring('cqcid='.length,c.length);
+	  } else if (c.indexOf('cquid=') == 0) {
+		  var value = c.substring('cquid='.length,c.length);
+		  if (value) {
+		  	var split_value = value.split("|", 3);
+		  	if (split_value.length > 0) {
+			  CQuotient.cquid=split_value[0];
+		  	}
+		  	if (split_value.length > 1) {
+			  CQuotient.cqeid=split_value[1];
+		  	}
+		  	if (split_value.length > 2) {
+			  CQuotient.cqlid=split_value[2];
+		  	}
+		  }
+	  }
+	}
+}
+CQuotient.getCQCookieId = function () {
+	if(window.CQuotient.cqcid == '')
+		window.CQuotient.initFromCookies();
+	return window.CQuotient.cqcid;
+};
+CQuotient.getCQUserId = function () {
+	if(window.CQuotient.cquid == '')
+		window.CQuotient.initFromCookies();
+	return window.CQuotient.cquid;
+};
+CQuotient.getCQHashedEmail = function () {
+	if(window.CQuotient.cqeid == '')
+		window.CQuotient.initFromCookies();
+	return window.CQuotient.cqeid;
+};
+CQuotient.getCQHashedLogin = function () {
+	if(window.CQuotient.cqlid == '')
+		window.CQuotient.initFromCookies();
+	return window.CQuotient.cqlid;
+};
+CQuotient.trackEventsFromAC = function (/* Object or Array */ events) {
+try {
+	if (Object.prototype.toString.call(events) === "[object Array]") {
+		events.forEach(_trackASingleCQEvent);
+	} else {
+		CQuotient._trackASingleCQEvent(events);
+	}
+} catch(err) {}
+};
+CQuotient._trackASingleCQEvent = function ( /* Object */ event) {
+	if (event && event.id) {
+		if (event.type === dw.ac.EV_PRD_DETAIL) {
+			CQuotient.trackViewProduct( {id:'', alt_id: event.id, type: 'raw_sku'} );
+		} // not handling the other dw.ac.* events currently
+	}
+};
+CQuotient.trackViewProduct = function(/* Object */ cqParamData){
+	var cq_params = {};
+	cq_params.cookieId = CQuotient.getCQCookieId();
+	cq_params.userId = CQuotient.getCQUserId();
+	cq_params.emailId = CQuotient.getCQHashedEmail();
+	cq_params.loginId = CQuotient.getCQHashedLogin();
+	cq_params.product = cqParamData.product;
+	cq_params.realm = cqParamData.realm;
+	cq_params.siteId = cqParamData.siteId;
+	cq_params.instanceType = cqParamData.instanceType;
+	cq_params.locale = CQuotient.locale;
+	
+	if(CQuotient.sendActivity) {
+		CQuotient.sendActivity(CQuotient.clientId, 'viewProduct', cq_params);
+	} else {
+		CQuotient.activities.push({activityType: 'viewProduct', parameters: cq_params});
+	}
+};
+/* ]]> */
+// -->
+</script>
+
+
+
+</head>
+<body>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5XLBBRDQ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="page" data-action="Product-VF3" data-querystring="">
+<header class="header-product-page">
+    <div class="header-container container">
+        <div class="d-flex justify-content-between align-items-center">
+            <div class="header-left">
+                <img src="/on/demandware.static/Sites-Vinfast-PH-Site/-/default/dw8baa2832/images/vf3/logoVF3.svg" alt="VINFAST" />
+            </div>
+            <div class="header-middle d-lg-flex d-none">
+                <ul class="vf3-menu">
+                    <li>
+                        <a href="#overview">Overview</a>
+                    </li>
+                    <li>
+                        <a href="#design">Design</a>
+                    </li>
+                    <li>
+                        <a href="#specification">Specification</a>
+                    </li>
+                    <li>
+                        <a href="#prices">Prices</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="header-right">
+                <a href="/reservation" class="btn btn-primary btn-reservation">Reservation</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div role="main" id="maincontent">
+
+    
+    <div class="vf3">
+        <section class="vf3-banner">
+            <picture>
+                <source srcset="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw430934e5/VF3/bg-banner-video.webp"
+                    media="(min-width: 768px)" type="image/svg+xml">
+                <source srcset="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw0a6cc559/VF3/bg-banner-video-mb.webp"
+                    type="image/svg+xml">
+                <img src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw0a6cc559/VF3/bg-banner-video-mb.webp"
+                    alt="VF3">
+            </picture>
+            <div class="vf3-banner--btn d-none d-lg-block">
+                <div class="container-xxl">
+                    <div data-bs-toggle="modal" data-target=".modalVideo" class="btn-play-video">
+                        <div>WATCH NOW</div>
+                        <div>Unbound Imagination</div>
+                    </div>
+                </div>
+            </div>
+            <p>Disclaimer: Actual production vehicles may vary. We reserve the right to make changes without prior
+                notice or obligation.</p>
+        </section>
+        <section id="overview" class="vf3-section1 bg-lazy">
+            <div class="container-xxl">
+                <div class="row">
+                    <div class="col-12 col-lg-5">
+                        <div class="vf3-section1--content">
+                            <div class="bg-vinfastVf3"></div>
+                            <h3>Small car, big value.</h3>
+                            <p>With its minimalist, compact and dynamic design, VinFast VF 3 keeps you riding the wave
+                                of global green mobility, providing valuable experiences on every joyride while shining
+                                your You-nique lifestyle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="vf3-section1--images">
+                <img class="lazy background-img"
+                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwe95dfcb2/VF3/small/VF3bg.webp">
+                <img class="vf3-section1--car"
+                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw7feac594/VF3/vf3-section1--car.webp"
+                    alt="VF 3">
+            </div>
+        </section>
+        <section id="design" class="vf3-section2 bg-lazy">
+            <img class="lazy background-img d-none d-lg-block"
+                src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw36f5085f/VF3/small/vf3-section-2.webp">
+            <div class="container-xxl">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8">
+                        <div class="vf3-section2--title">
+                            <div class="bg-overall_design"></div>
+                            <h3 class="d-block d-lg-none">Exterior</h3>
+                            <p id="pills-exterior-tab-sub" class="subtitle-tab">Beyond an ordinary vehicle, VinFast VF 3
+                                is the game-changing icon of urban living. VF 3’s sleek design breaks a new ground for
+                                city driving, offering unmatched convenience for everyone.</p>
+                            <p id="pills-interior-tab-sub" class="subtitle-tab d-none">VF 3's smart design and
+                                space-maximising interior delivers a worry-free driving experience for all four
+                                passengers. The elegant and youthful interior crafted with the eco-friendly materials,
+                                create a You-nique space for your lifestyle.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="vf3-section2--01">
+                    <ul class="nav nav-pills d-none d-lg-flex" id="pills-tab-vf3" role="tablist">
+                        <li class="nav-item">
+                            <a class="nav-link active" id="pills-exterior-tab" data-bs-toggle="pill"
+                                href="#pills-exterior" role="tab" aria-controls="pills-exterior"
+                                aria-selected="true">Exterior</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" id="pills-interior-tab" data-bs-toggle="pill" href="#pills-interior"
+                                role="tab" aria-controls="pills-interior" aria-selected="false">Interior</a>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="pills-tabContentVF3">
+                        <div class="tab-pane fade show active" id="pills-exterior" role="tabpanel"
+                            aria-labelledby="pills-exterior-tab">
+                            <div class="box-slider">
+                                <div class="slider-view">
+                                    <div>
+                                        <div class="swiper gallery-view">
+                                            <div class="swiper-wrapper">
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw034a5857/VF3/slider/small/slider-vf3.1new.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw94613a9b/VF3/slider/small/slider-vf3.2new.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwdba428e4/VF3/slider/small/slider-vf3.3new.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                                
+                                            </div>
+                                            <div class="swiper-pagination d-block d-lg-none"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slider-thumbs d-none d-lg-block">
+                                    <div class="swiper gallery-thumbs">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw034a5857/VF3/slider/small/slider-vf3.1new.webp"
+                                                    alt="VF 3">
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw94613a9b/VF3/slider/small/slider-vf3.2new.webp"
+                                                    alt="VF 3">
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwdba428e4/VF3/slider/small/slider-vf3.3new.webp"
+                                                    alt="VF 3">
+
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="pills-interior" role="tabpanel"
+                            aria-labelledby="pills-interior-tab">
+                            <div class="vf3-section2--title d-lg-none d-block">
+                                <h3 class="d-block d-lg-none">Interior</h3>
+                                <p>VF 3's smart design and space-maximising interior delivers a worry-free driving
+                                    experience for all four passengers. The elegant and youthful interior crafted with
+                                    the eco-friendly materials, create a You-nique space for your lifestyle.</p>
+                            </div>
+                            <div class="box-slider">
+                                <div class="slider-view">
+                                    <div>
+                                        <div class="swiper gallery-view">
+                                            <div class="swiper-wrapper">
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwece2bd7b/VF3/slider/small/slider-i-vf3.1a.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw586c9ede/VF3/slider/small/slider-i-vf3.2a.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwcc92b53b/VF3/slider/small/slider-i-vf3.3a.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                                <div class="swiper-slide">
+                                                    <img class="lazy"
+                                                        src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwdcab6299/VF3/slider/small/slider-i-vf3.4a.webp"
+                                                        alt="VF 3">
+                                                </div>
+                                            </div>
+                                            <div class="swiper-pagination d-block d-lg-none"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slider-thumbs">
+                                    <div class="swiper gallery-thumbs">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwece2bd7b/VF3/slider/small/slider-i-vf3.1a.webp"
+                                                    alt="VF 3">
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw586c9ede/VF3/slider/small/slider-i-vf3.2a.webp"
+                                                    alt="VF 3">
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwcc92b53b/VF3/slider/small/slider-i-vf3.3a.webp"
+                                                    alt="VF 3">
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <img class="lazy"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwdcab6299/VF3/slider/small/slider-i-vf3.4a.webp"
+                                                    alt="VF 3">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-button-next"></div>
+                                    <div class="swiper-button-prev"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="vf3-section2a bg-lazy">
+            <img class="lazy background-img d-none d-lg-block"
+                src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw07ffb2ad/VF3/small/vf3-section-2a.webp">
+            <div class="container-xxl">
+                <div class="vf3-section2a--02">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-6">
+                            <div class="vf3-section2a--02---title">
+                                <div class="bg-colors"></div>
+                                <h3>Freedom to create,<br />shine with your unique style!</h3>
+                                <p>The diversity and uniqueness of 9 youthful and trendy exterior color choices make VF3
+                                    a perfect fit to let your personality shine.</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="box-color">
+                                <img class="lazy background-img d-block d-lg-none"
+                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw08c4e694/VF3/small/vf3-select-color.webp">
+                                <div class="box-color--item">
+                                    <img src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw455d8737/VF3/colors/view/SummerYellow.webp"
+                                        alt="VF 3">
+                                </div>
+                                <div class="box-color--list">
+                                    <p id="color-name">Summer Yellow</p>
+                                    <ul id="dot-colors">
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw455d8737/VF3/colors/view/SummerYellow.webp"
+                                                class="active">
+                                                <img title="Summer Yellow"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw34379491/VF3/colors/dots/SummerYellow.webp"
+                                                    alt="Summer Yellow">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw5f9932b3/VF3/colors/view/IrisBerry.webp"
+                                                class="">
+                                                <img title="Iris Berry"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw26472e7e/VF3/colors/dots/IrisBerry.webp"
+                                                    alt="Iris Berry">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw3e3c8164/VF3/colors/view/RosePink.webp"
+                                                class="">
+                                                <img title="Rose Pink"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw0a22e98c/VF3/colors/dots/RosePink.webp"
+                                                    alt="Rose Pink">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwa9eea05d/VF3/colors/view/ZenithGrey.webp"
+                                                class="">
+                                                <img title="Zenith Grey"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw87887636/VF3/colors/dots/ZenithGrey.webp"
+                                                    alt="Zenith Grey">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw65a1b52a/VF3/colors/view/ElectricBlue.webp"
+                                                class="">
+                                                <img title="Electric Blue"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw744b728e/VF3/colors/dots/ElectricBlue.webp"
+                                                    alt="Electric Blue">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw1c8b2df7/VF3/colors/view/CrimsonRed.webp"
+                                                class="">
+                                                <img title="Crimson Red"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwd7bd6f48/VF3/colors/dots/CrimsonRed.webp"
+                                                    alt="Crimson Red">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwb7c4db99/VF3/colors/view/AquaticAzure.webp"
+                                                class="">
+                                                <img title="Aquatic Azure"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw0888fd4b/VF3/colors/dots/AquaticAzure.webp"
+                                                    alt="Aquatic Azure">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwca1dd002/VF3/colors/view/UrbanMint.webp"
+                                                class="">
+                                                <img title="Urban Mint"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwa40b26e4/VF3/colors/dots/UrbanMint.webp"
+                                                    alt="Urban Mint">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw4bd25d56/VF3/colors/view/InfinityBlanc.webp"
+                                                class="">
+                                                <img title="Infinity Blanc"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwf4584502/VF3/colors/dots/InfinityBlanc.webp"
+                                                    alt="Infinity Blanc">
+                                            </li>
+                                        
+                                            <li data-url="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwfe4dd827/VF3/colors/view/JetBlack.webp"
+                                                class="">
+                                                <img title="Jet Black"
+                                                    src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwa7a57d04/VF3/colors/dots/JetBlack.webp"
+                                                    alt="Jet Black">
+                                            </li>
+                                        
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="vf3-section2a--03">
+                    <div>
+                        <img class="lazy background-img"
+                            src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw102f7141/VF3/small/vf3_1.webp">
+                        <div class="box-text">
+                            <h3>The new symbol of urban living</h3>
+                            <p>Going beyond an ordinary means of transportation, the VinFast VF 3 is a revolutionary new
+                                symbol of urban living. With its modern design, flexible performance, advanced safety
+                                features, and ultra-low operating costs, the VF 3 introduces a completely new approach
+                                to choosing a daily vehicle, bringing convenience, ease, and exceptional comfort to
+                                everyone.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <img class="lazy background-img"
+                            src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw45db7ec8/VF3/small/vf3_2.webp">
+                        <div class="box-text">
+                            <h3>The VF 3 is more than just an advanced electric vehicle.</h3>
+                            <a class="d-block" href="/reservation">RESERVE NOW</a>
+                        </div>
+                    </div>
+                    <div>
+                        <img class="lazy background-img"
+                            src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwa616fef6/VF3/small/vf3_3.webp">
+                        <div class="box-text">
+                            <h3>Always enough room for everyone!</h3>
+                            <p>VF 3's smart design and space-maximising interior deliver a worry-free driving experience
+                                for all four passengers. The elegant, youthful, crafted with eco-friendly material,
+                                create a You-nique space for your lifestyle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="specification" class="vf3-section3 bg-lazy">
+            <img class="lazy background-img d-none d-lg-block"
+                src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dw45f92fb3/VF3/small/VF3bg3a.webp">
+            <div class="container">
+                <div class="row justify-content-end">
+                    <div class="col-12 col-lg-6">
+                        <div class="specifications">
+                            <div class="bg-specifications_pc d-none d-lg-block"></div>
+                            <div class="bg-specifications m-auto mx-0 d-block d-lg-none"></div>
+                            
+    
+    <div class="content-asset"><!-- dwMarker="content" dwContentID="f91b0be1ab7b7a7fc7d496eaee" -->
+        <table>
+ <tr>
+ <td>Engine</td>
+ <td>01 Motor</td>
+ </tr>
+ <tr>
+ <td>Max. power (hp/kW)</td>
+ <td>30</td>
+ </tr>
+ <tr>
+ <td>Max Torque (Nm)</td>
+ <td>110</td>
+ </tr>
+ <tr>
+ <td>Acceleration</td>
+ <td>5.3 s (0 - 50 km/h)</td>
+ </tr>
+ <tr>
+ <td>Fast Charging</td>
+ <td>36 mins (10% - 70%)</td>
+ </tr>
+ <tr>
+ <td>Drivetrain</td>
+ <td>RWD/Rear-Wheel Drive</td>
+ </tr>
+ </table>
+ <div class="button-group">
+ <a class="view-more" target="_blank" href="https://vingroup.widen.net/view/pdf/63fjzqq0xw/250915_VFPH_VF-3-Brochure-220825_For-view.pdf?t.download=true&u=bqijsb">VIEW MORE</a>
+ </div>
+    </div> <!-- End content-asset -->
+
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img class="lazy car-beep"
+                src="https://shop.vinfastauto.ph/on/demandware.static/-/Sites-Vinfast-PH-Library/default/dwa6c62053/VF3/large/carbeep.webp">
+        </section>
+        <section id="prices" class="vf3-section3a">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-9">
+                        <div class="d-flex align-items-center flex-column">
+                            <p>Option to fit your budget.</p>
+                            <div style="gap: 16px" class="d-flex justify-content-center flex-column flex-lg-row">
+                                <div class="vf3-section3a--box">
+                                    <div>Starting from Price</div>
+                                    <div>₱ 745,000</div>
+                                </div>
+                            </div>
+                            <a href="/reservation?model=VF3">RESERVE NOW</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+    <div class="modal fade modalVideo" tabindex="-1" role="dialog" aria-labelledby="modalVideo" aria-hidden="true">
+        <div class="d-flex align-items-center modal-dialog modal-lg vh-100 mx-auto my-0">
+            <div class="modal-content">
+                <div class="embed-responsive embed-responsive-16by9">
+                    <iframe id="videoVF3" class="embed-responsive-item"
+                        src="https://vingroup.widen.net/s/v5z2czlbvq/tvc_vf3_online_4k_a02-002"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<footer class="global-footer">
+    <div class="app-footer-middle">
+        <div class="container d-flex justify-content-lg-center align-items-lg-center flex-column flex-lg-row">
+            <ul class="nav-social navbar-nav me-auto flex-grow-1 flex-row align-items-center order-lg-0 order-1">
+                <li class="nav-item">
+                    <a target="_blank" class="nav-link" href="https://www.facebook.com/VinFastAuto.Philippines">
+                        <i class="fa-brands fa-square-facebook"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a target="_blank" class="nav-link" href=" https://www.linkedin.com/company/vinfast-auto-philippines/">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </li>
+            </ul>
+            <ul class="nav-secondary-footer navbar-nav me-auto flex-grow-1 flex-row align-items-center order-lg-1 order-0">
+                <li class="nav-item">
+                    <a target="_blank" class="nav-link" href="https://vinfastauto.ph/en/terms-and-conditions">
+                        Terms of use
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a target="_blank" class="nav-link" href="https://vinfastauto.ph/en/privacy-policy">
+                        Privacy Policy
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a target="_blank" class="nav-link" href="https://vinfastauto.ph/en/privacy-policy">
+                        © 2024 VinFast
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a target="_blank" class="nav-link" href="https://vinfastauto.ph/en/promotion-mechanics">
+                        Promotion Mechanics
+                    </a>
+                </li>
+            </ul>
+            
+        </div>
+    </div>
+    <div class="container disclaimer-bottom pb-5 pb-lg-0">
+        <div class="disclaimer-btn mb-0 mb-lg-5 d-flex align-items-center">
+            Legal Disclaimers <i class="fa-solid fa-plus ms-2"></i>
+        </div>
+    </div>
+</footer>
+
+</div>
+<div class="error-messaging"></div>
+<div class="modal-background"></div>
+
+
+
+
+<span class="api-true  tracking-consent"
+    data-caOnline="false"
+    data-url="/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/ConsentTracking-GetContent?cid=tracking_hint"
+    data-reject="/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/ConsentTracking-SetConsent?consent=false"
+    data-accept="/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/ConsentTracking-SetConsent?consent=true"
+    data-acceptText="Yes"
+    data-rejectText="No"
+    data-heading="Tracking Consent"
+    data-tokenName="csrf_token"
+    data-token="z8c4SM4kbzb0GHDF9rsjUMP9nYUrplEeEryQh8SN5KDcIiL1z5Wk3B0YvvpgeZmRTFvDg1OaBMdatsTWLkJ9S-mZPyqJnR1SopumDryIVRK5unwpa2C0_5dwc85jOMGVq_KfnakTn0hVMonYQB_USa_vlz-4rjfqjnV7xhLCaBxPR53WVrc="
+    ></span>
+
+
+<div id="recaptcha-container" data-sitekey="6LdvlTQrAAAAALQvex-T2IVs67_7iEepHQf-Fch8"></div>
+<script>
+    function onloadCallback() {
+        try {
+            grecaptcha.render('recaptcha-container', {
+                'sitekey': "6LdvlTQrAAAAALQvex-T2IVs67_7iEepHQf-Fch8",
+                'badge': 'bottomleft',
+                'size': 'invisible'
+            });
+        } catch (e) {}
+    }
+    function recaptchaCallback(action) {
+        window.grecaptcha = Object.assign(Object.create(Object.getPrototypeOf(window.grecaptcha)), window.grecaptcha);
+        window.grecaptchaSiteKey = "6LdvlTQrAAAAALQvex-T2IVs67_7iEepHQf-Fch8";
+        document.dispatchEvent(new CustomEvent('recaptchaCallback'));
+    }
+</script>
+<script async src="//www.google.com/recaptcha/api.js?onload=recaptchaCallback&render=6LdvlTQrAAAAALQvex-T2IVs67_7iEepHQf-Fch8&hl=en"></script>
+<input type="hidden" name="gcaptchaErrMessage" id="gcaptchaErrMessage" value="There was a problem with your request. Please try again or use a different device." readonly />
+<!-- Demandware Analytics code 1.0 (body_end-analytics-tracking-asynch.js) -->
+<script type="text/javascript">//<!--
+/* <![CDATA[ */
+function trackPage() {
+    try{
+        var trackingUrl = "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/__Analytics-Start";
+        var dwAnalytics = dw.__dwAnalytics.getTracker(trackingUrl);
+        if (typeof dw.ac == "undefined") {
+            dwAnalytics.trackPageView();
+        } else {
+            dw.ac.setDWAnalytics(dwAnalytics);
+        }
+    }catch(err) {};
+}
+/* ]]> */
+// -->
+</script>
+<script type="text/javascript" src="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/internal/jscript/dwanalytics-22.2.js" async="async" onload="trackPage()"></script>
+<!-- Demandware Active Data (body_end-active_data.js) -->
+<script src="/on/demandware.static/Sites-Vinfast-PH-Site/-/en_PH/v1791965914691/internal/jscript/dwac-21.7.1.js" type="text/javascript" async="async"></script><!-- CQuotient Activity Tracking (body_end-cquotient.js) -->
+<script src="https://cdn.cquotient.com/js/v2/gretel.min.js" type="text/javascript" async="async"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"ff388e77fd5f4bfcbf6c077b82f65ef3","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a4dcea4aeac026d1',t:'MTc5MjU1MDYxMQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

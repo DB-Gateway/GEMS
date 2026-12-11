@@ -1,0 +1,1961 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="CLI Arguments" tests="94" assertions="1319" errors="0" failures="8" skipped="0" time="10.763325">
+    <testsuite name="Tests\Feature\ClosedImportDocumentStagingTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" tests="31" assertions="566" errors="0" failures="4" skipped="0" time="3.926078">
+      <testcase name="test_eleven_closed_vehicles_can_stage_pairs_individually_and_import_without_a_large_file_post" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="40" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="117" time="0.701566"/>
+      <testcase name="test_uploading_a_pair_updates_only_the_server_preview_and_reload_shows_its_filenames" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="82" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="20" time="0.096045"/>
+      <testcase name="test_confirmed_import_without_documents_remains_filterable_until_or_and_cr_are_uploaded" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="104" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="42" time="0.194165"/>
+      <testcase name="test_confirming_partial_documents_keeps_saved_files_and_filters_only_incomplete_imports" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="148" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="24" time="0.245288"/>
+      <testcase name="test_import_without_documents_confirmation_still_rejects_invalid_supplied_files" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="173" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="10" time="0.097246"/>
+      <testcase name="test_each_document_saves_independently_and_an_invalid_upload_keeps_the_saved_document" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="187" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="16" time="0.075903"/>
+      <testcase name="test_an_invalid_replacement_keeps_the_previously_staged_pair_available" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="208" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="11" time="0.069363"/>
+      <testcase name="test_staging_rejects_unknown_rows_and_for_request_rows_even_with_forged_closed_status" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="227" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="10" time="0.044765"/>
+      <testcase name="test_invalid_workbook_rows_cannot_be_staged_without_a_reviewed_import" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="241" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="8" time="0.056326"/>
+      <testcase name="test_wrong_tokens_and_another_user_cannot_attach_files_to_the_pending_import" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="253" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="12" time="0.058381"/>
+      <testcase name="test_cancel_removes_the_pending_manifest_and_all_staged_pairs" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="269" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="11" time="0.128475"/>
+      <testcase name="test_only_active_lto_staff_can_upload_pending_registration_documents" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="284" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="3" time="0.052969">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedImportDocumentStagingTest::test_only_active_lto_staff_can_upload_pending_registration_documents&#13;
+Expected response status code [403] but received 422.
+Failed asserting that 422 is identical to 403.&#13;
+&#13;
+The following errors occurred during the last request:
+
+{
+    "message": "This import is no longer available. Upload the workbook again.",
+    "errors": {
+        "token": [
+            "This import is no longer available. Upload the workbook again."
+        ]
+    }
+}
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:175
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:141
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php:289</failure>
+      </testcase>
+      <testcase name="test_a_missing_staged_document_requires_a_replacement_before_import" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="299" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="11" time="0.077877">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedImportDocumentStagingTest::test_a_missing_staged_document_requires_a_replacement_before_import&#13;
+Expected response status code [200] but received 422.
+Failed asserting that 422 is identical to 200.&#13;
+&#13;
+The following errors occurred during the last request:
+
+{
+    "message": "The Official Receipt (OR) is already uploaded. Undo it before uploading a replacement.",
+    "errors": {
+        "closed_documents.2.official_receipt": [
+            "The Official Receipt (OR) is already uploaded. Undo it before uploading a replacement."
+        ]
+    }
+}
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:175
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php:312</failure>
+      </testcase>
+      <testcase name="test_expired_import_removes_staged_documents_and_cannot_be_confirmed" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="319" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="10" time="0.058014"/>
+      <testcase name="test_new_workbook_keeps_the_old_draft_and_documents_with_separate_tokens" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="333" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="16" time="0.098831"/>
+      <testcase name="test_confirming_one_draft_keeps_the_other_workbook_and_its_documents" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="353" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="22" time="0.177684"/>
+      <testcase name="test_minimized_drafts_can_be_switched_after_login_and_cancelled_individually" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="378" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="23" time="0.200930"/>
+      <testcase name="test_expiring_one_draft_preserves_the_newer_draft" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="399" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="11" time="0.167938"/>
+      <testcase name="test_a_workbook_without_warnings_can_be_saved_as_an_additional_draft" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="414" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="11" time="0.100676"/>
+      <testcase name="test_pruning_an_abandoned_manifest_also_removes_its_staged_document_folder" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="425" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="5" time="0.071870"/>
+      <testcase name="test_incomplete_confirmation_keeps_uploaded_pairs_for_the_next_attempt" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="439" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="20" time="0.155903"/>
+      <testcase name="test_failed_persistence_keeps_staged_proofs_and_can_retry_without_reuploading" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="461" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="19" time="0.109270"/>
+      <testcase name="test_historical_cancelled_rfp_does_not_add_pending_approval_steps_to_imported_registration" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="495" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="13" time="0.094284"/>
+      <testcase name="test_review_has_two_drop_containers_and_file_pickers_without_a_save_pair_button" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="524" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="5" time="0.039439">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedImportDocumentStagingTest::test_review_has_two_drop_containers_and_file_pickers_without_a_save_pair_button&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="en"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;meta name="csrf-token" content="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF"&gt;\n
+    &lt;title&gt;Dashboard | Gateway LTO Processing System - GLPS&lt;/title&gt;\n
+    &lt;link rel="icon" type="image/png" href="http://127.0.0.1:8006/images/G-logo-no-bg.png"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/glps.css?v=1792629207"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/gateway-shell.css?v=1792397954"&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/gateway-shell.js?v=1792111463" defer&gt;&lt;/script&gt;\n
+            &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/import-drafts.css?v=1792833597"&gt;\n
+        &lt;script src="http://127.0.0.1:8006/js/import-drafts.js?v=1792833597" defer&gt;&lt;/script&gt;\n
+        &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/unified-processing.css?v=1792833689"&gt;\n
+&lt;style&gt;\n
+    .import-review-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }\n
+    .import-review-heading h2 { margin: 0 0 6px; font-size: 18px; overflow-wrap: anywhere; }\n
+    .import-review-heading p { margin: 0; font-size: 12px; color: #64748b; }\n
+    .import-review-actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px; }\n
+    .import-review-new-draft { position: relative; }\n
+    .import-review-new-draft &gt; summary { list-style: none; }\n
+    .import-review-new-draft &gt; summary::-webkit-details-marker { display: none; }\n
+    .import-review-new-draft form { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; display: grid; gap: 12px; width: min(340px, calc(100vw - 48px)); padding: 16px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; box-shadow: 0 8px 24px rgb(15 23 42 / 12%); }\n
+    .import-review-new-draft label { font-size: 12px; font-weight: 700; }\n
+    @media (max-width: 600px) { .import-review-new-draft form { right: auto; left: 0; } }\n
+    .yana-import-scroll-hint { display: none; }\n
+    .closed-import-documents { margin-bottom: 22px; padding: 20px; border: 1px solid #bbf7d0; border-radius: 10px; background: #f0fdf4; color: #14532d; }\n
+    .closed-import-documents h2 { margin: 0 0 8px; font-size: 17px; }\n
+    .closed-import-documents p { font-size: 13px; line-height: 1.5; }\n
+    .closed-import-vehicle { margin-top: 16px; padding: 16px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; color: #0f172a; }\n
+    .closed-import-vehicle-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }\n
+    .closed-import-vehicle h3 { margin: 0; font-size: 15px; }\n
+    .closed-import-vehicle h3 span { display: inline-block; margin-left: 8px; color: #64748b; font-size: 12px; font-weight: 500; }\n
+    .closed-import-remove-button { flex-shrink: 0; background: #dc2626; border-color: #dc2626; color: #fff; }\n
+    .closed-import-remove-button:hover, .closed-import-remove-button:focus-visible { background: #b91c1c; border-color: #b91c1c; color: #fff; }\n
+    .closed-import-file-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; margin-top: 16px; }\n
+    .closed-import-file-grid label { display: block; margin-bottom: 6px; font-size: 12px; font-weight: 700; }\n
+    .closed-import-file-grid input { width: 100%; }\n
+    .closed-import-drop-zone { padding: 18px; border: 2px dashed #94a3b8; border-radius: 10px; background: #f8fafc; transition: border-color .15s, background .15s; }\n
+    .closed-import-drop-zone:focus-within, .closed-import-drop-zone.is-dragging { border-color: #15803d; background: #dcfce7; }\n
+    .closed-import-drop-zone[aria-busy="true"] { border-color: #2563eb; background: #eff6ff; }\n
+    .closed-import-drop-hint { margin: 8px 0 14px; color: #475569; }\n
+    .closed-import-saved-file { overflow-wrap: anywhere; color: #166534; }\n
+    .closed-import-saved-file[hidden], [data-clear-closed-document-selection][hidden], [data-retry-closed-documents][hidden], [data-closed-document-error][hidden] { display: none; }\n
+    .closed-import-document-error { color: #b91c1c; }\n
+    @media (max-width: 767px) {\n
+        .yana-import-scroll-hint { display: block; }\n
+    }\n
+&lt;/style&gt;\n
+&lt;/head&gt;\n
+&lt;body&gt;\n
+    \n
+    &lt;div class="gateway-shell" id="gatewayShell"&gt;\n
+        &lt;button type="button" class="gateway-mobile-menu-button no-print" id="mobileMenuButton"\n
+    aria-label="Open navigation" aria-expanded="false" aria-controls="gatewaySidebar"&gt;&amp;#9776;&lt;/button&gt;\n
+&lt;button type="button" class="gateway-mobile-menu-overlay no-print" id="mobileMenuOverlay"\n
+    aria-label="Close navigation" tabindex="-1"&gt;&lt;/button&gt;\n
+&lt;aside class="gateway-sidebar no-print" id="gatewaySidebar"&gt;\n
+    &lt;div class="gateway-sidebar-top"&gt;\n
+        &lt;button type="button" class="gateway-collapse-button" id="sidebarCollapseButton"\n
+            title="Hide or show sidebar" aria-label="Hide or show sidebar" aria-controls="gatewaySidebar" aria-expanded="true"&gt;☰&lt;/button&gt;\n
+\n
+        &lt;div class="gateway-brand-panel"&gt;\n
+            &lt;a href="http://127.0.0.1:8006/dashboard" class="gateway-brand-logo" title="GATEWAY LTO SYSTEM"&gt;\n
+                &lt;img src="http://127.0.0.1:8006/images/gateway-logo.png" alt="Gateway Logo"&gt;\n
+            &lt;/a&gt;\n
+            &lt;img class="gateway-brand-name" src="http://127.0.0.1:8006/images/no-bg-gateway-logo.png" alt="Gateway"&gt;\n
+            &lt;p class="gateway-brand-system"&gt;LTO SYSTEM&lt;/p&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;nav class="gateway-menu" aria-label="Main navigation"&gt;\n
+        &lt;span class="gateway-menu-label"&gt;MAIN MENU&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/dashboard" title="Dashboard" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⌂&lt;/span&gt;\n
+            &lt;span&gt;Dashboard&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        &lt;a class="gateway-menu-link is-active"\n
+            href="http://127.0.0.1:8006/lto" title="Units and Payment Requests"  aria-current="page" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;▣&lt;/span&gt;\n
+            &lt;span&gt;Units &amp;amp; Payment Requests&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/rfp/timeline" title="Processing Timeline" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⏱&lt;/span&gt;\n
+            &lt;span&gt;Processing Timeline&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        \n
+        \n
+        \n
+        \n
+        &lt;span class="gateway-menu-label"&gt;ACCOUNT&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/profile" title="My Profile" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;●&lt;/span&gt;\n
+            &lt;span&gt;My Profile&lt;/span&gt;\n
+        &lt;/a&gt;\n
+    &lt;/nav&gt;\n
+\n
+    &lt;div class="gateway-sidebar-bottom"&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/logout" id="logoutForm"&gt;\n
+            &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;            &lt;button type="submit" class="gateway-logout-button" title="Log Out" aria-label="Log Out"&gt;\n
+                &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;&amp;larr;&lt;/span&gt;\n
+                &lt;span&gt;Log Out&lt;/span&gt;\n
+            &lt;/button&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/aside&gt;\n
+\n
+        &lt;div class="gateway-main"&gt;\n
+            &lt;header class="gateway-topbar no-print"&gt;\n
+                &lt;h1 class="gateway-topbar-title"&gt;Gateway LTO Processing System&lt;/h1&gt;\n
+                &lt;a href="http://127.0.0.1:8006/profile" class="gateway-user" title="Open My Profile"&gt;\n
+                    &lt;div class="gateway-user-avatar"&gt;\n
+                                                A\n
+                                            &lt;/div&gt;\n
+                    &lt;div&gt;\n
+                        &lt;p class="gateway-user-name"&gt;Arnulfo Connelly DDS&lt;/p&gt;\n
+                        &lt;p class="gateway-user-role"&gt;LTO Staff&lt;/p&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/a&gt;\n
+            &lt;/header&gt;\n
+            &lt;!-- Alerts --&gt;\n
+            \n
+            &lt;main class="gateway-page glps-content"&gt;\n
+                \n
+                &lt;div style="max-width: 1100px; margin: 0 auto;"&gt;\n
+    &lt;div class="import-review-heading"&gt;\n
+        &lt;div&gt;\n
+            &lt;h2&gt;Vehicle import&lt;/h2&gt;\n
+            &lt;p&gt;5 vehicle(s) &amp;middot; 1 saved draft(s)&lt;/p&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="import-review-actions"&gt;\n
+            &lt;details class="import-review-new-draft"&gt;\n
+                &lt;summary class="btn btn-secondary"&gt;+ New draft&lt;/summary&gt;\n
+                &lt;form method="POST" action="http://127.0.0.1:8006/lto/import" enctype="multipart/form-data"&gt;\n
+                    &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;                    &lt;input type="hidden" name="save_as_draft" value="1"&gt;\n
+                    &lt;label for="newDraftWorkbook"&gt;Excel workbook (.xlsx)&lt;/label&gt;\n
+                    &lt;input type="file" class="form-control" id="newDraftWorkbook" name="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" required&gt;\n
+                    &lt;button type="submit" class="btn btn-primary btn-sm"&gt;Create draft&lt;/button&gt;\n
+                &lt;/form&gt;\n
+            &lt;/details&gt;\n
+            &lt;form method="POST" action="http://127.0.0.1:8006/lto/import/minimize"&gt;\n
+                &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;                &lt;input type="hidden" name="token" value="612cafb0-9fe8-4814-ae98-474621571574"&gt;\n
+                &lt;input type="hidden" name="return_to" value="lto"&gt;\n
+                &lt;button type="submit" class="btn btn-secondary" data-minimize-import aria-label="Minimize import to the Draft circle"&gt;\n
+                    &lt;svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"&gt;&lt;path stroke-linecap="round" stroke-width="2" d="M5 18h14"/&gt;&lt;/svg&gt;\n
+                    Minimize\n
+                &lt;/button&gt;\n
+            &lt;/form&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+        &lt;div data-closed-import-notice role="status" style="background: #fffbeb; border: 1px solid #fcd34d; padding: 16px; border-radius: 8px; margin-bottom: 20px; color: #92400e; font-size: 13px;" &gt;\n
+        &lt;p style="margin: 0;"&gt;&lt;strong&gt;&lt;span data-closed-import-missing-count&gt;1&lt;/span&gt; Closed vehicle record(s) still need OR/CR documents uploaded.&lt;/strong&gt;&lt;/p&gt;\n
+        &lt;p style="margin: 6px 0 0;"&gt;You can confirm the import now and upload the missing documents later. These records will appear under Ready for OR/CR Upload.&lt;/p&gt;\n
+    &lt;/div&gt;\n
+\n
+    \n
+    &lt;form id="confirmYanaImport" method="POST" action="http://127.0.0.1:8006/lto/import/confirm" enctype="multipart/form-data"&gt;\n
+        &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;        &lt;input type="hidden" name="token" value="612cafb0-9fe8-4814-ae98-474621571574"&gt;\n
+        &lt;input type="hidden" name="confirmed" value="1"&gt;\n
+        &lt;input type="hidden" name="import_without_documents" id="confirmImportWithoutDocuments" value="0"&gt;\n
+                    &lt;section id="closed-import-documents" aria-labelledby="closedImportDocumentsTitle" class="closed-import-documents"&gt;\n
+                &lt;h2 id="closedImportDocumentsTitle"&gt;Registration documents for Closed imports&lt;/h2&gt;\n
+                                                                        &lt;article class="closed-import-vehicle" aria-labelledby="closed-import-heading-2" data-closed-import-row="2" data-documents-staged="false"&gt;\n
+                        &lt;div class="closed-import-vehicle-header"&gt;\n
+                            &lt;h3 id="closed-import-heading-2"&gt;CS STAGED-001 &lt;span&gt;Worksheet record 2&lt;/span&gt;&lt;/h3&gt;\n
+                            &lt;button type="submit" class="btn btn-secondary closed-import-remove-button" form="removeImportRecord-2" aria-label="Remove CS No. STAGED-001 from this import"&gt;Remove record&lt;/button&gt;\n
+                        &lt;/div&gt;\n
+                        &lt;p&gt;&lt;strong&gt;Customer 001&lt;/strong&gt; &amp;middot; MG OTIS &amp;middot; MG 5&lt;/p&gt;\n
+                        &lt;span class="badge" style="background: #dcfce7; color: #166534;"&gt;Imported as Registered&lt;/span&gt;\n
+                        &lt;p data-closed-document-status role="status" style="font-weight: 700;"&gt;OR and CR can be uploaded now or after importing. Each file saves automatically.&lt;/p&gt;\n
+                        &lt;div class="closed-import-file-grid"&gt;\n
+                                                                                            &lt;div class="closed-import-drop-zone" data-document-drop-zone="official_receipt"&gt;\n
+                                    &lt;label for="closed-import-2-official_receipt"&gt;Official receipt (OR)&lt;/label&gt;\n
+                                    &lt;p class="closed-import-drop-hint"&gt;Drop OR here, or choose a file below&lt;/p&gt;\n
+                                    &lt;p class="closed-import-saved-file" data-staged-document="official_receipt"  hidden &gt;Saved: &lt;span&gt;&lt;/span&gt; &lt;button type="button" class="btn btn-secondary closed-import-undo-document" data-undo-staged-document="official_receipt" data-undo-url="http://127.0.0.1:8006/lto/import/documents/undo"  hidden &gt;Undo&lt;/button&gt;&lt;/p&gt;\n
+                                    &lt;input type="file" class="form-control" id="closed-import-2-official_receipt" form="closedDocsForm-2" name="closed_documents[2][official_receipt]" data-document-type="official_receipt" accept="application/pdf,image/jpeg,image/png,.pdf,.jpg,.jpeg,.png" aria-describedby="closed-import-file-help"  &gt;\n
+                                                                    &lt;/div&gt;\n
+                                                                                            &lt;div class="closed-import-drop-zone" data-document-drop-zone="certificate_of_registration"&gt;\n
+                                    &lt;label for="closed-import-2-certificate_of_registration"&gt;Certificate of registration (CR)&lt;/label&gt;\n
+                                    &lt;p class="closed-import-drop-hint"&gt;Drop CR here, or choose a file below&lt;/p&gt;\n
+                                    &lt;p class="closed-import-saved-file" data-staged-document="certificate_of_registration"  hidden &gt;Saved: &lt;span&gt;&lt;/span&gt; &lt;button type="button" class="btn btn-secondary closed-import-undo-document" data-undo-staged-document="certificate_of_registration" data-undo-url="http://127.0.0.1:8006/lto/import/documents/undo"  hidden &gt;Undo&lt;/button&gt;&lt;/p&gt;\n
+                                    &lt;input type="file" class="form-control" id="closed-import-2-certificate_of_registration" form="closedDocsForm-2" name="closed_documents[2][certificate_of_registration]" data-document-type="certificate_of_registration" accept="application/pdf,image/jpeg,image/png,.pdf,.jpg,.jpeg,.png" aria-describedby="closed-import-file-help"  &gt;\n
+                                                                    &lt;/div&gt;\n
+                                                    &lt;/div&gt;\n
+                        &lt;p class="closed-import-document-error" data-closed-document-error role="alert" hidden&gt;&lt;/p&gt;\n
+                        &lt;div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px;"&gt;\n
+                            &lt;button type="button" class="btn btn-secondary" data-retry-closed-documents hidden&gt;Retry upload&lt;/button&gt;\n
+                            &lt;button type="button" class="btn btn-secondary" data-clear-closed-document-selection hidden&gt;Discard unsaved selection&lt;/button&gt;\n
+                        &lt;/div&gt;\n
+                    &lt;/article&gt;\n
+                                &lt;noscript&gt;&lt;p class="closed-import-document-error"&gt;Enable JavaScript to upload and automatically save OR and CR documents.&lt;/p&gt;&lt;/noscript&gt;\n
+            &lt;/section&gt;\n
+                &lt;p class="yana-import-scroll-hint" style="margin: 0 0 8px; font-size: 12px; color: #64748b;"&gt;Scroll the table sideways to review source statuses.&lt;/p&gt;\n
+                &lt;div class="table-card"&gt;\n
+            &lt;div class="table-responsive" tabindex="0" role="region" aria-label="YANA records requiring import confirmation"&gt;\n
+                &lt;table class="glps-table"&gt;\n
+                    &lt;thead&gt;\n
+                        &lt;tr&gt;\n
+                            &lt;th&gt;Worksheet Record&lt;/th&gt;\n
+                            &lt;th&gt;CS No.&lt;/th&gt;\n
+                            &lt;th&gt;Customer&lt;/th&gt;\n
+                            &lt;th&gt;Source Status&lt;/th&gt;\n
+                            &lt;th&gt;Status to Save&lt;/th&gt;\n
+                        &lt;/tr&gt;\n
+                    &lt;/thead&gt;\n
+                    &lt;tbody&gt;\n
+                                                    &lt;tr&gt;\n
+                                &lt;td&gt;2&lt;/td&gt;\n
+                                &lt;td style="font-family: monospace;"&gt;\n
+                                    STAGED-001\n
+                                                                    &lt;/td&gt;\n
+                                &lt;td&gt;Customer 001&lt;/td&gt;\n
+                                &lt;td&gt;Closed&lt;/td&gt;\n
+                                &lt;td&gt;\n
+                                    Closed\n
+                                &lt;/td&gt;\n
+                            &lt;/tr&gt;\n
+                                            &lt;/tbody&gt;\n
+                &lt;/table&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+            &lt;/form&gt;\n
+\n
+            &lt;form id="closedDocsForm-2" method="POST" action="http://127.0.0.1:8006/lto/import/documents" enctype="multipart/form-data" data-closed-document-form="2" hidden&gt;\n
+            &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;            &lt;input type="hidden" name="token" value="612cafb0-9fe8-4814-ae98-474621571574"&gt;\n
+            &lt;input type="hidden" name="row" value="2"&gt;\n
+        &lt;/form&gt;\n
+        &lt;form id="removeImportRecord-2" method="POST" action="http://127.0.0.1:8006/lto/import/remove-record" onsubmit="return window.confirm('Remove this record and any saved OR/CR documents from the pending import?')" hidden&gt;\n
+            &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;            &lt;input type="hidden" name="token" value="612cafb0-9fe8-4814-ae98-474621571574"&gt;\n
+            &lt;input type="hidden" name="row" value="2"&gt;\n
+        &lt;/form&gt;\n
+    \n
+    &lt;div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-top: 20px;"&gt;\n
+        &lt;form id="cancelYanaImport" method="POST" action="http://127.0.0.1:8006/lto/import/cancel"&gt;\n
+            &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;            &lt;input type="hidden" name="token" value="612cafb0-9fe8-4814-ae98-474621571574"&gt;\n
+            &lt;button type="submit" class="btn btn-secondary"&gt;Cancel Import&lt;/button&gt;\n
+        &lt;/form&gt;\n
+                    &lt;button type="submit" form="confirmYanaImport" class="btn btn-primary" id="confirmYanaImportButton"&gt;\n
+                                    Confirm and Import 5 Record(s)\n
+                            &lt;/button&gt;\n
+            &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    \n
+                &lt;/main&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+            &lt;details class="import-draft-dock no-print" data-import-draft-dock&gt;\n
+    &lt;summary class="import-draft-circle" aria-label="Draft: 1 saved import drafts" aria-controls="savedImportDrafts"&gt;\n
+        &lt;span&gt;Draft&lt;/span&gt;\n
+        &lt;strong data-import-draft-count&gt;1&lt;/strong&gt;\n
+    &lt;/summary&gt;\n
+    &lt;section class="import-draft-panel" id="savedImportDrafts" aria-labelledby="savedImportDraftsTitle"&gt;\n
+        &lt;div class="import-draft-panel-heading"&gt;\n
+            &lt;h2 id="savedImportDraftsTitle"&gt;Saved drafts &lt;span&gt;1&lt;/span&gt;&lt;/h2&gt;\n
+            &lt;button type="button" class="import-draft-panel-close" data-close-import-drafts aria-label="Minimize saved drafts"&gt;&amp;minus;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;ul class="import-draft-list"&gt;\n
+                            &lt;li class="import-draft-item"&gt;\n
+                    &lt;h3&gt;registered-vehicles.xlsx&lt;/h3&gt;\n
+                    &lt;p&gt;Draft #1 &amp;middot; 5 vehicle(s)&lt;/p&gt;\n
+                                            &lt;p&gt;0 of 1 Closed vehicles have OR and CR saved&lt;/p&gt;\n
+                                        &lt;p class="import-draft-expiry"&gt;Until Oct 31, 2026 5:23 PM (PH)&lt;/p&gt;\n
+                    &lt;div class="import-draft-item-actions"&gt;\n
+                        &lt;a class="btn btn-primary btn-sm" href="http://127.0.0.1:8006/lto/import?token=612cafb0-9fe8-4814-ae98-474621571574"  aria-current="page" &gt;Continue import&lt;/a&gt;\n
+                        &lt;form method="POST" action="http://127.0.0.1:8006/lto/import/cancel"&gt;\n
+                            &lt;input type="hidden" name="_token" value="zetv4gdNR0kiSyGt8Dss4rDtIsRpMFZgs9EzKrmF" autocomplete="off"&gt;                            &lt;input type="hidden" name="token" value="612cafb0-9fe8-4814-ae98-474621571574"&gt;\n
+                                                        &lt;button type="submit" class="btn btn-secondary btn-sm"&gt;Cancel import&lt;/button&gt;\n
+                        &lt;/form&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/li&gt;\n
+                    &lt;/ul&gt;\n
+        &lt;a class="import-draft-new-link" href="http://127.0.0.1:8006/lto?open_import=1"&gt;+ New draft&lt;/a&gt;\n
+    &lt;/section&gt;\n
+&lt;/details&gt;\n
+        &lt;script src="http://127.0.0.1:8006/js/unified-processing.js?v=1792633235" defer&gt;&lt;/script&gt;\n
+&lt;script src="http://127.0.0.1:8006/js/lto-import-review.js?v=1792833597" defer&gt;&lt;/script&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 21229) contains "Each document saves automatically." [ASCII](length: 34).
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:710
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php:530</failure>
+      </testcase>
+      <testcase name="test_partial_document_progress_survives_logout_and_returns_on_the_account_dashboard" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="535" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="25" time="0.143244"/>
+      <testcase name="test_minimizing_keeps_saved_documents_and_offers_the_draft_in_lto_across_login" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="557" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="36" time="0.221457"/>
+      <testcase name="test_minimizing_requires_the_owners_valid_token_and_import_permission" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="588" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="15" time="0.089591"/>
+      <testcase name="test_another_account_cannot_view_continue_or_cancel_the_owners_draft" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="607" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="16" time="0.064875"/>
+      <testcase name="test_cancelling_from_dashboard_removes_the_draft_and_documents_and_returns_to_dashboard" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="622" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="11" time="0.078117"/>
+      <testcase name="test_expired_account_drafts_are_removed_instead_of_offering_dashboard_continue" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="635" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="9" time="0.081985"/>
+      <testcase name="test_replacing_only_one_document_keeps_the_other_saved_document" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php" line="647" class="Tests\Feature\ClosedImportDocumentStagingTest" classname="Tests.Feature.ClosedImportDocumentStagingTest" assertions="4" time="0.073600">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedImportDocumentStagingTest::test_replacing_only_one_document_keeps_the_other_saved_document&#13;
+Expected response status code [200] but received 422.
+Failed asserting that 422 is identical to 200.&#13;
+&#13;
+The following errors occurred during the last request:
+
+{
+    "message": "The Official Receipt (OR) is already uploaded. Undo it before uploading a replacement.",
+    "errors": {
+        "closed_documents.2.official_receipt": [
+            "The Official Receipt (OR) is already uploaded. Undo it before uploading a replacement."
+        ]
+    }
+}
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:175
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:16
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedImportDocumentStagingTest.php:652</failure>
+      </testcase>
+    </testsuite>
+    <testsuite name="Tests\Feature\YanaImportTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" tests="32" assertions="366" errors="0" failures="0" skipped="0" time="4.385667">
+      <testcase name="test_five_for_request_rows_import_immediately_without_creating_a_pending_review" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="34" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="17" time="0.100314"/>
+      <testsuite name="Tests\Feature\YanaImportTest::test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal" tests="6" assertions="108" errors="0" failures="0" skipped="0" time="0.468471">
+        <testcase name="test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal with data set &quot;upper case&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="48" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.087810"/>
+        <testcase name="test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal with data set &quot;lower case&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="48" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.066511"/>
+        <testcase name="test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal with data set &quot;extra internal spaces&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="48" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.075404"/>
+        <testcase name="test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal with data set &quot;misspelling&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="48" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.071052"/>
+        <testcase name="test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal with data set &quot;misspelled closed&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="48" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.082435"/>
+        <testcase name="test_invalid_status_fails_the_whole_upload_and_opens_the_error_modal with data set &quot;blank&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="48" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.085258"/>
+      </testsuite>
+      <testcase name="test_fewer_than_five_rows_fail_without_counting_titles_headers_or_empty_rows" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="79" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="5" time="0.074691"/>
+      <testcase name="test_missing_status_column_fails_instead_of_assuming_or_requesting_a_status" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="90" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="8" time="0.061531"/>
+      <testcase name="test_invalid_status_must_be_corrected_in_a_reuploaded_workbook" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="103" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="11" time="0.112405"/>
+      <testcase name="test_closed_rows_pause_the_whole_import_and_show_physical_workbook_rows" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="117" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.076918"/>
+      <testcase name="test_closed_upload_cannot_bypass_an_existing_active_rfp_or_change_its_snapshots" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="141" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="11" time="0.070282"/>
+      <testcase name="test_confirm_imports_closed_rows_as_registered_with_documents_and_keeps_completed_payment_snapshots" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="169" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="23" time="0.065457"/>
+      <testcase name="test_cancel_discards_the_pending_upload_without_importing_any_rows" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="209" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="9" time="0.076651"/>
+      <testsuite name="Tests\Feature\YanaImportTest::test_unknown_model_or_color_still_requires_acknowledgment_for_an_otherwise_valid_upload" tests="2" assertions="30" errors="0" failures="0" skipped="0" time="0.204486">
+        <testcase name="test_unknown_model_or_color_still_requires_acknowledgment_for_an_otherwise_valid_upload with data set &quot;unknown model&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="223" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="15" time="0.102464"/>
+        <testcase name="test_unknown_model_or_color_still_requires_acknowledgment_for_an_otherwise_valid_upload with data set &quot;unknown color&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="223" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="15" time="0.102022"/>
+      </testsuite>
+      <testcase name="test_new_upload_preserves_prior_review_and_selecting_each_draft_uses_its_own_token" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="251" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="22" time="0.192352"/>
+      <testcase name="test_invalid_upload_keeps_the_old_pending_review" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="275" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="9" time="0.123806"/>
+      <testcase name="test_downloaded_template_leaves_import_preset_instructions_on_the_website" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="287" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="11" time="1.295382"/>
+      <testcase name="test_confirm_requires_acknowledgment_and_ignores_submitted_vehicle_and_status_overrides" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="313" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="18" time="0.116620"/>
+      <testcase name="test_invalid_token_does_not_import_or_consume_the_valid_pending_upload" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="340" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="11" time="0.107439"/>
+      <testcase name="test_expired_pending_upload_cannot_be_confirmed_and_its_file_is_deleted" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="352" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="8" time="0.076757"/>
+      <testcase name="test_another_user_cannot_confirm_pending_upload_from_the_same_session" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="367" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="5" time="0.055914"/>
+      <testcase name="test_successfully_confirmed_token_cannot_be_replayed" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="375" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="8" time="0.111401"/>
+      <testcase name="test_large_valid_upload_preserves_the_last_closed_status_and_physical_row" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="386" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="11" time="0.853441"/>
+      <testcase name="test_dealer_cannot_start_or_confirm_vehicle_import" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="403" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="4" time="0.043322"/>
+      <testsuite name="Tests\Feature\YanaImportTest::test_editing_vehicle_status_accepts_only_for_request_or_closed" tests="5" assertions="15" errors="0" failures="0" skipped="0" time="0.079888">
+        <testcase name="test_editing_vehicle_status_accepts_only_for_request_or_closed with data set #0" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="415" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="3" time="0.015621"/>
+        <testcase name="test_editing_vehicle_status_accepts_only_for_request_or_closed with data set #1" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="415" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="3" time="0.014092"/>
+        <testcase name="test_editing_vehicle_status_accepts_only_for_request_or_closed with data set #2" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="415" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="3" time="0.015579"/>
+        <testcase name="test_editing_vehicle_status_accepts_only_for_request_or_closed with data set #3" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="415" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="3" time="0.018410"/>
+        <testcase name="test_editing_vehicle_status_accepts_only_for_request_or_closed with data set #4" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="415" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="3" time="0.016186"/>
+      </testsuite>
+      <testcase name="test_manual_creation_starts_for_request_without_overriding_internal_workflow_status" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\YanaImportTest.php" line="433" class="Tests\Feature\YanaImportTest" classname="Tests.Feature.YanaImportTest" assertions="4" time="0.018140"/>
+    </testsuite>
+    <testsuite name="Tests\Feature\ClosedVehicleImportTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" tests="31" assertions="387" errors="0" failures="4" skipped="0" time="2.451580">
+      <testcase name="test_closed_rows_are_staged_for_per_vehicle_documents_before_any_entries_are_saved" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="40" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="11" time="0.067410"/>
+      <testcase name="test_review_reload_keeps_the_closed_document_requirement_and_original_physical_rows" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="54" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="6" time="0.075789"/>
+      <testcase name="test_missing_closed_documents_rejects_the_entire_mixed_batch" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="66" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="31" time="0.051867"/>
+      <testcase name="test_a_receipt_without_its_certificate_does_not_complete_a_closed_row" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="103" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="13" time="0.043632"/>
+      <testcase name="test_each_closed_row_requires_its_own_pair_instead_of_sharing_another_rows_documents" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="115" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="14" time="0.075734"/>
+      <testcase name="test_documents_keyed_to_a_different_physical_row_cannot_satisfy_the_closed_row" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="126" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="14" time="0.043671"/>
+      <testsuite name="Tests\Feature\ClosedVehicleImportTest::test_invalid_proofs_reject_all_rows_before_saving_files" tests="3" assertions="39" errors="0" failures="0" skipped="0" time="0.132886">
+        <testcase name="test_invalid_proofs_reject_all_rows_before_saving_files with data set &quot;plain text pretending to be PDF&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="147" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="13" time="0.045392"/>
+        <testcase name="test_invalid_proofs_reject_all_rows_before_saving_files with data set &quot;unsupported extension&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="147" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="13" time="0.043912"/>
+        <testcase name="test_invalid_proofs_reject_all_rows_before_saving_files with data set &quot;over ten megabytes&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="147" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="13" time="0.043583"/>
+      </testsuite>
+      <testcase name="test_closed_confirmation_records_registration_proofs_and_provenance_without_an_rfp" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="164" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="33" time="0.063335"/>
+      <testcase name="test_a_fully_closed_batch_never_reserves_request_series_or_creates_approvals" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="194" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="16" time="0.115711"/>
+      <testcase name="test_registration_proofs_can_be_a_real_png_image_and_pdf" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="215" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="6" time="0.067945"/>
+      <testcase name="test_imported_registration_is_identifiable_on_the_table_and_vehicle_details" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="228" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="7" time="0.097617">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedVehicleImportTest::test_imported_registration_is_identifiable_on_the_table_and_vehicle_details&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="en"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;meta name="csrf-token" content="a8YFO2nYccnPOQqGZD1q5JIZRI7bwG9GnNZzzgj1"&gt;\n
+    &lt;title&gt;Dashboard | Gateway LTO Processing System - GLPS&lt;/title&gt;\n
+    &lt;link rel="icon" type="image/png" href="http://127.0.0.1:8006/images/G-logo-no-bg.png"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/glps.css?v=1792629207"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/gateway-shell.css?v=1792397954"&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/gateway-shell.js?v=1792111463" defer&gt;&lt;/script&gt;\n
+            &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/rfp.css?v=1792808063"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/unified-processing.css?v=1792833689"&gt;\n
+&lt;/head&gt;\n
+&lt;body&gt;\n
+    \n
+    &lt;div class="gateway-shell" id="gatewayShell"&gt;\n
+        &lt;button type="button" class="gateway-mobile-menu-button no-print" id="mobileMenuButton"\n
+    aria-label="Open navigation" aria-expanded="false" aria-controls="gatewaySidebar"&gt;&amp;#9776;&lt;/button&gt;\n
+&lt;button type="button" class="gateway-mobile-menu-overlay no-print" id="mobileMenuOverlay"\n
+    aria-label="Close navigation" tabindex="-1"&gt;&lt;/button&gt;\n
+&lt;aside class="gateway-sidebar no-print" id="gatewaySidebar"&gt;\n
+    &lt;div class="gateway-sidebar-top"&gt;\n
+        &lt;button type="button" class="gateway-collapse-button" id="sidebarCollapseButton"\n
+            title="Hide or show sidebar" aria-label="Hide or show sidebar" aria-controls="gatewaySidebar" aria-expanded="true"&gt;☰&lt;/button&gt;\n
+\n
+        &lt;div class="gateway-brand-panel"&gt;\n
+            &lt;a href="http://127.0.0.1:8006/dashboard" class="gateway-brand-logo" title="GATEWAY LTO SYSTEM"&gt;\n
+                &lt;img src="http://127.0.0.1:8006/images/gateway-logo.png" alt="Gateway Logo"&gt;\n
+            &lt;/a&gt;\n
+            &lt;img class="gateway-brand-name" src="http://127.0.0.1:8006/images/no-bg-gateway-logo.png" alt="Gateway"&gt;\n
+            &lt;p class="gateway-brand-system"&gt;LTO SYSTEM&lt;/p&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;nav class="gateway-menu" aria-label="Main navigation"&gt;\n
+        &lt;span class="gateway-menu-label"&gt;MAIN MENU&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/dashboard" title="Dashboard" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⌂&lt;/span&gt;\n
+            &lt;span&gt;Dashboard&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        &lt;a class="gateway-menu-link is-active"\n
+            href="http://127.0.0.1:8006/lto" title="Units and Payment Requests"  aria-current="page" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;▣&lt;/span&gt;\n
+            &lt;span&gt;Units &amp;amp; Payment Requests&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/rfp/timeline" title="Processing Timeline" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⏱&lt;/span&gt;\n
+            &lt;span&gt;Processing Timeline&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        \n
+        \n
+        \n
+        \n
+        &lt;span class="gateway-menu-label"&gt;ACCOUNT&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/profile" title="My Profile" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;●&lt;/span&gt;\n
+            &lt;span&gt;My Profile&lt;/span&gt;\n
+        &lt;/a&gt;\n
+    &lt;/nav&gt;\n
+\n
+    &lt;div class="gateway-sidebar-bottom"&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/logout" id="logoutForm"&gt;\n
+            &lt;input type="hidden" name="_token" value="a8YFO2nYccnPOQqGZD1q5JIZRI7bwG9GnNZzzgj1" autocomplete="off"&gt;            &lt;button type="submit" class="gateway-logout-button" title="Log Out" aria-label="Log Out"&gt;\n
+                &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;&amp;larr;&lt;/span&gt;\n
+                &lt;span&gt;Log Out&lt;/span&gt;\n
+            &lt;/button&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/aside&gt;\n
+\n
+        &lt;div class="gateway-main"&gt;\n
+            &lt;header class="gateway-topbar no-print"&gt;\n
+                &lt;h1 class="gateway-topbar-title"&gt;Units and Payment Requests&lt;/h1&gt;\n
+                &lt;a href="http://127.0.0.1:8006/profile" class="gateway-user" title="Open My Profile"&gt;\n
+                    &lt;div class="gateway-user-avatar"&gt;\n
+                                                H\n
+                                            &lt;/div&gt;\n
+                    &lt;div&gt;\n
+                        &lt;p class="gateway-user-name"&gt;Hilton Lind&lt;/p&gt;\n
+                        &lt;p class="gateway-user-role"&gt;LTO Staff&lt;/p&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/a&gt;\n
+            &lt;/header&gt;\n
+            &lt;!-- Alerts --&gt;\n
+                        &lt;div class="no-print" style="padding: 16px 24px 0;"&gt;\n
+                                    &lt;div style="background: #dcfce7; border: 1px solid #86efac; color: #166534; padding: 12px 16px; border-radius: 8px; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 12px;"&gt;\n
+                        &lt;svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/&gt;&lt;/svg&gt;\n
+                        &lt;span&gt;Import completed: 5 unit(s) imported/updated successfully. 0 skipped.&lt;/span&gt;\n
+                    &lt;/div&gt;\n
+                \n
+                \n
+                            &lt;/div&gt;\n
+            \n
+            &lt;main class="gateway-page glps-content"&gt;\n
+                \n
+                    &lt;div class="unified-page"&gt;\n
+    &lt;div class="unified-heading"&gt;\n
+        &lt;div&gt;\n
+\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-actions"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-export-table data-export-url="http://127.0.0.1:8006/lto/export/table" title="Export the rows and columns currently shown in the table"&gt;\n
+                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/&gt;&lt;/svg&gt;\n
+                Export\n
+            &lt;/button&gt;\n
+                            &lt;button type="button" class="btn btn-secondary" data-open-dialog="importModal"&gt;Import Excel (.xlsx)&lt;/button&gt;\n
+                                        &lt;a href="http://127.0.0.1:8006/lto/create" class="btn btn-primary"&gt;New Entry&lt;/a&gt;\n
+                    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;div class="toolbar-card unified-toolbar unified-toolbar--lto"&gt;\n
+        &lt;form method="GET" action="http://127.0.0.1:8006/lto" data-processing-filters&gt;\n
+                                                                                                                        &lt;div class="unified-filter-primary unified-lto-filter-grid"&gt;\n
+                &lt;label class="unified-search-label" for="processingSearch"&gt;Search vehicles and requests\n
+                    &lt;span class="unified-search-control"&gt;\n
+                        &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m21 21-5-5m2-6a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/&gt;&lt;/svg&gt;\n
+                        &lt;input type="search" id="processingSearch" class="form-control" name="search" value="" placeholder="CS no., customer, model, RFP, series or payee…"&gt;\n
+                    &lt;/span&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Brand\n
+                    &lt;select class="form-control" name="brand"&gt;\n
+                        &lt;option value=""&gt;All brands&lt;/option&gt;\n
+                        &lt;option value="MG" &gt;MG&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Branch\n
+                    &lt;select class="form-control" name="branch"&gt;\n
+                        &lt;option value=""&gt;All branches&lt;/option&gt;\n
+                        &lt;option value="MG OTIS" &gt;MG OTIS&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Region\n
+                    &lt;select class="form-control" name="area"&gt;\n
+                        &lt;option value=""&gt;All regions&lt;/option&gt;\n
+                        &lt;option value="NCR" &gt;NCR&lt;/option&gt;&lt;option value="SOUTH LUZON" &gt;SOUTH LUZON&lt;/option&gt;&lt;option value="NORTH LUZON" &gt;NORTH LUZON&lt;/option&gt;&lt;option value="PALAWAN" &gt;PALAWAN&lt;/option&gt;&lt;option value="NEGROS" &gt;NEGROS&lt;/option&gt;&lt;option value="ISABELA" &gt;ISABELA&lt;/option&gt;&lt;option value="CAGAYAN DE ORO" &gt;CAGAYAN DE ORO&lt;/option&gt;&lt;option value="DAVAO" &gt;DAVAO&lt;/option&gt;&lt;option value="CEBU" &gt;CEBU&lt;/option&gt;&lt;option value="CAMARINES SUR" &gt;CAMARINES SUR&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Unit Status\n
+                    &lt;select class="form-control" name="unit_status"&gt;\n
+                        &lt;option value="" selected&gt;All Unit Statuses&lt;/option&gt;\n
+                                                    &lt;option value="for_request" &gt;Registration RFP&lt;/option&gt;\n
+                                                    &lt;option value="ready_for_or_cr_upload" &gt;Ready for OR/CR Upload&lt;/option&gt;\n
+                                                    &lt;option value="short_payment" &gt;Short Payment RFP&lt;/option&gt;\n
+                                                    &lt;option value="completed" &gt;Completed&lt;/option&gt;\n
+                                            &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;div class="unified-filter-buttons"&gt;\n
+                    &lt;button type="submit" class="btn btn-primary"&gt;Search&lt;/button&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto" class="unified-reset" title="Reset search and filters"&gt;Reset&lt;/a&gt;\n
+                &lt;/div&gt;\n
+            &lt;/div&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+\n
+        &lt;div class="unified-composer-status" data-request-composer-status role="status" aria-live="polite" hidden&gt;&lt;/div&gt;\n
+    &lt;div class="table-card unified-table-card unified-table-card--vehicles "&gt;\n
+        &lt;div class="unified-table-heading"&gt;\n
+            &lt;div&gt;\n
+                &lt;h2&gt;Vehicle records&lt;/h2&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-result-count"&gt;5 units&lt;/span&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-selection-bars"&gt;\n
+        &lt;/div&gt;\n
+                    &lt;p class="request-selection-hint unified-row-selection-message" data-unit-message role="status" aria-live="polite" hidden&gt;&lt;/p&gt;\n
+        \n
+        &lt;div class="table-responsive"&gt;\n
+            &lt;table class="glps-table unified-table" id="unifiedProcessingTable"&gt;\n
+                &lt;thead&gt;&lt;tr&gt;\n
+                    &lt;th scope="col" data-export-ignore&gt;\n
+                                                    &lt;input type="checkbox" data-select-all-units aria-label="Select all available units on this page for the same request type, brand, branch and area"&gt;\n
+                                            &lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="customer" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=customer&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CUSTOMER NAME ascending"&gt;\n
+        &lt;span&gt;CUSTOMER NAME&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="cs_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=cs_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CS NO ascending"&gt;\n
+        &lt;span&gt;CS NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="model" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=model&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort MODEL ascending"&gt;\n
+        &lt;span&gt;MODEL&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="color" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=color&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort COLOR ascending"&gt;\n
+        &lt;span&gt;COLOR&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="branch" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=branch&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort BRANCH / BRAND ascending"&gt;\n
+        &lt;span&gt;BRANCH / BRAND&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="region" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=region&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort AREA ascending"&gt;\n
+        &lt;span&gt;AREA&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="release_date" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=release_date&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort RELEASE DATE ascending"&gt;\n
+        &lt;span&gt;RELEASE DATE&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="engine_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=engine_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort ENGINE NO ascending"&gt;\n
+        &lt;span&gt;ENGINE NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="chassis_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=chassis_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CHASSIS NO ascending"&gt;\n
+        &lt;span&gt;CHASSIS NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="yana_status" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=yana_status&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort Status Uploaded ascending"&gt;\n
+        &lt;span&gt;Status Uploaded&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                    &lt;/tr&gt;&lt;/thead&gt;\n
+                &lt;tbody&gt;\n
+                                            &lt;tr data-row-kind="unit" data-record-id="5" class=""&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="5" data-unit-select data-compose-type="registration"\n
+                data-brand="MG"\n
+                data-branch="MG OTIS"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="true"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="FOR REQUEST - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit CLOSED-005"                  &gt;\n
+            &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Customer 005\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/5" class="unified-strong-link"&gt;CLOSED-005&lt;/a&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/5" class="unified-icon-action" title="View unit CLOSED-005" aria-label="View unit CLOSED-005"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/5/edit" class="unified-icon-action" title="Edit unit CLOSED-005" aria-label="Edit unit CLOSED-005"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;a href="http://127.0.0.1:8006/lto?compose_record=5&amp;amp;compose_type=registration" class="unified-icon-action unified-row-dropdown" data-compose-request data-compose-type="registration" aria-label="RFP Registration for unit CLOSED-005" aria-expanded="false" aria-controls="unitRequestComposer" title="RFP Registration"&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/a&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                            &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            MG 5\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            White\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;MG OTIS&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;MG&lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            2026-10-20\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            ENGINE-005\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CHASSIS-005\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            For Request\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                                    &lt;tr data-row-kind="unit" data-record-id="4" class=""&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="4" data-unit-select data-compose-type="registration"\n
+                data-brand="MG"\n
+                data-branch="MG OTIS"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="true"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="FOR REQUEST - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit CLOSED-004"                  &gt;\n
+            &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Customer 004\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/4" class="unified-strong-link"&gt;CLOSED-004&lt;/a&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/4" class="unified-icon-action" title="View unit CLOSED-004" aria-label="View unit CLOSED-004"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/4/edit" class="unified-icon-action" title="Edit unit CLOSED-004" aria-label="Edit unit CLOSED-004"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;a href="http://127.0.0.1:8006/lto?compose_record=4&amp;amp;compose_type=registration" class="unified-icon-action unified-row-dropdown" data-compose-request data-compose-type="registration" aria-label="RFP Registration for unit CLOSED-004" aria-expanded="false" aria-controls="unitRequestComposer" title="RFP Registration"&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/a&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                            &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            MG 5\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            White\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;MG OTIS&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;MG&lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            2026-10-20\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            ENGINE-004\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CHASSIS-004\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            For Request\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                                    &lt;tr data-row-kind="unit" data-record-id="3" class=""&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="3" data-unit-select data-compose-type="registration"\n
+                data-brand="MG"\n
+                data-branch="MG OTIS"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="true"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="FOR REQUEST - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit CLOSED-003"                  &gt;\n
+            &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Customer 003\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/3" class="unified-strong-link"&gt;CLOSED-003&lt;/a&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/3" class="unified-icon-action" title="View unit CLOSED-003" aria-label="View unit CLOSED-003"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/3/edit" class="unified-icon-action" title="Edit unit CLOSED-003" aria-label="Edit unit CLOSED-003"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;a href="http://127.0.0.1:8006/lto?compose_record=3&amp;amp;compose_type=registration" class="unified-icon-action unified-row-dropdown" data-compose-request data-compose-type="registration" aria-label="RFP Registration for unit CLOSED-003" aria-expanded="false" aria-controls="unitRequestComposer" title="RFP Registration"&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/a&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                            &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            MG 5\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            White\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;MG OTIS&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;MG&lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            2026-10-20\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            ENGINE-003\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CHASSIS-003\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            For Request\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                                    &lt;tr data-row-kind="unit" data-record-id="2" class=""&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="2" data-unit-select data-compose-type="registration"\n
+                data-brand="MG"\n
+                data-branch="MG OTIS"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="true"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="FOR REQUEST - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit CLOSED-002"                  &gt;\n
+            &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Customer 002\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/2" class="unified-strong-link"&gt;CLOSED-002&lt;/a&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/2" class="unified-icon-action" title="View unit CLOSED-002" aria-label="View unit CLOSED-002"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/2/edit" class="unified-icon-action" title="Edit unit CLOSED-002" aria-label="Edit unit CLOSED-002"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;a href="http://127.0.0.1:8006/lto?compose_record=2&amp;amp;compose_type=registration" class="unified-icon-action unified-row-dropdown" data-compose-request data-compose-type="registration" aria-label="RFP Registration for unit CLOSED-002" aria-expanded="false" aria-controls="unitRequestComposer" title="RFP Registration"&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/a&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                            &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            MG 5\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            White\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;MG OTIS&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;MG&lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            2026-10-20\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            ENGINE-002\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CHASSIS-002\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            For Request\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                                    &lt;tr data-row-kind="unit" data-record-id="1" class="request-record-unavailable"&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="1" data-unit-select data-compose-type="short_payment"\n
+                data-brand="MG"\n
+                data-branch="MG OTIS"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="false"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="Closed - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit CLOSED-001" disabled                  title="Closed - unavailable for a payment request" &gt;\n
+            &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Customer 001\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/1" class="unified-strong-link"&gt;CLOSED-001&lt;/a&gt;\n
+                                    &lt;div class="unified-cell-note"&gt;&lt;a href="http://127.0.0.1:8006/lto/1#imported-registration-documents" title="Imported with Closed status and registration documents"&gt;View OR/CR&lt;/a&gt;&lt;/div&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/1" class="unified-icon-action" title="View unit CLOSED-001" aria-label="View unit CLOSED-001"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/1/edit" class="unified-icon-action" title="Edit unit CLOSED-001" aria-label="Edit unit CLOSED-001"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;button type="button" class="unified-icon-action unified-row-dropdown" disabled aria-label="Payment request unavailable for unit CLOSED-001" title="Closed - unavailable for a registration request. Available after registration OR and CR are confirmed, with no active short-payment request."&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/button&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-cyan"&gt;Closed&lt;/span&gt;\n
+                                            &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            MG 5\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            White\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;MG OTIS&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;MG&lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;div class="registration-progress registration-progress--complete"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto/1#imported-registration-documents" class="registration-progress-label"&gt;OR / CR uploads &lt;strong&gt;2 / 2&lt;/strong&gt;&lt;/a&gt;\n
+    &lt;div class="registration-progress-track"  role="progressbar" aria-label="OR / CR uploads for vehicle CLOSED-001" aria-valuemin="0" aria-valuemax="2" aria-valuenow="2" aria-valuetext="2 of 2 OR / CR documents uploaded (100%)" &gt;\n
+        &lt;span class="registration-progress-fill" style="width: 100%"&gt;&lt;/span&gt;\n
+    &lt;/div&gt;\n
+    &lt;span class="registration-progress-note"&gt;&lt;/span&gt;\n
+&lt;/div&gt;\n
+                    &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            2026-10-20\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            ENGINE-001\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CHASSIS-001\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Closed\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                            &lt;/tbody&gt;\n
+            &lt;/table&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="glps-pagination-footer"&gt;&lt;div class="glps-pagination"&gt;\n
+    &lt;p class="glps-pagination-summary"&gt;\n
+        Showing\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        to\n
+        &lt;strong&gt;5&lt;/strong&gt;\n
+        of\n
+        &lt;strong&gt;5&lt;/strong&gt;\n
+        rows\n
+    &lt;/p&gt;\n
+\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+&lt;button type="button" data-open-dialog="emptyRequestModal" data-open-empty-request-modal hidden&gt;&lt;/button&gt;\n
+&lt;div class="glps-modal" id="emptyRequestModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="emptyRequestModalTitle" aria-describedby="emptyRequestModalMessage"&gt;\n
+    &lt;div class="modal-card"&gt;\n
+        &lt;div class="modal-header"&gt;\n
+            &lt;h3 class="modal-title" id="emptyRequestModalTitle"&gt;Cancel payment request?&lt;/h3&gt;\n
+            &lt;button type="button" class="modal-close" data-close-dialog aria-label="Keep payment request"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="modal-body"&gt;&lt;p id="emptyRequestModalMessage" data-empty-request-message&gt;&lt;/p&gt;&lt;/div&gt;\n
+        &lt;div class="modal-footer"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-close-dialog data-keep-empty-request data-modal-autofocus&gt;Cancel&lt;/button&gt;\n
+            &lt;button type="button" class="btn btn-primary" data-confirm-empty-request&gt;Continue&lt;/button&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+&lt;div class="glps-modal" id="importModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="importModalTitle"&gt;\n
+    &lt;div class="modal-card unified-import-card"&gt;\n
+        &lt;div class="modal-header"&gt;\n
+            &lt;h3 class="modal-title" id="importModalTitle"&gt;Data Upload&lt;/h3&gt;\n
+            &lt;button type="button" class="modal-close" data-close-dialog aria-label="Close import dialog"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/lto/import" enctype="multipart/form-data"&gt;\n
+            &lt;input type="hidden" name="_token" value="a8YFO2nYccnPOQqGZD1q5JIZRI7bwG9GnNZzzgj1" autocomplete="off"&gt;            &lt;input type="hidden" name="save_as_draft" value="1"&gt;\n
+            &lt;div class="modal-body"&gt;\n
+                &lt;label for="vehicleImportFile"&gt;Select Excel File (.xlsx)&lt;/label&gt;\n
+                &lt;input type="file" id="vehicleImportFile" name="file" class="form-control" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" required&gt;\n
+                &lt;div class="unified-import-help"&gt;\n
+                    &lt;p&gt;&lt;strong&gt;Upload an Excel workbook to create vehicle records.&lt;/strong&gt;&lt;/p&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/template"&gt;Download the Proposed template&lt;/a&gt;\n
+                &lt;/div&gt;\n
+               \n
+            &lt;/div&gt;\n
+            &lt;div class="modal-footer"&gt;\n
+                &lt;button type="button" class="btn btn-secondary" data-close-dialog&gt;Cancel&lt;/button&gt;\n
+                &lt;button type="submit" class="btn btn-primary"&gt;Start Import&lt;/button&gt;\n
+            &lt;/div&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+\n
+            &lt;/main&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+            &lt;script src="http://127.0.0.1:8006/js/unified-processing.js?v=1792633235" defer&gt;&lt;/script&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/lto-request-composer.js?v=1792826613" defer&gt;&lt;/script&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 39133) contains "Imported as Registered" [ASCII](length: 22).
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:710
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php:232</failure>
+      </testcase>
+      <testcase name="test_imported_registered_units_appear_in_closed_filter_but_cannot_start_either_rfp_type" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="237" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="9" time="0.091362"/>
+      <testcase name="test_imported_registrations_count_as_completed_units_without_inflating_rfp_counts" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="247" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="14" time="0.118304">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedVehicleImportTest::test_imported_registrations_count_as_completed_units_without_inflating_rfp_counts&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="en"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;meta name="csrf-token" content="eIpXtwLCckeU7XnJAJIwDqyurpKnMCEKbUkkjI9m"&gt;\n
+    &lt;title&gt;Dashboard | Gateway LTO Processing System - GLPS&lt;/title&gt;\n
+    &lt;link rel="icon" type="image/png" href="http://127.0.0.1:8006/images/G-logo-no-bg.png"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/glps.css?v=1792629207"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/gateway-shell.css?v=1792397954"&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/gateway-shell.js?v=1792111463" defer&gt;&lt;/script&gt;\n
+        &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/rfp.css?v=1792808063"&gt;\n
+&lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/unified-processing.css?v=1792833689"&gt;\n
+&lt;style&gt;\n
+    .dashboard-processing-overview.unified-stats {\n
+        grid-template-columns: none;\n
+        grid-auto-flow: column;\n
+        grid-auto-columns: minmax(150px, 1fr);\n
+    }\n
+\n
+    .dashboard-recent-row {\n
+        cursor: pointer;\n
+    }\n
+\n
+    .dashboard-recent-row:focus-visible {\n
+        outline: 2px solid var(--red);\n
+        outline-offset: -2px;\n
+    }\n
+\n
+    .dashboard-vehicle-options {\n
+        display: grid;\n
+        grid-template-columns: repeat(2, minmax(0, 1fr));\n
+        gap: 12px;\n
+    }\n
+\n
+    .dashboard-vehicle-option {\n
+        display: flex;\n
+        flex-direction: column;\n
+        gap: 8px;\n
+        min-height: 132px;\n
+        padding: 18px;\n
+        border: 1px solid var(--line);\n
+        border-radius: 10px;\n
+        color: #0f172a;\n
+        text-decoration: none;\n
+        transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;\n
+    }\n
+\n
+    .dashboard-vehicle-option:hover,\n
+    .dashboard-vehicle-option:focus-visible {\n
+        border-color: var(--red);\n
+        box-shadow: 0 4px 14px rgba(15, 23, 42, .08);\n
+        transform: translateY(-1px);\n
+        outline: none;\n
+    }\n
+\n
+    .dashboard-vehicle-option strong {\n
+        font-size: 14px;\n
+    }\n
+\n
+    .dashboard-vehicle-option span {\n
+        color: #64748b;\n
+        font-size: 12px;\n
+        line-height: 1.5;\n
+    }\n
+\n
+    @media (max-width: 520px) {\n
+        .dashboard-vehicle-options {\n
+            grid-template-columns: 1fr;\n
+        }\n
+    }\n
+\n
+&lt;/style&gt;\n
+&lt;/head&gt;\n
+&lt;body&gt;\n
+    \n
+    &lt;div class="gateway-shell" id="gatewayShell"&gt;\n
+        &lt;button type="button" class="gateway-mobile-menu-button no-print" id="mobileMenuButton"\n
+    aria-label="Open navigation" aria-expanded="false" aria-controls="gatewaySidebar"&gt;&amp;#9776;&lt;/button&gt;\n
+&lt;button type="button" class="gateway-mobile-menu-overlay no-print" id="mobileMenuOverlay"\n
+    aria-label="Close navigation" tabindex="-1"&gt;&lt;/button&gt;\n
+&lt;aside class="gateway-sidebar no-print" id="gatewaySidebar"&gt;\n
+    &lt;div class="gateway-sidebar-top"&gt;\n
+        &lt;button type="button" class="gateway-collapse-button" id="sidebarCollapseButton"\n
+            title="Hide or show sidebar" aria-label="Hide or show sidebar" aria-controls="gatewaySidebar" aria-expanded="true"&gt;☰&lt;/button&gt;\n
+\n
+        &lt;div class="gateway-brand-panel"&gt;\n
+            &lt;a href="http://127.0.0.1:8006/dashboard" class="gateway-brand-logo" title="GATEWAY LTO SYSTEM"&gt;\n
+                &lt;img src="http://127.0.0.1:8006/images/gateway-logo.png" alt="Gateway Logo"&gt;\n
+            &lt;/a&gt;\n
+            &lt;img class="gateway-brand-name" src="http://127.0.0.1:8006/images/no-bg-gateway-logo.png" alt="Gateway"&gt;\n
+            &lt;p class="gateway-brand-system"&gt;LTO SYSTEM&lt;/p&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;nav class="gateway-menu" aria-label="Main navigation"&gt;\n
+        &lt;span class="gateway-menu-label"&gt;MAIN MENU&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link is-active"\n
+            href="http://127.0.0.1:8006/dashboard" title="Dashboard"  aria-current="page" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⌂&lt;/span&gt;\n
+            &lt;span&gt;Dashboard&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/lto" title="Units and Payment Requests" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;▣&lt;/span&gt;\n
+            &lt;span&gt;Units &amp;amp; Payment Requests&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/rfp/timeline" title="Processing Timeline" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⏱&lt;/span&gt;\n
+            &lt;span&gt;Processing Timeline&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        \n
+        \n
+        \n
+        \n
+        &lt;span class="gateway-menu-label"&gt;ACCOUNT&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/profile" title="My Profile" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;●&lt;/span&gt;\n
+            &lt;span&gt;My Profile&lt;/span&gt;\n
+        &lt;/a&gt;\n
+    &lt;/nav&gt;\n
+\n
+    &lt;div class="gateway-sidebar-bottom"&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/logout" id="logoutForm"&gt;\n
+            &lt;input type="hidden" name="_token" value="eIpXtwLCckeU7XnJAJIwDqyurpKnMCEKbUkkjI9m" autocomplete="off"&gt;            &lt;button type="submit" class="gateway-logout-button" title="Log Out" aria-label="Log Out"&gt;\n
+                &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;&amp;larr;&lt;/span&gt;\n
+                &lt;span&gt;Log Out&lt;/span&gt;\n
+            &lt;/button&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/aside&gt;\n
+\n
+        &lt;div class="gateway-main"&gt;\n
+            &lt;header class="gateway-topbar no-print"&gt;\n
+                &lt;h1 class="gateway-topbar-title"&gt;Overview &amp;amp; Operations Status&lt;/h1&gt;\n
+                &lt;a href="http://127.0.0.1:8006/profile" class="gateway-user" title="Open My Profile"&gt;\n
+                    &lt;div class="gateway-user-avatar"&gt;\n
+                                                R\n
+                                            &lt;/div&gt;\n
+                    &lt;div&gt;\n
+                        &lt;p class="gateway-user-name"&gt;Rosamond Brown&lt;/p&gt;\n
+                        &lt;p class="gateway-user-role"&gt;LTO Staff&lt;/p&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/a&gt;\n
+            &lt;/header&gt;\n
+            &lt;!-- Alerts --&gt;\n
+                        &lt;div class="no-print" style="padding: 16px 24px 0;"&gt;\n
+                                    &lt;div style="background: #dcfce7; border: 1px solid #86efac; color: #166534; padding: 12px 16px; border-radius: 8px; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 12px;"&gt;\n
+                        &lt;svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/&gt;&lt;/svg&gt;\n
+                        &lt;span&gt;Import completed: 5 unit(s) imported/updated successfully. 0 skipped.&lt;/span&gt;\n
+                    &lt;/div&gt;\n
+                \n
+                \n
+                            &lt;/div&gt;\n
+            \n
+            &lt;main class="gateway-page glps-content"&gt;\n
+                \n
+                &lt;div style="margin-bottom: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 14px;"&gt;\n
+    &lt;div style="display: flex; gap: 10px;"&gt;\n
+                &lt;button type="button" class="btn btn-primary" id="addVehiclesButton" aria-haspopup="dialog" aria-controls="addVehiclesModal"&gt;\n
+            &lt;svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/&gt;&lt;/svg&gt;\n
+            New entry\n
+        &lt;/button&gt;\n
+            &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+&lt;section class="dashboard-processing-overview unified-stats-section stats-grid unified-stats unified-stats--requests" aria-label="Vehicle and payment request status summary"&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=units" class="stat-card filter-card unified-stat tone-navy"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;Total Vehicle Units&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;5&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=units&amp;amp;unit_status=for_request" class="stat-card filter-card unified-stat tone-teal"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;For Request Units&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;4&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M12 8v8m-4-4h8m5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=requests&amp;amp;request_type=LTO%20Registration%20Fees&amp;amp;rfp_status=ongoing" class="stat-card filter-card unified-stat tone-red"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;Registration Units&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;0&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 0v6h6M8 13h8m-8 4h5"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=units&amp;amp;unit_status=short_payment" class="stat-card filter-card unified-stat tone-amber"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;Short Payment Units&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;0&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M12 8v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=units&amp;amp;unit_status=released_month" class="stat-card filter-card unified-stat tone-purple"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;Released This Month&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;5&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M8 2v4m8-4v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm3 10h3m-3 4h6"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=units&amp;amp;unit_status=requested" class="stat-card filter-card unified-stat tone-blue"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;Payment Requests&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;0&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m22 2-7 20-4-9-9-4L22 2ZM22 2 11 13"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto?scope=requests&amp;amp;request_type=LTO%20Registration%20Fees&amp;amp;rfp_status=Closed" class="stat-card filter-card unified-stat tone-cyan"&gt;\n
+            &lt;div class="unified-stat-copy"&gt;\n
+                &lt;div class="stat-label"&gt;Closed&lt;/div&gt;\n
+                &lt;div class="stat-value"&gt;0&lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-stat-icon"&gt;&lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M4 8h16v12H4V8ZM3 3h18v5H3V3Zm6 9h6"/&gt;&lt;/svg&gt;\n
+&lt;/span&gt;\n
+        &lt;/a&gt;\n
+    &lt;/section&gt;\n
+\n
+&lt;!-- Recent Units Table --&gt;\n
+&lt;div class="table-card"&gt;\n
+    &lt;div style="padding: 16px 20px; border-bottom: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between;"&gt;\n
+        &lt;h3 style="margin: 0; font-size: 15px; font-weight: 800; color: #0f172a;"&gt;Recently Encoded / Released Units&lt;/h3&gt;\n
+        &lt;a href="http://127.0.0.1:8006/lto" style="font-size: 12px; font-weight: 700; color: var(--red); text-decoration: none;"&gt;View All Units &amp;rarr;&lt;/a&gt;\n
+    &lt;/div&gt;\n
+    &lt;div class="table-responsive"&gt;\n
+        &lt;table class="glps-table"&gt;\n
+            &lt;thead&gt;\n
+                &lt;tr&gt;\n
+                    &lt;th&gt;CS No.&lt;/th&gt;\n
+                    &lt;th&gt;Brand &amp; Model&lt;/th&gt;\n
+                    &lt;th&gt;Branch / Region&lt;/th&gt;\n
+                    &lt;th&gt;Customer&lt;/th&gt;\n
+                    &lt;th&gt;Release Date&lt;/th&gt;\n
+                    &lt;th&gt;Total Initial Fee&lt;/th&gt;\n
+                    &lt;th&gt;Status&lt;/th&gt;\n
+                    &lt;th&gt;Action&lt;/th&gt;\n
+                &lt;/tr&gt;\n
+            &lt;/thead&gt;\n
+            &lt;tbody&gt;\n
+                                                        &lt;tr class="dashboard-recent-row" data-row-href="http://127.0.0.1:8006/lto/5" tabindex="0" role="link" aria-label="View unit CLOSED-005"&gt;\n
+                        &lt;td&gt;&lt;a href="http://127.0.0.1:8006/lto/5" style="font-weight: 700; color: inherit; text-decoration: none;"&gt;CLOSED-005&lt;/a&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div style="display: flex; align-items: center; gap: 10px;"&gt;\n
+                                &lt;div&gt;\n
+                                    &lt;div style="font-weight: 700;"&gt;MG&lt;/div&gt;\n
+                                    &lt;div style="font-size: 11px; color: #64748b;"&gt;MG 5&lt;/div&gt;\n
+                                &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div&gt;MG OTIS&lt;/div&gt;\n
+                            &lt;div style="font-size: 11px; color: #64748b;"&gt;NCR&lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;Customer 005&lt;/td&gt;\n
+                        &lt;td&gt;Oct 20, 2026&lt;/td&gt;\n
+                        &lt;td&gt;&lt;strong&gt;₱12,827.18&lt;/strong&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                                    &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/5" class="btn btn-secondary btn-sm"&gt;View&lt;/a&gt;\n
+                        &lt;/td&gt;\n
+                    &lt;/tr&gt;\n
+                                                        &lt;tr class="dashboard-recent-row" data-row-href="http://127.0.0.1:8006/lto/4" tabindex="0" role="link" aria-label="View unit CLOSED-004"&gt;\n
+                        &lt;td&gt;&lt;a href="http://127.0.0.1:8006/lto/4" style="font-weight: 700; color: inherit; text-decoration: none;"&gt;CLOSED-004&lt;/a&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div style="display: flex; align-items: center; gap: 10px;"&gt;\n
+                                &lt;div&gt;\n
+                                    &lt;div style="font-weight: 700;"&gt;MG&lt;/div&gt;\n
+                                    &lt;div style="font-size: 11px; color: #64748b;"&gt;MG 5&lt;/div&gt;\n
+                                &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div&gt;MG OTIS&lt;/div&gt;\n
+                            &lt;div style="font-size: 11px; color: #64748b;"&gt;NCR&lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;Customer 004&lt;/td&gt;\n
+                        &lt;td&gt;Oct 20, 2026&lt;/td&gt;\n
+                        &lt;td&gt;&lt;strong&gt;₱12,827.18&lt;/strong&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                                    &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/4" class="btn btn-secondary btn-sm"&gt;View&lt;/a&gt;\n
+                        &lt;/td&gt;\n
+                    &lt;/tr&gt;\n
+                                                        &lt;tr class="dashboard-recent-row" data-row-href="http://127.0.0.1:8006/lto/3" tabindex="0" role="link" aria-label="View unit CLOSED-003"&gt;\n
+                        &lt;td&gt;&lt;a href="http://127.0.0.1:8006/lto/3" style="font-weight: 700; color: inherit; text-decoration: none;"&gt;CLOSED-003&lt;/a&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div style="display: flex; align-items: center; gap: 10px;"&gt;\n
+                                &lt;div&gt;\n
+                                    &lt;div style="font-weight: 700;"&gt;MG&lt;/div&gt;\n
+                                    &lt;div style="font-size: 11px; color: #64748b;"&gt;MG 5&lt;/div&gt;\n
+                                &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div&gt;MG OTIS&lt;/div&gt;\n
+                            &lt;div style="font-size: 11px; color: #64748b;"&gt;NCR&lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;Customer 003&lt;/td&gt;\n
+                        &lt;td&gt;Oct 20, 2026&lt;/td&gt;\n
+                        &lt;td&gt;&lt;strong&gt;₱12,827.18&lt;/strong&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                                    &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/3" class="btn btn-secondary btn-sm"&gt;View&lt;/a&gt;\n
+                        &lt;/td&gt;\n
+                    &lt;/tr&gt;\n
+                                                        &lt;tr class="dashboard-recent-row" data-row-href="http://127.0.0.1:8006/lto/2" tabindex="0" role="link" aria-label="View unit CLOSED-002"&gt;\n
+                        &lt;td&gt;&lt;a href="http://127.0.0.1:8006/lto/2" style="font-weight: 700; color: inherit; text-decoration: none;"&gt;CLOSED-002&lt;/a&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div style="display: flex; align-items: center; gap: 10px;"&gt;\n
+                                &lt;div&gt;\n
+                                    &lt;div style="font-weight: 700;"&gt;MG&lt;/div&gt;\n
+                                    &lt;div style="font-size: 11px; color: #64748b;"&gt;MG 5&lt;/div&gt;\n
+                                &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div&gt;MG OTIS&lt;/div&gt;\n
+                            &lt;div style="font-size: 11px; color: #64748b;"&gt;NCR&lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;Customer 002&lt;/td&gt;\n
+                        &lt;td&gt;Oct 20, 2026&lt;/td&gt;\n
+                        &lt;td&gt;&lt;strong&gt;₱12,827.18&lt;/strong&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;span class="badge status-card-tone-badge tone-teal"&gt;FOR REQUEST&lt;/span&gt;\n
+                                                    &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/2" class="btn btn-secondary btn-sm"&gt;View&lt;/a&gt;\n
+                        &lt;/td&gt;\n
+                    &lt;/tr&gt;\n
+                                                        &lt;tr class="dashboard-recent-row" data-row-href="http://127.0.0.1:8006/lto/1" tabindex="0" role="link" aria-label="View unit CLOSED-001"&gt;\n
+                        &lt;td&gt;&lt;a href="http://127.0.0.1:8006/lto/1" style="font-weight: 700; color: inherit; text-decoration: none;"&gt;CLOSED-001&lt;/a&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div style="display: flex; align-items: center; gap: 10px;"&gt;\n
+                                &lt;div&gt;\n
+                                    &lt;div style="font-weight: 700;"&gt;MG&lt;/div&gt;\n
+                                    &lt;div style="font-size: 11px; color: #64748b;"&gt;MG 5&lt;/div&gt;\n
+                                &lt;/div&gt;\n
+                            &lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;div&gt;MG OTIS&lt;/div&gt;\n
+                            &lt;div style="font-size: 11px; color: #64748b;"&gt;NCR&lt;/div&gt;\n
+                        &lt;/td&gt;\n
+                        &lt;td&gt;Customer 001&lt;/td&gt;\n
+                        &lt;td&gt;Oct 20, 2026&lt;/td&gt;\n
+                        &lt;td&gt;&lt;strong&gt;₱12,827.18&lt;/strong&gt;&lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;span class="badge status-card-tone-badge tone-cyan"&gt;Closed&lt;/span&gt;\n
+                                                    &lt;/td&gt;\n
+                        &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/1" class="btn btn-secondary btn-sm"&gt;View&lt;/a&gt;\n
+                        &lt;/td&gt;\n
+                    &lt;/tr&gt;\n
+                            &lt;/tbody&gt;\n
+        &lt;/table&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+&lt;div class="glps-modal" id="addVehiclesModal" role="dialog" aria-modal="true" aria-labelledby="addVehiclesModalTitle" aria-describedby="addVehiclesModalDescription" aria-hidden="true"&gt;\n
+    &lt;div class="modal-card" style="max-width: 560px;"&gt;\n
+        &lt;div class="modal-header"&gt;\n
+            &lt;h3 class="modal-title" id="addVehiclesModalTitle"&gt;Add Vehicle(s)&lt;/h3&gt;\n
+            &lt;button type="button" class="modal-close" id="closeAddVehiclesModal" aria-label="Close add vehicles dialog"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="modal-body"&gt;\n
+            &lt;p id="addVehiclesModalDescription" style="font-size: 13px; color: #475569; margin: 0 0 16px;"&gt;Choose how you want to add vehicle records.&lt;/p&gt;\n
+            &lt;div class="dashboard-vehicle-options"&gt;\n
+                &lt;a class="dashboard-vehicle-option" href="http://127.0.0.1:8006/lto?open_import=1"&gt;\n
+                    &lt;strong&gt;Data Upload&lt;/strong&gt;\n
+                    &lt;span&gt;Upload an Excel workbook to create vehicle records.&lt;/span&gt;\n
+                &lt;/a&gt;\n
+                &lt;a class="dashboard-vehicle-option" href="http://127.0.0.1:8006/lto/create"&gt;\n
+                    &lt;strong&gt;Create a record&lt;/strong&gt;\n
+                    &lt;span&gt;Enter one vehicle's details in the vehicle form.&lt;/span&gt;\n
+                &lt;/a&gt;\n
+            &lt;/div&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="modal-footer"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" id="cancelAddVehiclesModal"&gt;Cancel&lt;/button&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+            &lt;/main&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+        &lt;script&gt;\n
+    document.querySelectorAll('.dashboard-recent-row[data-row-href]').forEach(function (row) {\n
+        row.addEventListener('click', function (event) {\n
+            if (event.target.closest('a, button, input, select, textarea, label')) return;\n
+            window.location.href = row.dataset.rowHref;\n
+        });\n
+\n
+        row.addEventListener('keydown', function (event) {\n
+            if (event.key !== 'Enter' || event.target !== row) return;\n
+            window.location.href = row.dataset.rowHref;\n
+        });\n
+    });\n
+\n
+    (function () {\n
+        const modal = document.getElementById('addVehiclesModal');\n
+        const openButton = document.getElementById('addVehiclesButton');\n
+        if (!modal || !openButton) return;\n
+\n
+        const closeButtons = [\n
+            document.getElementById('closeAddVehiclesModal'),\n
+            document.getElementById('cancelAddVehiclesModal')\n
+        ];\n
+\n
+        function closeModal() {\n
+            modal.classList.remove('open');\n
+            modal.setAttribute('aria-hidden', 'true');\n
+            openButton.focus();\n
+        }\n
+\n
+        openButton.addEventListener('click', function () {\n
+            modal.classList.add('open');\n
+            modal.setAttribute('aria-hidden', 'false');\n
+            modal.querySelector('.dashboard-vehicle-option').focus();\n
+        });\n
+\n
+        closeButtons.forEach(function (button) {\n
+            button.addEventListener('click', closeModal);\n
+        });\n
+\n
+        modal.addEventListener('click', function (event) {\n
+            if (event.target === modal) closeModal();\n
+        });\n
+\n
+        document.addEventListener('keydown', function (event) {\n
+            if (event.key === 'Escape' &amp;&amp; modal.classList.contains('open')) closeModal();\n
+        });\n
+    })();\n
+&lt;/script&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 24270) contains "1 registered units" [ASCII](length: 18).
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:710
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php:257</failure>
+      </testcase>
+      <testcase name="test_closed_unit_filters_on_both_tables_include_imported_registration_without_an_rfp" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="267" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="12" time="0.115494">
+        <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedVehicleImportTest::test_closed_unit_filters_on_both_tables_include_imported_registration_without_an_rfp&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="en"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;meta name="csrf-token" content="GI3vPIcRfQLnR8MhnMzRrFGnTYZ9ClyEZPpQjLLH"&gt;\n
+    &lt;title&gt;Dashboard | Gateway LTO Processing System - GLPS&lt;/title&gt;\n
+    &lt;link rel="icon" type="image/png" href="http://127.0.0.1:8006/images/G-logo-no-bg.png"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/glps.css?v=1792629207"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/gateway-shell.css?v=1792397954"&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/gateway-shell.js?v=1792111463" defer&gt;&lt;/script&gt;\n
+            &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/rfp.css?v=1792808063"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/unified-processing.css?v=1792833689"&gt;\n
+&lt;/head&gt;\n
+&lt;body&gt;\n
+    \n
+    &lt;div class="gateway-shell" id="gatewayShell"&gt;\n
+        &lt;button type="button" class="gateway-mobile-menu-button no-print" id="mobileMenuButton"\n
+    aria-label="Open navigation" aria-expanded="false" aria-controls="gatewaySidebar"&gt;&amp;#9776;&lt;/button&gt;\n
+&lt;button type="button" class="gateway-mobile-menu-overlay no-print" id="mobileMenuOverlay"\n
+    aria-label="Close navigation" tabindex="-1"&gt;&lt;/button&gt;\n
+&lt;aside class="gateway-sidebar no-print" id="gatewaySidebar"&gt;\n
+    &lt;div class="gateway-sidebar-top"&gt;\n
+        &lt;button type="button" class="gateway-collapse-button" id="sidebarCollapseButton"\n
+            title="Hide or show sidebar" aria-label="Hide or show sidebar" aria-controls="gatewaySidebar" aria-expanded="true"&gt;☰&lt;/button&gt;\n
+\n
+        &lt;div class="gateway-brand-panel"&gt;\n
+            &lt;a href="http://127.0.0.1:8006/dashboard" class="gateway-brand-logo" title="GATEWAY LTO SYSTEM"&gt;\n
+                &lt;img src="http://127.0.0.1:8006/images/gateway-logo.png" alt="Gateway Logo"&gt;\n
+            &lt;/a&gt;\n
+            &lt;img class="gateway-brand-name" src="http://127.0.0.1:8006/images/no-bg-gateway-logo.png" alt="Gateway"&gt;\n
+            &lt;p class="gateway-brand-system"&gt;LTO SYSTEM&lt;/p&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;nav class="gateway-menu" aria-label="Main navigation"&gt;\n
+        &lt;span class="gateway-menu-label"&gt;MAIN MENU&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/dashboard" title="Dashboard" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⌂&lt;/span&gt;\n
+            &lt;span&gt;Dashboard&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        &lt;a class="gateway-menu-link is-active"\n
+            href="http://127.0.0.1:8006/lto" title="Units and Payment Requests"  aria-current="page" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;▣&lt;/span&gt;\n
+            &lt;span&gt;Units &amp;amp; Payment Requests&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/rfp/timeline" title="Processing Timeline" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⏱&lt;/span&gt;\n
+            &lt;span&gt;Processing Timeline&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        \n
+        \n
+        \n
+        \n
+        &lt;span class="gateway-menu-label"&gt;ACCOUNT&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/profile" title="My Profile" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;●&lt;/span&gt;\n
+            &lt;span&gt;My Profile&lt;/span&gt;\n
+        &lt;/a&gt;\n
+    &lt;/nav&gt;\n
+\n
+    &lt;div class="gateway-sidebar-bottom"&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/logout" id="logoutForm"&gt;\n
+            &lt;input type="hidden" name="_token" value="GI3vPIcRfQLnR8MhnMzRrFGnTYZ9ClyEZPpQjLLH" autocomplete="off"&gt;            &lt;button type="submit" class="gateway-logout-button" title="Log Out" aria-label="Log Out"&gt;\n
+                &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;&amp;larr;&lt;/span&gt;\n
+                &lt;span&gt;Log Out&lt;/span&gt;\n
+            &lt;/button&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/aside&gt;\n
+\n
+        &lt;div class="gateway-main"&gt;\n
+            &lt;header class="gateway-topbar no-print"&gt;\n
+                &lt;h1 class="gateway-topbar-title"&gt;Units and Payment Requests&lt;/h1&gt;\n
+                &lt;a href="http://127.0.0.1:8006/profile" class="gateway-user" title="Open My Profile"&gt;\n
+                    &lt;div class="gateway-user-avatar"&gt;\n
+                                                G\n
+                                            &lt;/div&gt;\n
+                    &lt;div&gt;\n
+                        &lt;p class="gateway-user-name"&gt;Gregorio Ernser MD&lt;/p&gt;\n
+                        &lt;p class="gateway-user-role"&gt;LTO Staff&lt;/p&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/a&gt;\n
+            &lt;/header&gt;\n
+            &lt;!-- Alerts --&gt;\n
+                        &lt;div class="no-print" style="padding: 16px 24px 0;"&gt;\n
+                                    &lt;div style="background: #dcfce7; border: 1px solid #86efac; color: #166534; padding: 12px 16px; border-radius: 8px; font-size: 13px; display: flex; align-items: center; gap: 8px; margin-bottom: 12px;"&gt;\n
+                        &lt;svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/&gt;&lt;/svg&gt;\n
+                        &lt;span&gt;Import completed: 5 unit(s) imported/updated successfully. 0 skipped.&lt;/span&gt;\n
+                    &lt;/div&gt;\n
+                \n
+                \n
+                            &lt;/div&gt;\n
+            \n
+            &lt;main class="gateway-page glps-content"&gt;\n
+                \n
+                    &lt;div class="unified-page"&gt;\n
+    &lt;div class="unified-heading"&gt;\n
+        &lt;div&gt;\n
+\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-actions"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-export-table data-export-url="http://127.0.0.1:8006/lto/export/table" title="Export the rows and columns currently shown in the table"&gt;\n
+                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/&gt;&lt;/svg&gt;\n
+                Export\n
+            &lt;/button&gt;\n
+                            &lt;button type="button" class="btn btn-secondary" data-open-dialog="importModal"&gt;Import Excel (.xlsx)&lt;/button&gt;\n
+                                        &lt;a href="http://127.0.0.1:8006/lto/create" class="btn btn-primary"&gt;New Entry&lt;/a&gt;\n
+                    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;div class="toolbar-card unified-toolbar unified-toolbar--lto"&gt;\n
+        &lt;form method="GET" action="http://127.0.0.1:8006/lto" data-processing-filters&gt;\n
+                                                                                                                        &lt;div class="unified-filter-primary unified-lto-filter-grid"&gt;\n
+                &lt;label class="unified-search-label" for="processingSearch"&gt;Search vehicles and requests\n
+                    &lt;span class="unified-search-control"&gt;\n
+                        &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m21 21-5-5m2-6a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/&gt;&lt;/svg&gt;\n
+                        &lt;input type="search" id="processingSearch" class="form-control" name="search" value="" placeholder="CS no., customer, model, RFP, series or payee…"&gt;\n
+                    &lt;/span&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Brand\n
+                    &lt;select class="form-control" name="brand"&gt;\n
+                        &lt;option value=""&gt;All brands&lt;/option&gt;\n
+                        &lt;option value="MG" &gt;MG&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Branch\n
+                    &lt;select class="form-control" name="branch"&gt;\n
+                        &lt;option value=""&gt;All branches&lt;/option&gt;\n
+                        &lt;option value="MG OTIS" &gt;MG OTIS&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Region\n
+                    &lt;select class="form-control" name="area"&gt;\n
+                        &lt;option value=""&gt;All regions&lt;/option&gt;\n
+                        &lt;option value="NCR" &gt;NCR&lt;/option&gt;&lt;option value="SOUTH LUZON" &gt;SOUTH LUZON&lt;/option&gt;&lt;option value="NORTH LUZON" &gt;NORTH LUZON&lt;/option&gt;&lt;option value="PALAWAN" &gt;PALAWAN&lt;/option&gt;&lt;option value="NEGROS" &gt;NEGROS&lt;/option&gt;&lt;option value="ISABELA" &gt;ISABELA&lt;/option&gt;&lt;option value="CAGAYAN DE ORO" &gt;CAGAYAN DE ORO&lt;/option&gt;&lt;option value="DAVAO" &gt;DAVAO&lt;/option&gt;&lt;option value="CEBU" &gt;CEBU&lt;/option&gt;&lt;option value="CAMARINES SUR" &gt;CAMARINES SUR&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Unit Status\n
+                    &lt;select class="form-control" name="unit_status"&gt;\n
+                        &lt;option value="" &gt;All Unit Statuses&lt;/option&gt;\n
+                                                    &lt;option value="for_request" &gt;Registration RFP&lt;/option&gt;\n
+                                                    &lt;option value="ready_for_or_cr_upload" &gt;Ready for OR/CR Upload&lt;/option&gt;\n
+                                                    &lt;option value="short_payment" &gt;Short Payment RFP&lt;/option&gt;\n
+                                                    &lt;option value="completed" &gt;Completed&lt;/option&gt;\n
+                                            &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;div class="unified-filter-buttons"&gt;\n
+                    &lt;button type="submit" class="btn btn-primary"&gt;Search&lt;/button&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto" class="unified-reset" title="Reset search and filters"&gt;Reset&lt;/a&gt;\n
+                &lt;/div&gt;\n
+            &lt;/div&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+\n
+            &lt;div class="filter-pill-bar unified-filter-summary"&gt;\n
+            &lt;span&gt;1 matching rows\n
+                                                                                 · Unit status: &lt;strong&gt;Closed&lt;/strong&gt;             &lt;/span&gt;\n
+            &lt;a href="http://127.0.0.1:8006/lto" class="clear-btn"&gt;&amp;times; Clear all filters&lt;/a&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-composer-status" data-request-composer-status role="status" aria-live="polite" hidden&gt;&lt;/div&gt;\n
+    &lt;div class="table-card unified-table-card unified-table-card--vehicles "&gt;\n
+        &lt;div class="unified-table-heading"&gt;\n
+            &lt;div&gt;\n
+                &lt;h2&gt;Vehicle records&lt;/h2&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-result-count"&gt;1 units&lt;/span&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-selection-bars"&gt;\n
+        &lt;/div&gt;\n
+                    &lt;p class="request-selection-hint unified-row-selection-message" data-unit-message role="status" aria-live="polite" hidden&gt;&lt;/p&gt;\n
+        \n
+        &lt;div class="table-responsive"&gt;\n
+            &lt;table class="glps-table unified-table" id="unifiedProcessingTable"&gt;\n
+                &lt;thead&gt;&lt;tr&gt;\n
+                    &lt;th scope="col" data-export-ignore&gt;\n
+                                                    &lt;input type="checkbox" data-select-all-units aria-label="Select all available units on this page for the same request type, brand, branch and area"&gt;\n
+                                            &lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="customer" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=customer&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CUSTOMER NAME ascending"&gt;\n
+        &lt;span&gt;CUSTOMER NAME&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="cs_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=cs_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CS NO ascending"&gt;\n
+        &lt;span&gt;CS NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="model" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=model&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort MODEL ascending"&gt;\n
+        &lt;span&gt;MODEL&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="color" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=color&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort COLOR ascending"&gt;\n
+        &lt;span&gt;COLOR&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="branch" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=branch&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort BRANCH / BRAND ascending"&gt;\n
+        &lt;span&gt;BRANCH / BRAND&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="region" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=region&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort AREA ascending"&gt;\n
+        &lt;span&gt;AREA&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="release_date" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=release_date&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort RELEASE DATE ascending"&gt;\n
+        &lt;span&gt;RELEASE DATE&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="engine_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=engine_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort ENGINE NO ascending"&gt;\n
+        &lt;span&gt;ENGINE NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="chassis_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=chassis_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CHASSIS NO ascending"&gt;\n
+        &lt;span&gt;CHASSIS NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="yana_status" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?unit_status=Closed&amp;amp;scope=units&amp;amp;sort_by=yana_status&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort Status Uploaded ascending"&gt;\n
+        &lt;span&gt;Status Uploaded&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                    &lt;/tr&gt;&lt;/thead&gt;\n
+                &lt;tbody&gt;\n
+                                            &lt;tr data-row-kind="unit" data-record-id="1" class="request-record-unavailable"&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="1" data-unit-select data-compose-type="short_payment"\n
+                data-brand="MG"\n
+                data-branch="MG OTIS"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="false"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="Closed - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit CLOSED-001" disabled                  title="Closed - unavailable for a payment request" &gt;\n
+            &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Customer 001\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/1" class="unified-strong-link"&gt;CLOSED-001&lt;/a&gt;\n
+                                    &lt;div class="unified-cell-note"&gt;&lt;a href="http://127.0.0.1:8006/lto/1#imported-registration-documents" title="Imported with Closed status and registration documents"&gt;View OR/CR&lt;/a&gt;&lt;/div&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/1" class="unified-icon-action" title="View unit CLOSED-001" aria-label="View unit CLOSED-001"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/1/edit" class="unified-icon-action" title="Edit unit CLOSED-001" aria-label="Edit unit CLOSED-001"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;button type="button" class="unified-icon-action unified-row-dropdown" disabled aria-label="Payment request unavailable for unit CLOSED-001" title="Closed - unavailable for a registration request. Available after registration OR and CR are confirmed, with no active short-payment request."&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/button&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-cyan"&gt;Closed&lt;/span&gt;\n
+                                            &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            MG 5\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            White\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;MG OTIS&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;MG&lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;div class="registration-progress registration-progress--complete"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto/1#imported-registration-documents" class="registration-progress-label"&gt;OR / CR uploads &lt;strong&gt;2 / 2&lt;/strong&gt;&lt;/a&gt;\n
+    &lt;div class="registration-progress-track"  role="progressbar" aria-label="OR / CR uploads for vehicle CLOSED-001" aria-valuemin="0" aria-valuemax="2" aria-valuenow="2" aria-valuetext="2 of 2 OR / CR documents uploaded (100%)" &gt;\n
+        &lt;span class="registration-progress-fill" style="width: 100%"&gt;&lt;/span&gt;\n
+    &lt;/div&gt;\n
+    &lt;span class="registration-progress-note"&gt;&lt;/span&gt;\n
+&lt;/div&gt;\n
+                    &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            2026-10-20\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            ENGINE-001\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CHASSIS-001\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Closed\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                            &lt;/tbody&gt;\n
+            &lt;/table&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="glps-pagination-footer"&gt;&lt;div class="glps-pagination"&gt;\n
+    &lt;p class="glps-pagination-summary"&gt;\n
+        Showing\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        to\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        of\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        rows\n
+    &lt;/p&gt;\n
+\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+&lt;button type="button" data-open-dialog="emptyRequestModal" data-open-empty-request-modal hidden&gt;&lt;/button&gt;\n
+&lt;div class="glps-modal" id="emptyRequestModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="emptyRequestModalTitle" aria-describedby="emptyRequestModalMessage"&gt;\n
+    &lt;div class="modal-card"&gt;\n
+        &lt;div class="modal-header"&gt;\n
+            &lt;h3 class="modal-title" id="emptyRequestModalTitle"&gt;Cancel payment request?&lt;/h3&gt;\n
+            &lt;button type="button" class="modal-close" data-close-dialog aria-label="Keep payment request"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="modal-body"&gt;&lt;p id="emptyRequestModalMessage" data-empty-request-message&gt;&lt;/p&gt;&lt;/div&gt;\n
+        &lt;div class="modal-footer"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-close-dialog data-keep-empty-request data-modal-autofocus&gt;Cancel&lt;/button&gt;\n
+            &lt;button type="button" class="btn btn-primary" data-confirm-empty-request&gt;Continue&lt;/button&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+&lt;div class="glps-modal" id="importModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="importModalTitle"&gt;\n
+    &lt;div class="modal-card unified-import-card"&gt;\n
+        &lt;div class="modal-header"&gt;\n
+            &lt;h3 class="modal-title" id="importModalTitle"&gt;Data Upload&lt;/h3&gt;\n
+            &lt;button type="button" class="modal-close" data-close-dialog aria-label="Close import dialog"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/lto/import" enctype="multipart/form-data"&gt;\n
+            &lt;input type="hidden" name="_token" value="GI3vPIcRfQLnR8MhnMzRrFGnTYZ9ClyEZPpQjLLH" autocomplete="off"&gt;            &lt;input type="hidden" name="save_as_draft" value="1"&gt;\n
+            &lt;div class="modal-body"&gt;\n
+                &lt;label for="vehicleImportFile"&gt;Select Excel File (.xlsx)&lt;/label&gt;\n
+                &lt;input type="file" id="vehicleImportFile" name="file" class="form-control" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" required&gt;\n
+                &lt;div class="unified-import-help"&gt;\n
+                    &lt;p&gt;&lt;strong&gt;Upload an Excel workbook to create vehicle records.&lt;/strong&gt;&lt;/p&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/template"&gt;Download the Proposed template&lt;/a&gt;\n
+                &lt;/div&gt;\n
+               \n
+            &lt;/div&gt;\n
+            &lt;div class="modal-footer"&gt;\n
+                &lt;button type="button" class="btn btn-secondary" data-close-dialog&gt;Cancel&lt;/button&gt;\n
+                &lt;button type="submit" class="btn btn-primary"&gt;Start Import&lt;/button&gt;\n
+            &lt;/div&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+\n
+            &lt;/main&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+            &lt;script src="http://127.0.0.1:8006/js/unified-processing.js?v=1792633235" defer&gt;&lt;/script&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/lto-request-composer.js?v=1792826613" defer&gt;&lt;/script&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 23805) contains "Imported as Registered" [ASCII](length: 22).
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:710
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php:276</failure>
+      </testcase>
+      <testcase name="test_imported_registration_timeline_shows_only_the_completed_import_and_documents" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="281" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="14" time="0.081103"/>
+      <testcase name="test_confirm_uses_the_server_staged_status_instead_of_submitted_status_overrides" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="299" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="14" time="0.050535"/>
+      <testcase name="test_cancelling_a_closed_import_discards_the_review_without_documents_or_records" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="311" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="12" time="0.046664"/>
+      <testcase name="test_closed_status_does_not_bypass_the_five_entry_minimum" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="322" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="10" time="0.053545"/>
+      <testcase name="test_authorized_viewers_can_download_and_preview_private_imported_documents" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="331" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="17" time="0.074382"/>
+      <testcase name="test_other_areas_cannot_read_or_replace_imported_documents" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="343" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="13" time="0.089756"/>
+      <testcase name="test_documents_cannot_be_downloaded_through_a_different_vehicle" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="359" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="7" time="0.084901"/>
+      <testsuite name="Tests\Feature\ClosedVehicleImportTest::test_only_active_staff_can_replace_imported_registration_documents" tests="4" assertions="30" errors="0" failures="1" skipped="0" time="0.407223">
+        <testcase name="test_only_active_staff_can_replace_imported_registration_documents with data set &quot;supervisor&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="380" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="6" time="0.095351">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\ClosedVehicleImportTest::test_only_active_staff_can_replace_imported_registration_documents with data set "supervisor"&#13;
+Expected response status code [403] but received 302.
+Failed asserting that 302 is identical to 403.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:175
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\Concerns\AssertsStatusCodes.php:141
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php:385</failure>
+        </testcase>
+        <testcase name="test_only_active_staff_can_replace_imported_registration_documents with data set &quot;administrator&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="380" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="8" time="0.089591"/>
+        <testcase name="test_only_active_staff_can_replace_imported_registration_documents with data set &quot;dealer&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="380" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="8" time="0.085205"/>
+        <testcase name="test_only_active_staff_can_replace_imported_registration_documents with data set &quot;inactive staff&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="380" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="8" time="0.137077"/>
+      </testsuite>
+      <testcase name="test_a_failed_replacement_keeps_the_original_pair_and_stored_files" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="391" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="11" time="0.093058"/>
+      <testcase name="test_a_database_failure_rolls_back_the_whole_batch_and_removes_new_document_files" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="408" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="13" time="0.112953"/>
+      <testcase name="test_reimport_cannot_reopen_a_unit_previously_imported_as_registered" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="433" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="12" time="0.158840"/>
+      <testcase name="test_closed_import_cannot_override_a_vehicle_with_an_existing_active_rfp" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ClosedVehicleImportTest.php" line="447" class="Tests\Feature\ClosedVehicleImportTest" classname="Tests.Feature.ClosedVehicleImportTest" assertions="9" time="0.037865"/>
+    </testsuite>
+  </testsuite>
+</testsuites>

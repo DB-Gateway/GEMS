@@ -1,0 +1,95 @@
+/*
+|--------------------------------------------------------------------------
+| Official Gateway circular branding
+|--------------------------------------------------------------------------
+*/
+
+.official-round-brand {
+    display: flex;
+    min-height: 88px;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: #071827;
+}
+
+.official-round-logo-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.official-round-logo-frame,
+.official-round-logo-fallback {
+    display: flex;
+    width: 68px;
+    height: 68px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 3px solid #e21f2f;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.24),
+        0 0 0 4px rgba(226, 31, 47, 0.10);
+}
+
+.official-round-logo-image {
+    display: block;
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    object-position: center;
+}
+
+.official-round-logo-fallback {
+    color: #071827;
+    font-size: 28px;
+    font-weight: 900;
+}
+
+.app-sidebar.collapsed .official-round-logo-frame,
+.app-sidebar.collapsed .official-round-logo-fallback {
+    width: 48px;
+    height: 48px;
+}
+
+.app-sidebar.collapsed .official-round-logo-image {
+    width: 38px;
+    height: 38px;
+}
+
+/* Login form logo */
+
+.login-official-round-logo {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.login-official-round-logo-frame {
+    display: flex;
+    width: 94px;
+    height: 94px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 3px solid #e21f2f;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow:
+        0 14px 34px rgba(0, 0, 0, 0.30),
+        0 0 0 5px rgba(226, 31, 47, 0.10);
+}
+
+.login-official-round-logo-frame img {
+    display: block;
+    width: 74px;
+    height: 74px;
+    object-fit: contain;
+    object-position: center;
+}

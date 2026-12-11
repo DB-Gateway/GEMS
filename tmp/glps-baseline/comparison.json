@@ -1,0 +1,44 @@
+{
+    "source": {
+        "counts": {
+            "total": 1012,
+            "passed": 740,
+            "failure": 263,
+            "error": 9,
+            "skipped": 0
+        },
+        "types": {
+            "failure:PHPUnit\\Framework\\ExpectationFailedException": 263,
+            "error:ErrorException": 1,
+            "error:Error": 8
+        }
+    },
+    "integrated": {
+        "counts": {
+            "total": 1019,
+            "passed": 747,
+            "failure": 263,
+            "error": 9,
+            "skipped": 0
+        },
+        "types": {
+            "failure:PHPUnit\\Framework\\ExpectationFailedException": 263,
+            "error:ErrorException": 1,
+            "error:Error": 8
+        }
+    },
+    "new_failures": [],
+    "resolved_failures": [],
+    "changed_failure_types": [],
+    "changed_failure_assertions": [],
+    "extra_integrated_tests": {
+        "Tests\\Feature\\GetmsSsoTest::test_verified_ticket_logs_in_the_exact_native_user_once": "passed",
+        "Tests\\Feature\\GetmsSsoTest::test_inactive_native_account_is_rejected": "passed",
+        "Tests\\Feature\\GetmsSsoTest::test_password_change_invalidates_an_issued_ticket": "passed",
+        "Tests\\Feature\\GetmsSsoTest::test_ticket_for_another_module_cannot_authenticate": "passed",
+        "Tests\\Feature\\GetmsSsoTest::test_temporary_password_account_must_change_its_native_password": "passed",
+        "Tests\\Feature\\GetmsSsoTest::test_portal_launch_can_replace_an_existing_temporary_password_session": "passed",
+        "Tests\\Feature\\GetmsSsoTest::test_nested_module_launch_keeps_the_current_host_and_portal_return_link": "passed"
+    },
+    "missing_integrated_tests": []
+}

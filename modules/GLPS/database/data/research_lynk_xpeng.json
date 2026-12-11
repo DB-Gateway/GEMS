@@ -1,0 +1,101 @@
+{
+    "checked_at": "2026-10-21",
+    "market": "Philippines",
+    "models": [
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 01 PHEV",
+            "colors": ["Gray", "White", "Black"],
+            "sources": [
+                "https://dev.lynkcoph.net/01-phev/",
+                "https://lynkco.ph/newsroom/lynk-co-01-phev-stylish-comfortable-and-lots-of-range/"
+            ],
+            "notes": "The Philippine distributor's publicly accessible site copy, with canonical metadata pointing to lynkco.ph, lists Gray, White and Black exterior selectors. The prior published official PH review independently confirms a white unit. The current lynkco.ph domain redirects to a newer global PH site without a working 01 product page; current inventory and trim-specific color allocation were not verified. Blue appears in older secondary coverage but is not included without current primary confirmation."
+        },
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 02 E-SUV",
+            "colors": ["Crystal White", "Grid Grey", "Palace Beige", "Silk Silver"],
+            "sources": [
+                "https://www.lynkco.com/en-ph/lynkco02"
+            ],
+            "notes": "Current official PH page embeds Sitecore JSON with language en-PH. The exterior section's colorName values list these four colors; interior Rose and Stone Grey were excluded. The older distributor site copy lists Cosmic Blue instead of Silk Silver, so do not silently combine the two model-year palettes or imply trim-specific availability."
+        },
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 03+ Sports Sedan",
+            "colors": ["Golden", "Black"],
+            "sources": [
+                "https://dev.lynkcoph.net/03-sports-sedan/",
+                "https://newsroom.lynkco.com/2024/lynkco-to-enter-the-philippines-and-make-strides-in-southeast-asia"
+            ],
+            "notes": "The PH distributor's publicly accessible canonical lynkco.ph site copy contains Golden and Black exterior selectors and a Philippine peso price. The official brand newsroom confirms the 03+ Philippine appearance. Current inventory and trim-specific color allocation were not verified; the new global PH site has no working 03+ product page."
+        },
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 05 AWD",
+            "colors": [],
+            "sources": [
+                "https://newsroom.lynkco.com/2024/lynkco-to-enter-the-philippines-and-make-strides-in-southeast-asia",
+                "https://lynkco.ph/newsroom/lynk-co-to-launch-at-mias-2024/"
+            ],
+            "notes": "Prior official Philippine lineup evidence; no usable local primary color list found. Do not substitute global 05 colors. This model is absent from the currently exposed PH product navigation."
+        },
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 06 SUV",
+            "colors": ["Pastel Lilac", "Sonic Green", "Pearl White", "Misty Gray"],
+            "sources": [
+                "https://dev.lynkcoph.net/06-suv/",
+                "https://lynkco.ph/newsroom/lynk-co-06-beyond-that-gorgeous-paint-color/"
+            ],
+            "notes": "The PH distributor's publicly accessible canonical lynkco.ph site copy lists these precise exterior names. The official PH newsroom article independently confirms Pastel Lilac, Sonic Green, Gray and White. The current global PH site has no working 06 product page; current inventory and variant-specific color restrictions were not verified."
+        },
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 08 EM-P",
+            "colors": ["Fluid Grey", "Sparkling Black", "Crystal White", "Mineral Green", "Raw Zircon Brown"],
+            "sources": [
+                "https://www.lynkco.com/en-ph/lynkco08"
+            ],
+            "notes": "Current official PH page embeds Sitecore JSON with language en-PH. Exterior models/switcherColorText lists these five colors. Interior Black Ocean and Rose were excluded. The older distributor copy lists three colors and shortens Raw Zircon Brown to Raw Zircon. No trim-by-color allocation was published in the retrieved data."
+        },
+        {
+            "brand": "XPENG",
+            "name": "XPENG L03",
+            "colors": ["Phantom Purple", "Arctic White", "Midnight Black", "Rock Gray"],
+            "sources": [
+                "https://www.xpeng.com/ph/model/L03",
+                "https://s-cdn.xpeng.com/commoncms/prod/2026-09-11/521a55a0029c4e97a3842e2e67ca8a3a.pdf?name=L03+ph+brochure",
+                "https://www.xpeng.com/ph/campaign/L03_teaser"
+            ],
+            "notes": "Official Philippine model page and its linked PH brochure both list these four exterior colors. The campaign explicitly refers to Philippine test-drive events. Brochure states exterior color availability varies by variant; do not claim all four for every variant. RWD Long Range and RWD Long Range Ultra are mentioned, but the retrieved brochure does not provide a complete local variant table; use base model rather than inventing trim/color allocations. Interior Dark Gray was excluded."
+        },
+        {
+            "brand": "XPENG",
+            "name": "XPENG X9",
+            "colors": ["Arctic White", "Midnight Black", "Matte Gray"],
+            "sources": [
+                "https://www.xpeng.com/ph/model/X9",
+                "https://s-cdn.xpeng.com/commoncms/prod/2026-09-10/76bf3e176c2a40b288ae968be6a200b0.pdf?name=X9+ph+brochure"
+            ],
+            "notes": "Colors included are confirmed by the PH brochure linked from official Philippines navigation and by the PH product page. Silver Frost is additionally shown on the webpage but absent from that local brochure, so it is intentionally excluded from the confirmed local palette pending dealer confirmation. Interior Meteorite Black and Coffee were excluded. The retrieved local sources do not provide a complete sales-variant table."
+        }
+    ],
+    "unconfirmed": [
+        {
+            "brand": "XPENG",
+            "name": "XPENG G6",
+            "colors": [],
+            "sources": ["https://www.xpeng.com/ph"],
+            "notes": "No current or historical official Philippine G6 brochure was located. The PH G6 model URL returns 404; current official Philippine navigation lists L03 and X9 only. Preserve any existing legacy G6 records separately, without promoting global/Malaysian/Thai/Singaporean palettes as Philippine presets."
+        },
+        {
+            "brand": "LYNK & CO",
+            "name": "Lynk & Co 900",
+            "colors": [],
+            "sources": ["https://www.lynkco.com/en-ph/900"],
+            "notes": "Listed in new official PH navigation, but retrieved product data did not establish Philippine retail availability or local exterior color presets. Excluded from confirmed vehicle entries."
+        }
+    ]
+}

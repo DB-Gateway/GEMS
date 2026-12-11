@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\xampp\htdocs\JR-files\GLPS\phpunit.xml" tests="127" assertions="1980" errors="0" failures="8" skipped="0" time="63.226780">
+    <testsuite name="Feature" tests="127" assertions="1980" errors="0" failures="8" skipped="0" time="63.226780">
+      <testsuite name="Tests\Feature\LtoInlineRequestComposerTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" tests="11" assertions="142" errors="0" failures="0" skipped="0" time="0.848914">
+        <testcase name="test_staff_opens_request_actions_from_the_unit_menu_and_legacy_queue_keeps_the_lto_toolbar" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="34" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="22" time="0.355691"/>
+        <testcase name="test_unavailable_registration_actions_have_reasons_and_manager_has_no_request_menu" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="61" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="6" time="0.052629"/>
+        <testcase name="test_registration_composer_expands_below_its_row_and_keeps_the_original_table" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="74" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="33" time="0.098416"/>
+        <testcase name="test_bulk_selection_carries_matching_units_and_their_branch_into_composer" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="116" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="25" time="0.045914"/>
+        <testcase name="test_editing_a_selected_unit_returns_to_the_same_rfp_selection" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="149" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="12" time="0.066252"/>
+        <testcase name="test_unit_edit_validation_and_cancel_keep_the_rfp_selection" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="172" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="7" time="0.033919"/>
+        <testcase name="test_edit_return_context_rejects_unselected_units_and_invalid_resume_tokens" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="186" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="4" time="0.020539"/>
+        <testcase name="test_unit_no_longer_available_after_edit_is_removed_and_remaining_selection_returns" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="196" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="4" time="0.017928"/>
+        <testcase name="test_editing_a_selected_units_branch_removes_it_from_the_request_group" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="209" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="4" time="0.018910"/>
+        <testcase name="test_validation_return_retains_manual_header_values_and_other_payee_details" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="222" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="7" time="0.041399"/>
+        <testcase name="test_confirmed_registration_enables_short_payment_menu_and_composer" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoInlineRequestComposerTest.php" line="242" class="Tests\Feature\LtoInlineRequestComposerTest" classname="Tests.Feature.LtoInlineRequestComposerTest" assertions="18" time="0.097317"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\LtoRequestDraftTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" tests="23" assertions="198" errors="0" failures="0" skipped="0" time="0.858172">
+        <testcase name="test_lto_row_actions_open_request_columns_with_a_manually_entered_date" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="33" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="17" time="0.072534"/>
+        <testcase name="test_table_details_are_previewed_without_reserving_numbers_and_can_be_edited_before_submission" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="55" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="33" time="0.144705"/>
+        <testsuite name="Tests\Feature\LtoRequestDraftTest::test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers" tests="9" assertions="45" errors="0" failures="0" skipped="0" time="0.143877">
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;manual date required&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.017622"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;invalid date&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.016137"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;date changes series scope&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.015657"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;malformed series&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.015374"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;zero series&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.015209"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;destination required&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.015534"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;from dropdown enforced&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.015452"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;payee dropdown enforced&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.015776"/>
+          <testcase name="test_invalid_table_details_are_rejected_without_staging_or_reserving_numbers with data set &quot;other payee requires name&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="95" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="5" time="0.017117"/>
+        </testsuite>
+        <testcase name="test_selected_unit_area_cannot_be_forged_even_with_a_matching_series" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="119" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="4" time="0.017376"/>
+        <testcase name="test_invisible_units_cannot_be_used_for_a_request_draft" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="128" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="4" time="0.021694"/>
+        <testsuite name="Tests\Feature\LtoRequestDraftTest::test_other_roles_cannot_stage_request_details" tests="4" assertions="16" errors="0" failures="0" skipped="0" time="0.075717">
+          <testcase name="test_other_roles_cannot_stage_request_details with data set &quot;manager&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="141" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="4" time="0.019208"/>
+          <testcase name="test_other_roles_cannot_stage_request_details with data set &quot;supervisor&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="141" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="4" time="0.020559"/>
+          <testcase name="test_other_roles_cannot_stage_request_details with data set &quot;dealer&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="141" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="4" time="0.017853"/>
+          <testcase name="test_other_roles_cannot_stage_request_details with data set &quot;IT administrator&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="141" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="4" time="0.018098"/>
+        </testsuite>
+        <testcase name="test_another_user_cannot_view_or_submit_a_draft_from_the_same_session" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="160" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="13" time="0.021130"/>
+        <testcase name="test_expired_previews_cannot_be_viewed_or_submitted" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="174" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="13" time="0.021090"/>
+        <testcase name="test_unit_eligibility_is_checked_again_when_a_preview_is_submitted" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="188" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="11" time="0.024564"/>
+        <testcase name="test_a_series_claimed_after_preview_is_rejected_at_submission_without_overwriting_it" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="203" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="12" time="0.028365"/>
+        <testcase name="test_other_payee_name_survives_preview_and_final_submission" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="219" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="11" time="0.138999"/>
+        <testcase name="test_short_payment_draft_keeps_the_confirmed_registration_source" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestDraftTest.php" line="234" class="Tests\Feature\LtoRequestDraftTest" classname="Tests.Feature.LtoRequestDraftTest" assertions="19" time="0.148120"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\LtoRequestWorkflowTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" tests="26" assertions="393" errors="0" failures="1" skipped="0" time="3.153339">
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_one_or_multiple_processing_rows_arrive_selected_and_create_only_the_chosen_units" tests="2" assertions="50" errors="0" failures="0" skipped="0" time="0.394801">
+          <testcase name="test_one_or_multiple_processing_rows_arrive_selected_and_create_only_the_chosen_units with data set &quot;one unit&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="39" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="25" time="0.192058"/>
+          <testcase name="test_one_or_multiple_processing_rows_arrive_selected_and_create_only_the_chosen_units with data set &quot;multiple units&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="39" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="25" time="0.202743"/>
+        </testsuite>
+        <testcase name="test_encoded_released_and_for_request_rows_share_the_same_ready_status_in_both_tables" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="71" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="28" time="0.068900"/>
+        <testcase name="test_dashboard_closed_card_and_lto_filter_use_finished_registration_rfp_not_raw_closed_record" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="85" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="4" time="0.132037">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\LtoRequestWorkflowTest::test_dashboard_closed_card_and_lto_filter_use_finished_registration_rfp_not_raw_closed_record&#13;
+The dashboard should have one Closed filter card.
+Failed asserting that 0 is identical to 1.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php:127</failure>
+        </testcase>
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_closed_rows_stay_visible_but_disabled_in_processing_queue_and_request_form" tests="4" assertions="140" errors="0" failures="0" skipped="0" time="1.035091">
+          <testcase name="test_closed_rows_stay_visible_but_disabled_in_processing_queue_and_request_form with data set &quot;legacy title case&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="148" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="35" time="0.227506"/>
+          <testcase name="test_closed_rows_stay_visible_but_disabled_in_processing_queue_and_request_form with data set &quot;legacy uppercase&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="148" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="35" time="0.277370"/>
+          <testcase name="test_closed_rows_stay_visible_but_disabled_in_processing_queue_and_request_form with data set &quot;legacy lowercase and whitespace&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="148" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="35" time="0.273653"/>
+          <testcase name="test_closed_rows_stay_visible_but_disabled_in_processing_queue_and_request_form with data set &quot;YANA closed with encoded operational status&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="148" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="35" time="0.256561"/>
+        </testsuite>
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_forcing_a_closed_id_into_either_request_type_rejects_the_entire_batch" tests="4" assertions="32" errors="0" failures="0" skipped="0" time="0.084391">
+          <testcase name="test_forcing_a_closed_id_into_either_request_type_rejects_the_entire_batch with data set &quot;registration legacy Closed&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="180" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.022302"/>
+          <testcase name="test_forcing_a_closed_id_into_either_request_type_rejects_the_entire_batch with data set &quot;registration YANA Closed&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="180" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.022709"/>
+          <testcase name="test_forcing_a_closed_id_into_either_request_type_rejects_the_entire_batch with data set &quot;short payment legacy Closed&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="180" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.020600"/>
+          <testcase name="test_forcing_a_closed_id_into_either_request_type_rejects_the_entire_batch with data set &quot;short payment YANA Closed&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="180" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.018780"/>
+        </testsuite>
+        <testcase name="test_for_request_status_is_accepted_by_the_registration_endpoint" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="216" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="4" time="0.023985"/>
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_registration_documents_workflow_does_not_make_an_existing_request_available_again" tests="3" assertions="21" errors="0" failures="0" skipped="0" time="0.218490">
+          <testcase name="test_registration_documents_workflow_does_not_make_an_existing_request_available_again with data set &quot;processing&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="227" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="7" time="0.064545"/>
+          <testcase name="test_registration_documents_workflow_does_not_make_an_existing_request_available_again with data set &quot;verification&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="227" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="7" time="0.078511"/>
+          <testcase name="test_registration_documents_workflow_does_not_make_an_existing_request_available_again with data set &quot;closed&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="227" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="7" time="0.075434"/>
+        </testsuite>
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_stale_ids_with_an_active_request_are_unselected_and_cannot_partially_create_a_second_request" tests="2" assertions="34" errors="0" failures="0" skipped="0" time="0.382194">
+          <testcase name="test_stale_ids_with_an_active_request_are_unselected_and_cannot_partially_create_a_second_request with data set &quot;registration&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="248" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="17" time="0.185316"/>
+          <testcase name="test_stale_ids_with_an_active_request_are_unselected_and_cannot_partially_create_a_second_request with data set &quot;short payment&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="248" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="17" time="0.196878"/>
+        </testsuite>
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_proceeding_with_mixed_brands_or_areas_returns_an_explicit_error" tests="3" assertions="24" errors="0" failures="0" skipped="0" time="0.080220">
+          <testcase name="test_proceeding_with_mixed_brands_or_areas_returns_an_explicit_error with data set &quot;different brands&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="324" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.024069"/>
+          <testcase name="test_proceeding_with_mixed_brands_or_areas_returns_an_explicit_error with data set &quot;different branches&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="324" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.033895"/>
+          <testcase name="test_proceeding_with_mixed_brands_or_areas_returns_an_explicit_error with data set &quot;different areas&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="324" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="8" time="0.022257"/>
+        </testsuite>
+        <testcase name="test_old_form_input_warns_about_removed_and_mismatched_selections_without_reselecting_them" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="343" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="12" time="0.161765"/>
+        <testcase name="test_area_aliases_are_treated_as_a_single_area_when_proceeding_with_multiple_units" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="362" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="3" time="0.163097"/>
+        <testsuite name="Tests\Feature\LtoRequestWorkflowTest::test_scoped_roles_can_review_processing_but_cannot_create_requests" tests="1" assertions="19" errors="0" failures="0" skipped="0" time="0.077937">
+          <testcase name="test_scoped_roles_can_review_processing_but_cannot_create_requests with data set &quot;dealer area&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="373" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="19" time="0.077937"/>
+        </testsuite>
+        <testcase name="test_rfp_processing_filters_find_the_same_vehicle_by_template_fields_and_branch" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="412" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="2" time="0.046293"/>
+        <testcase name="test_rfp_queue_refreshes_after_encoding_batch_import_editing_and_closing_a_vehicle" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoRequestWorkflowTest.php" line="422" class="Tests\Feature\LtoRequestWorkflowTest" classname="Tests.Feature.LtoRequestWorkflowTest" assertions="20" time="0.284138"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\LtoTableColumnsSortingTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" tests="6" assertions="79" errors="0" failures="0" skipped="0" time="0.821624">
+        <testcase name="test_lto_table_uses_only_template_columns_in_requested_order_and_keeps_requested_vehicles_visible" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" line="28" class="Tests\Feature\LtoTableColumnsSortingTest" classname="Tests.Feature.LtoTableColumnsSortingTest" assertions="11" time="0.043534"/>
+        <testcase name="test_each_template_header_sorts_all_matching_vehicles_before_pagination_in_both_directions" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" line="52" class="Tests\Feature\LtoTableColumnsSortingTest" classname="Tests.Feature.LtoTableColumnsSortingTest" assertions="40" time="0.560800"/>
+        <testcase name="test_header_links_toggle_direction_preserve_filters_and_restart_pagination" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" line="71" class="Tests\Feature\LtoTableColumnsSortingTest" classname="Tests.Feature.LtoTableColumnsSortingTest" assertions="13" time="0.066651"/>
+        <testcase name="test_an_explicit_sort_column_defaults_to_ascending_in_the_query_and_header" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" line="93" class="Tests\Feature\LtoTableColumnsSortingTest" classname="Tests.Feature.LtoTableColumnsSortingTest" assertions="3" time="0.036496"/>
+        <testcase name="test_request_scope_sorts_vehicle_rows_and_keeps_snapshot_requests_available_in_details" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" line="103" class="Tests\Feature\LtoTableColumnsSortingTest" classname="Tests.Feature.LtoTableColumnsSortingTest" assertions="6" time="0.097478"/>
+        <testcase name="test_unrecognized_sort_columns_and_directions_are_rejected" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\LtoTableColumnsSortingTest.php" line="121" class="Tests\Feature\LtoTableColumnsSortingTest" classname="Tests.Feature.LtoTableColumnsSortingTest" assertions="6" time="0.016664"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\OperationalAccessTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" tests="27" assertions="799" errors="0" failures="1" skipped="0" time="46.148329">
+        <testsuite name="Tests\Feature\OperationalAccessTest::test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list" tests="8" assertions="112" errors="0" failures="0" skipped="0" time="43.301294">
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;IT administrator&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="5.491814"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;LTO manager&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="4.879077"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;LTO supervisor&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="5.396715"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;LTO staff&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="5.262551"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;dealer&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="5.581102"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;GM&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="5.370385"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;unassigned role&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="5.178064"/>
+          <testcase name="test_every_signed_in_role_can_view_shared_tabs_and_export_the_visible_vehicle_list with data set &quot;inactive staff&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="33" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="14" time="6.141585"/>
+        </testsuite>
+        <testsuite name="Tests\Feature\OperationalAccessTest::test_view_only_and_inactive_accounts_cannot_reach_any_mutation" tests="9" assertions="414" errors="0" failures="0" skipped="0" time="1.202130">
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;unassigned role&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.144173"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;active dealer&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.122913"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;inactive IT administrator&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.108988"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;inactive LTO manager&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.147446"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;inactive LTO supervisor&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.150292"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;inactive LTO staff&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.170419"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;inactive dealer&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.110954"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;staff without a status&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.115365"/>
+          <testcase name="test_view_only_and_inactive_accounts_cannot_reach_any_mutation with data set &quot;inactive GM&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="67" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="46" time="0.131580"/>
+        </testsuite>
+        <testsuite name="Tests\Feature\OperationalAccessTest::test_active_non_staff_roles_cannot_encode_import_request_or_upload" tests="4" assertions="84" errors="0" failures="0" skipped="0" time="0.227563">
+          <testcase name="test_active_non_staff_roles_cannot_encode_import_request_or_upload with data set &quot;IT administrator&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="149" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="21" time="0.049669"/>
+          <testcase name="test_active_non_staff_roles_cannot_encode_import_request_or_upload with data set &quot;LTO manager&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="149" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="21" time="0.062005"/>
+          <testcase name="test_active_non_staff_roles_cannot_encode_import_request_or_upload with data set &quot;LTO supervisor&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="149" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="21" time="0.058313"/>
+          <testcase name="test_active_non_staff_roles_cannot_encode_import_request_or_upload with data set &quot;GM&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="149" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="21" time="0.057577"/>
+        </testsuite>
+        <testcase name="test_active_lto_staff_can_encode_import_request_and_upload_attachments" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="190" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="6" time="0.634742">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\OperationalAccessTest::test_active_lto_staff_can_encode_import_request_and_upload_attachments&#13;
+Failed asserting that '&lt;!DOCTYPE html&gt;\n
+&lt;html lang="en"&gt;\n
+&lt;head&gt;\n
+    &lt;meta charset="utf-8"&gt;\n
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;\n
+    &lt;meta name="csrf-token" content="koiOxRJfXphpa0qg8vKRsgjyXExB0LI19mUQyNxh"&gt;\n
+    &lt;title&gt;Dashboard | Gateway LTO Processing System - GLPS&lt;/title&gt;\n
+    &lt;link rel="icon" type="image/png" href="http://127.0.0.1:8006/images/G-logo-no-bg.png"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;\n
+    &lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;\n
+    &lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/glps.css?v=1792629207"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/gateway-shell.css?v=1792397954"&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/gateway-shell.js?v=1792111463" defer&gt;&lt;/script&gt;\n
+        &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/rfp.css?v=1792572671"&gt;\n
+    &lt;link rel="stylesheet" href="http://127.0.0.1:8006/css/unified-processing.css?v=1792632402"&gt;\n
+&lt;/head&gt;\n
+&lt;body&gt;\n
+    \n
+    &lt;div class="gateway-shell" id="gatewayShell"&gt;\n
+        &lt;button type="button" class="gateway-mobile-menu-button no-print" id="mobileMenuButton"\n
+    aria-label="Open navigation" aria-expanded="false" aria-controls="gatewaySidebar"&gt;&amp;#9776;&lt;/button&gt;\n
+&lt;button type="button" class="gateway-mobile-menu-overlay no-print" id="mobileMenuOverlay"\n
+    aria-label="Close navigation" tabindex="-1"&gt;&lt;/button&gt;\n
+&lt;aside class="gateway-sidebar no-print" id="gatewaySidebar"&gt;\n
+    &lt;div class="gateway-sidebar-top"&gt;\n
+        &lt;button type="button" class="gateway-collapse-button" id="sidebarCollapseButton"\n
+            title="Hide or show sidebar" aria-label="Hide or show sidebar" aria-controls="gatewaySidebar" aria-expanded="true"&gt;☰&lt;/button&gt;\n
+\n
+        &lt;div class="gateway-brand-panel"&gt;\n
+            &lt;a href="http://127.0.0.1:8006/dashboard" class="gateway-brand-logo" title="GATEWAY LTO SYSTEM"&gt;\n
+                &lt;img src="http://127.0.0.1:8006/images/gateway-logo.png" alt="Gateway Logo"&gt;\n
+            &lt;/a&gt;\n
+            &lt;img class="gateway-brand-name" src="http://127.0.0.1:8006/images/no-bg-gateway-logo.png" alt="Gateway"&gt;\n
+            &lt;p class="gateway-brand-system"&gt;LTO SYSTEM&lt;/p&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;nav class="gateway-menu" aria-label="Main navigation"&gt;\n
+        &lt;span class="gateway-menu-label"&gt;MAIN MENU&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/dashboard" title="Dashboard" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⌂&lt;/span&gt;\n
+            &lt;span&gt;Dashboard&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        &lt;a class="gateway-menu-link is-active"\n
+            href="http://127.0.0.1:8006/lto" title="Units and Payment Requests"  aria-current="page" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;▣&lt;/span&gt;\n
+            &lt;span&gt;Units &amp;amp; Payment Requests&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/rfp/timeline" title="Processing Timeline" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;⏱&lt;/span&gt;\n
+            &lt;span&gt;Processing Timeline&lt;/span&gt;\n
+        &lt;/a&gt;\n
+\n
+        \n
+        \n
+        \n
+        \n
+        \n
+        &lt;span class="gateway-menu-label"&gt;ACCOUNT&lt;/span&gt;\n
+\n
+        &lt;a class="gateway-menu-link "\n
+            href="http://127.0.0.1:8006/profile" title="My Profile" &gt;\n
+            &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;●&lt;/span&gt;\n
+            &lt;span&gt;My Profile&lt;/span&gt;\n
+        &lt;/a&gt;\n
+    &lt;/nav&gt;\n
+\n
+    &lt;div class="gateway-sidebar-bottom"&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/logout" id="logoutForm"&gt;\n
+            &lt;input type="hidden" name="_token" value="koiOxRJfXphpa0qg8vKRsgjyXExB0LI19mUQyNxh" autocomplete="off"&gt;            &lt;button type="submit" class="gateway-logout-button" title="Log Out" aria-label="Log Out"&gt;\n
+                &lt;span class="gateway-menu-icon" aria-hidden="true"&gt;&amp;larr;&lt;/span&gt;\n
+                &lt;span&gt;Log Out&lt;/span&gt;\n
+            &lt;/button&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/aside&gt;\n
+\n
+        &lt;div class="gateway-main"&gt;\n
+            &lt;header class="gateway-topbar no-print"&gt;\n
+                &lt;h1 class="gateway-topbar-title"&gt;Units and Payment Requests&lt;/h1&gt;\n
+                &lt;a href="http://127.0.0.1:8006/profile" class="gateway-user" title="Open My Profile"&gt;\n
+                    &lt;div class="gateway-user-avatar"&gt;\n
+                                                L\n
+                                            &lt;/div&gt;\n
+                    &lt;div&gt;\n
+                        &lt;p class="gateway-user-name"&gt;Leora Ziemann&lt;/p&gt;\n
+                        &lt;p class="gateway-user-role"&gt;LTO Staff&lt;/p&gt;\n
+                    &lt;/div&gt;\n
+                &lt;/a&gt;\n
+            &lt;/header&gt;\n
+            &lt;!-- Alerts --&gt;\n
+            \n
+            &lt;main class="gateway-page glps-content"&gt;\n
+                \n
+                    &lt;div class="unified-page"&gt;\n
+    &lt;div class="unified-heading"&gt;\n
+        &lt;div&gt;\n
+\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-actions"&gt;\n
+            &lt;button type="button" class="btn btn-secondary" data-export-table data-export-url="http://127.0.0.1:8006/lto/export/table" title="Export the rows and columns currently shown in the table"&gt;\n
+                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/&gt;&lt;/svg&gt;\n
+                Export\n
+            &lt;/button&gt;\n
+                            &lt;button type="button" class="btn btn-secondary" data-open-dialog="importModal"&gt;Import Excel (.xlsx)&lt;/button&gt;\n
+                                        &lt;a href="http://127.0.0.1:8006/lto/create" class="btn btn-primary"&gt;New Entry&lt;/a&gt;\n
+                    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+    &lt;div class="toolbar-card unified-toolbar"&gt;\n
+        &lt;form method="GET" action="http://127.0.0.1:8006/lto" data-processing-filters&gt;\n
+                                                                                                                        &lt;div class="unified-filter-primary"&gt;\n
+                &lt;label class="unified-search-label" for="processingSearch"&gt;Search vehicles and requests\n
+                    &lt;span class="unified-search-control"&gt;\n
+                        &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m21 21-5-5m2-6a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/&gt;&lt;/svg&gt;\n
+                        &lt;input type="search" id="processingSearch" class="form-control" name="search" value="" placeholder="CS no., customer, model, RFP, series or payee…"&gt;\n
+                    &lt;/span&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Request Type\n
+                    &lt;select class="form-control" name="request_type"&gt;\n
+                        &lt;option value="" selected&gt;All Entry&lt;/option&gt;\n
+                        &lt;option value="for_rfp" &gt;For RFP&lt;/option&gt;\n
+                        &lt;option value="LTO Registration Fees" &gt;Registration RFP&lt;/option&gt;\n
+                        &lt;option value="LTO Fees - Short Payment" &gt;Short payment RFP&lt;/option&gt;\n
+                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Brand\n
+                    &lt;select class="form-control" name="brand"&gt;\n
+                        &lt;option value=""&gt;All brands&lt;/option&gt;\n
+                        &lt;option value="HONDA" &gt;HONDA&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;div class="unified-filter-buttons"&gt;\n
+                    &lt;button type="submit" class="btn btn-primary"&gt;Search&lt;/button&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto" class="unified-reset" title="Reset search and filters"&gt;Reset&lt;/a&gt;\n
+                &lt;/div&gt;\n
+            &lt;/div&gt;\n
+            &lt;details class="unified-more-filters" &gt;\n
+                &lt;summary&gt;\n
+                    &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="M4 21v-7m0-4V3m8 18V11m0-4V3m8 18v-3m0-4V3M1 14h6m2-7h6m2 11h6"/&gt;&lt;/svg&gt;\n
+                    &lt;span class="unified-more-label"&gt;More filters&lt;/span&gt;\n
+                                        &lt;svg class="unified-more-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                &lt;/summary&gt;\n
+                &lt;div class="unified-filter-grid"&gt;\n
+                &lt;label&gt;Branch\n
+                    &lt;select class="form-control" name="branch"&gt;\n
+                        &lt;option value=""&gt;All branches&lt;/option&gt;\n
+                        &lt;option value="HONDA MAKATI" &gt;HONDA MAKATI&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Region\n
+                    &lt;select class="form-control" name="area"&gt;\n
+                        &lt;option value=""&gt;All regions&lt;/option&gt;\n
+                        &lt;option value="NCR" &gt;NCR&lt;/option&gt;&lt;option value="SOUTH LUZON" &gt;SOUTH LUZON&lt;/option&gt;&lt;option value="NORTH LUZON" &gt;NORTH LUZON&lt;/option&gt;&lt;option value="PALAWAN" &gt;PALAWAN&lt;/option&gt;&lt;option value="NEGROS" &gt;NEGROS&lt;/option&gt;&lt;option value="ISABELA" &gt;ISABELA&lt;/option&gt;&lt;option value="CAGAYAN DE ORO" &gt;CAGAYAN DE ORO&lt;/option&gt;&lt;option value="DAVAO" &gt;DAVAO&lt;/option&gt;&lt;option value="CEBU" &gt;CEBU&lt;/option&gt;&lt;option value="CAMARINES SUR" &gt;CAMARINES SUR&lt;/option&gt;                    &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Unit Status\n
+                    &lt;select class="form-control" name="unit_status"&gt;\n
+                        &lt;option value=""&gt;All unit statuses&lt;/option&gt;\n
+                                                    &lt;option value="for_request" &gt;For Request&lt;/option&gt;\n
+                                                    &lt;option value="requested" &gt;In Active RFP&lt;/option&gt;\n
+                                                    &lt;option value="closed" &gt;Closed&lt;/option&gt;\n
+                                                    &lt;option value="short_payment" &gt;For Short Payment&lt;/option&gt;\n
+                                                    &lt;option value="released_month" &gt;Released This Month&lt;/option&gt;\n
+                                                    &lt;option value="Released" &gt;Released&lt;/option&gt;\n
+                                                    &lt;option value="Encoded" &gt;Encoded&lt;/option&gt;\n
+                                                    &lt;option value="Under Registration" &gt;Under Registration&lt;/option&gt;\n
+                                                    &lt;option value="Completed" &gt;Completed&lt;/option&gt;\n
+                                            &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;label&gt;Request Status\n
+                    &lt;select class="form-control" name="rfp_status"&gt;\n
+                        &lt;option value=""&gt;All request statuses&lt;/option&gt;\n
+                        &lt;option value="ongoing" &gt;Ongoing registration RFPs&lt;/option&gt;\n
+                                                    &lt;option value="For Approval" &gt;For Approval&lt;/option&gt;\n
+                                                    &lt;option value="Approved" &gt;Approved&lt;/option&gt;\n
+                                                    &lt;option value="Paid" &gt;Paid&lt;/option&gt;\n
+                                                    &lt;option value="Released" &gt;Released&lt;/option&gt;\n
+                                                    &lt;option value="Processing" &gt;Processing&lt;/option&gt;\n
+                                                    &lt;option value="To be verified" &gt;To be verified&lt;/option&gt;\n
+                                                    &lt;option value="Closed" &gt;Closed&lt;/option&gt;\n
+                                                    &lt;option value="Finished" &gt;CLOSED&lt;/option&gt;\n
+                                                    &lt;option value="Cancelled" &gt;Cancelled&lt;/option&gt;\n
+                                                    &lt;option value="Rejected" &gt;Rejected&lt;/option&gt;\n
+                                            &lt;/select&gt;\n
+                &lt;/label&gt;\n
+                &lt;div class="unified-filter-buttons"&gt;\n
+                    &lt;button type="submit" class="btn btn-primary"&gt;Apply filters&lt;/button&gt;\n
+                &lt;/div&gt;\n
+                &lt;/div&gt;\n
+            &lt;/details&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+\n
+        &lt;div class="unified-composer-status" data-request-composer-status role="status" aria-live="polite" hidden&gt;&lt;/div&gt;\n
+    &lt;div class="table-card unified-table-card unified-table-card--vehicles "&gt;\n
+        &lt;div class="unified-table-heading"&gt;\n
+            &lt;div&gt;\n
+                &lt;h2&gt;Vehicle records&lt;/h2&gt;\n
+            &lt;/div&gt;\n
+            &lt;span class="unified-result-count"&gt;1 units&lt;/span&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="unified-selection-bars"&gt;\n
+                    &lt;/div&gt;\n
+                    &lt;p class="request-selection-hint unified-row-selection-message" data-unit-message role="status" aria-live="polite" hidden&gt;&lt;/p&gt;\n
+        \n
+        &lt;div class="table-responsive"&gt;\n
+            &lt;table class="glps-table unified-table" id="unifiedProcessingTable"&gt;\n
+                &lt;thead&gt;&lt;tr&gt;\n
+                    &lt;th scope="col" data-export-ignore&gt;\n
+                                                    &lt;input type="checkbox" data-select-all-units aria-label="Select all available units on this page for the same request type, brand, branch and area"&gt;\n
+                                            &lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="customer" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=customer&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CUSTOMER NAME ascending"&gt;\n
+        &lt;span&gt;CUSTOMER NAME&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="cs_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=cs_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CS NO ascending"&gt;\n
+        &lt;span&gt;CS NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="model" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=model&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort MODEL ascending"&gt;\n
+        &lt;span&gt;MODEL&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="color" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=color&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort COLOR ascending"&gt;\n
+        &lt;span&gt;COLOR&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="branch" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=branch&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort BRANCH / BRAND ascending"&gt;\n
+        &lt;span&gt;BRANCH / BRAND&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="region" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=region&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort AREA ascending"&gt;\n
+        &lt;span&gt;AREA&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="release_date" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=release_date&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort RELEASE DATE ascending"&gt;\n
+        &lt;span&gt;RELEASE DATE&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="engine_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=engine_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort ENGINE NO ascending"&gt;\n
+        &lt;span&gt;ENGINE NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="chassis_no" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=chassis_no&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort CHASSIS NO ascending"&gt;\n
+        &lt;span&gt;CHASSIS NO&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                            &lt;th scope="col" data-sort-field="yana_status" aria-sort="none"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/lto?sort_by=yana_status&amp;amp;sort_order=asc" class="unified-sort-link" aria-label="Sort STATUS ascending"&gt;\n
+        &lt;span&gt;STATUS&lt;/span&gt;\n
+        &lt;span class="unified-sort-indicator" aria-hidden="true" data-export-content-ignore&gt;↕&lt;/span&gt;\n
+    &lt;/a&gt;\n
+&lt;/th&gt;\n
+                                    &lt;/tr&gt;&lt;/thead&gt;\n
+                &lt;tbody&gt;\n
+                                            &lt;tr data-row-kind="unit" data-record-id="1" class="request-record-unavailable"&gt;\n
+    &lt;td data-export-ignore&gt;\n
+                    &lt;input type="checkbox" name="record_ids[]" value="1" data-unit-select data-compose-type="short_payment"\n
+                data-brand="HONDA"\n
+                data-branch="HONDA MAKATI"\n
+                data-area="NCR"\n
+                                    data-registration-selectable="false"\n
+                    data-short-payment-selectable="false"\n
+                    data-registration-reason="Funds Requested - unavailable for a registration request."\n
+                    data-short-payment-reason="Available after registration OR and CR are confirmed, with no active short-payment request."\n
+                                aria-label="Select unit ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9" disabled                  title="Funds Requested - unavailable for a payment request" &gt;\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            Permissions Customer\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            &lt;a href="http://127.0.0.1:8006/lto/1" class="unified-strong-link"&gt;ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9&lt;/a&gt;\n
+                                &lt;div class="unified-row-actions" data-export-content-ignore&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/1" class="unified-icon-action" title="View unit ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9" aria-label="View unit ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9"&gt;\n
+                        &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/&gt;&lt;circle cx="12" cy="12" r="3"/&gt;&lt;/svg&gt;\n
+                    &lt;/a&gt;\n
+                                            &lt;a href="http://127.0.0.1:8006/lto/1/edit" class="unified-icon-action" title="Edit unit ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9" aria-label="Edit unit ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9"&gt;\n
+                            &lt;svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m16 3 5 5M4 20l4.5-1L21 6.5a2.1 2.1 0 0 0-3-3L5.5 16 4 20Z"/&gt;&lt;path d="M13 20H4"/&gt;&lt;/svg&gt;\n
+                        &lt;/a&gt;\n
+                                                                                                                    &lt;button type="button" class="unified-icon-action unified-row-dropdown" disabled aria-label="Payment request unavailable for unit ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9" title="Funds Requested - unavailable for a registration request. Available after registration OR and CR are confirmed, with no active short-payment request."&gt;\n
+                                &lt;svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"&gt;&lt;path d="m6 9 6 6 6-6"/&gt;&lt;/svg&gt;\n
+                            &lt;/button&gt;\n
+                                                            &lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\n
+                        &lt;span class="badge status-card-tone-badge tone-blue"&gt;Funds Requested&lt;/span&gt;\n
+                                                                            &lt;div class="unified-linked-request"&gt;&lt;a href="http://127.0.0.1:8006/rfp/1"&gt;Hon NCR 10 498 26&lt;/a&gt; · Approved&lt;/div&gt;\n
+                                                                    &lt;/div&gt;\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            CITY\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            -\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                                            &lt;strong&gt;HONDA MAKATI&lt;/strong&gt;\n
+                &lt;div class="unified-cell-note"&gt;HONDA&lt;/div&gt;\n
+                                    &lt;div data-export-content-ignore&gt;\r\n
+                        &lt;div class="registration-progress"&gt;\n
+    &lt;a href="http://127.0.0.1:8006/rfp/1#registration-documents" class="registration-progress-label"&gt;OR / CR uploads &lt;strong&gt;0 / 2&lt;/strong&gt;&lt;/a&gt;\n
+    &lt;div class="registration-progress-track"  role="progressbar" aria-label="OR / CR uploads for vehicle ecf5eb43-2f47-4d54-8c12-b749f9a3f3b9" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" aria-valuetext="0 of 2 OR / CR documents uploaded (0%)" &gt;\n
+        &lt;span class="registration-progress-fill" style="width: 0%"&gt;&lt;/span&gt;\n
+    &lt;/div&gt;\n
+    &lt;span class="registration-progress-note"&gt;Upload the missing OR / CR documents&lt;/span&gt;\n
+&lt;/div&gt;\n
+                    &lt;/div&gt;\r\n
+                                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            NCR\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            -\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            -\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            -\n
+                    &lt;/td&gt;\n
+                    &lt;td&gt;\n
+                            For Request\n
+                    &lt;/td&gt;\n
+    &lt;/tr&gt;\n
+                                                            &lt;/tbody&gt;\n
+            &lt;/table&gt;\n
+        &lt;/div&gt;\n
+        &lt;div class="glps-pagination-footer"&gt;&lt;div class="glps-pagination"&gt;\n
+    &lt;p class="glps-pagination-summary"&gt;\n
+        Showing\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        to\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        of\n
+        &lt;strong&gt;1&lt;/strong&gt;\n
+        rows\n
+    &lt;/p&gt;\n
+\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+    &lt;/div&gt;\n
+    &lt;/div&gt;\n
+\n
+&lt;div class="glps-modal" id="importModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="importModalTitle"&gt;\n
+    &lt;div class="modal-card unified-import-card"&gt;\n
+        &lt;div class="modal-header"&gt;\n
+            &lt;h3 class="modal-title" id="importModalTitle"&gt;Import Vehicles&lt;/h3&gt;\n
+            &lt;button type="button" class="modal-close" data-close-dialog aria-label="Close import dialog"&gt;&amp;times;&lt;/button&gt;\n
+        &lt;/div&gt;\n
+        &lt;form method="POST" action="http://127.0.0.1:8006/lto/import" enctype="multipart/form-data"&gt;\n
+            &lt;input type="hidden" name="_token" value="koiOxRJfXphpa0qg8vKRsgjyXExB0LI19mUQyNxh" autocomplete="off"&gt;            &lt;div class="modal-body"&gt;\n
+                &lt;p&gt;Download the daily releases Excel file from YANA, then upload it here. The import uses the downloaded file and does not connect to YANA.&lt;/p&gt;\n
+                &lt;p&gt;Use an Excel (.xlsx) workbook with a &lt;strong&gt;Proposed template&lt;/strong&gt; sheet. Check the required presets below before uploading.&lt;/p&gt;\n
+                &lt;label for="vehicleImportFile"&gt;Select Excel File (.xlsx)&lt;/label&gt;\n
+                &lt;input type="file" id="vehicleImportFile" name="file" class="form-control" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" required&gt;\n
+                &lt;div class="unified-import-help"&gt;\n
+                    &lt;p&gt;&lt;strong&gt;Template columns:&lt;/strong&gt; BRANCH, AREA REGION, MODEL, COLOR, RELEASE DATE, CS NO, ENGINE NO, CHASIS NO, CUSTOMER NAME, STATUS.&lt;/p&gt;\n
+                    &lt;p&gt;CS No. identifies existing vehicles when importing.&lt;/p&gt;\n
+                    &lt;a href="http://127.0.0.1:8006/lto/template"&gt;Download the Proposed template&lt;/a&gt;\n
+                    &lt;p style="margin-top: 8px;"&gt;Includes &lt;strong&gt;Branch - Guide&lt;/strong&gt; for Brand, Branch and Area, and &lt;strong&gt;Vehicle - Guide&lt;/strong&gt; for models and exterior colors grouped by brand. Only the Proposed template sheet is imported.&lt;/p&gt;\n
+                &lt;/div&gt;\n
+                &lt;section class="unified-import-requirements" aria-labelledby="importRequirementsTitle"&gt;\n
+    &lt;h4 id="importRequirementsTitle"&gt;Import requirements&lt;/h4&gt;\n
+    &lt;ul&gt;\n
+        &lt;li&gt;&lt;strong&gt;Minimum 5 importing requests.&lt;/strong&gt; Include at least 5 vehicle rows with different CS numbers, excluding the header and empty rows.&lt;/li&gt;\n
+        &lt;li&gt;&lt;strong&gt;BRANCH and AREA REGION must match an approved preset.&lt;/strong&gt; Brand is identified from BRANCH. If you include a BRAND column, it must match that branch.&lt;/li&gt;\n
+        &lt;li&gt;&lt;strong&gt;STATUS accepts only “For Request” or “Closed”.&lt;/strong&gt; Use this spelling and capitalization.&lt;/li&gt;\n
+        &lt;li&gt;&lt;strong&gt;Closed vehicles require both the official receipt (OR) and certificate of registration (CR).&lt;/strong&gt; Save each vehicle's document pair on the import review page before confirming the batch. They will be marked &lt;strong&gt;Imported as Registered&lt;/strong&gt; and bypass RFP creation and manager approval. PDF, JPG, JPEG or PNG; maximum 10 MB per file.&lt;/li&gt;\n
+        &lt;li&gt;If any row is invalid, the entire upload fails and no records are saved. The error dialog shows the worksheet rows and hints to help you correct the file.&lt;/li&gt;\n
+    &lt;/ul&gt;\n
+    &lt;details class="unified-import-presets" data-import-presets&gt;\n
+        &lt;summary&gt;View approved Brand, Branch and Area presets&lt;/summary&gt;\n
+        &lt;div class="unified-import-preset-filters"&gt;\n
+            &lt;label for="importPresetBrand"&gt;Brand\n
+                &lt;select class="form-control" id="importPresetBrand" data-import-preset-brand&gt;\n
+                    &lt;option value=""&gt;All brands&lt;/option&gt;\n
+                                            &lt;option value="MITSUBISHI"&gt;MITSUBISHI&lt;/option&gt;\n
+                                            &lt;option value="HONDA"&gt;HONDA&lt;/option&gt;\n
+                                            &lt;option value="KIA"&gt;KIA&lt;/option&gt;\n
+                                            &lt;option value="SUZUKI"&gt;SUZUKI&lt;/option&gt;\n
+                                            &lt;option value="HYUNDAI"&gt;HYUNDAI&lt;/option&gt;\n
+                                            &lt;option value="FUSO"&gt;FUSO&lt;/option&gt;\n
+                                            &lt;option value="MERCEDES-BENZ"&gt;MERCEDES-BENZ&lt;/option&gt;\n
+                                            &lt;option value="GEELY"&gt;GEELY&lt;/option&gt;\n
+                                            &lt;option value="OMODA &amp;amp; JAECOO"&gt;OMODA &amp;amp; JAECOO&lt;/option&gt;\n
+                                            &lt;option value="MG"&gt;MG&lt;/option&gt;\n
+                                            &lt;option value="VINFAST"&gt;VINFAST&lt;/option&gt;\n
+                                            &lt;option value="CHANGAN"&gt;CHANGAN&lt;/option&gt;\n
+                                            &lt;option value="JETOUR"&gt;JETOUR&lt;/option&gt;\n
+                                            &lt;option value="BAIC"&gt;BAIC&lt;/option&gt;\n
+                                            &lt;option value="LYNK &amp;amp; CO"&gt;LYNK &amp;amp; CO&lt;/option&gt;\n
+                                            &lt;option value="ICAR"&gt;iCAR&lt;/option&gt;\n
+                                            &lt;option value="XPENG"&gt;XPENG&lt;/option&gt;\n
+                                    &lt;/select&gt;\n
+            &lt;/label&gt;\n
+            &lt;label for="importPresetArea"&gt;Area Region\n
+                &lt;select class="form-control" id="importPresetArea" data-import-preset-area&gt;\n
+                    &lt;option value=""&gt;All areas&lt;/option&gt;\n
+                                            &lt;option value="NCR"&gt;NCR&lt;/option&gt;\n
+                                            &lt;option value="CEBU"&gt;CEBU&lt;/option&gt;\n
+                                            &lt;option value="NEGROS"&gt;NEGROS&lt;/option&gt;\n
+                                            &lt;option value="CAGAYAN DE ORO"&gt;CAGAYAN DE ORO&lt;/option&gt;\n
+                                            &lt;option value="DAVAO"&gt;DAVAO&lt;/option&gt;\n
+                                            &lt;option value="SOUTH LUZON"&gt;SOUTH LUZON&lt;/option&gt;\n
+                                            &lt;option value="ISABELA"&gt;ISABELA&lt;/option&gt;\n
+                                            &lt;option value="PALAWAN"&gt;PALAWAN&lt;/option&gt;\n
+                                            &lt;option value="NORTH LUZON"&gt;NORTH LUZON&lt;/option&gt;\n
+                                            &lt;option value="CAMARINES SUR"&gt;CAMARINES SUR&lt;/option&gt;\n
+                                    &lt;/select&gt;\n
+            &lt;/label&gt;\n
+        &lt;/div&gt;\n
+        &lt;p class="unified-import-preset-count" data-import-preset-count aria-live="polite"&gt;88 approved branches&lt;/p&gt;\n
+        &lt;div class="unified-import-preset-list"&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;NCR&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="NCR"&gt;MITSUBISHI SUCAT&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="NCR"&gt;MITSUBISHI PASIG&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="NCR"&gt;MITSUBISHI QUEZON AVENUE&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="NCR"&gt;MITSUBISHI FAIRVIEW QC&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="NCR"&gt;MITSUBISHI GREENHILLS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="NCR"&gt;HONDA MANILA BAY&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="NCR"&gt;HONDA ALABANG&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="NCR"&gt;HONDA MAKATI&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="NCR"&gt;HONDA FAIRVIEW QC&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="NCR"&gt;HONDA MARCOS HIGHWAY&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="SUZUKI" data-area="NCR"&gt;SUZUKI PASONG TAMO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HYUNDAI" data-area="NCR"&gt;HYUNDAI MAKATI&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="NCR"&gt;GEELY MANDALUYONG&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="NCR"&gt;OMODA &amp;amp; JAECOO ABAD SANTOS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="NCR"&gt;OMODA &amp;amp; JAECOO GREENHILLS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="NCR"&gt;OMODA &amp;amp; JAECOO MAKATI&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="NCR"&gt;OMODA &amp;amp; JAECOO LAS PINAS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="NCR"&gt;MG OTIS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="NCR"&gt;MG LAS PIÑAS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="VINFAST" data-area="NCR"&gt;VINFAST OTIS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="JETOUR" data-area="NCR"&gt;JETOUR GAIA - BGC&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="JETOUR" data-area="NCR"&gt;JETOUR MANILA BAY&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="BAIC" data-area="NCR"&gt;BAIC MANILA BAY&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="BAIC" data-area="NCR"&gt;BAIC BGC&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="LYNK &amp;amp; CO" data-area="NCR"&gt;LYNK &amp;amp; CO MAKATI&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="ICAR" data-area="NCR"&gt;iCAR MAKATI&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;CEBU&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="CEBU"&gt;MITSUBISHI GORORDO CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="CEBU"&gt;HONDA CEBU CITY&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="CEBU"&gt;HONDA TALISAY CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="KIA" data-area="CEBU"&gt;KIA MANDAUE CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HYUNDAI" data-area="CEBU"&gt;HYUNDAI CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MERCEDES-BENZ" data-area="CEBU"&gt;MERCEDES-BENZ CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="CEBU"&gt;GEELY MANDAUE&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="CEBU"&gt;GEELY GORORDO CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="CEBU"&gt;GEELY TALISAY&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="CEBU"&gt;OMODA &amp;amp; JAECOO V RAMA CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="CEBU"&gt;OMODA &amp;amp; JAECOO TALISAY CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="CEBU"&gt;MG BOHOL&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="CEBU"&gt;MG GORORDO CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="VINFAST" data-area="CEBU"&gt;VINFAST V RAMA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="JETOUR" data-area="CEBU"&gt;JETOUR CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="LYNK &amp;amp; CO" data-area="CEBU"&gt;LYNK &amp;amp; CO CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="ICAR" data-area="CEBU"&gt;iCAR CEBU&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="XPENG" data-area="CEBU"&gt;XPENG CEBU&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;NEGROS&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="NEGROS"&gt;MITSUBISHI TALISAY NEGROS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="NEGROS"&gt;HONDA NEGROS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="NEGROS"&gt;MG DUMAGUETE&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="VINFAST" data-area="NEGROS"&gt;VINFAST BACOLOD&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;CAGAYAN DE ORO&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="CAGAYAN DE ORO"&gt;MITSUBISHI VALENCIA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="CAGAYAN DE ORO"&gt;HONDA CAGAYAN DE ORO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="KIA" data-area="CAGAYAN DE ORO"&gt;KIA CDO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="CAGAYAN DE ORO"&gt;OMODA &amp;amp; JAECOO CAGAYAN DE ORO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="CAGAYAN DE ORO"&gt;MG BUTUAN&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="VINFAST" data-area="CAGAYAN DE ORO"&gt;VINFAST CDO&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;DAVAO&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="DAVAO"&gt;MITSUBISHI MATINA DAVAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MITSUBISHI" data-area="DAVAO"&gt;MITSUBISHI BUHANGIN DAVAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="KIA" data-area="DAVAO"&gt;KIA MATINA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HYUNDAI" data-area="DAVAO"&gt;HYUNDAI MATINA DAVAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="DAVAO"&gt;GEELY TAGUM&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="DAVAO"&gt;GEELY LANANG DAVAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="DAVAO"&gt;OMODA &amp;amp; JAECOO MATINA DAVAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="LYNK &amp;amp; CO" data-area="DAVAO"&gt;LYNK &amp;amp; CO DAVAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="ICAR" data-area="DAVAO"&gt;iCAR DAVAO&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;SOUTH LUZON&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="SOUTH LUZON"&gt;HONDA CAINTA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="KIA" data-area="SOUTH LUZON"&gt;KIA SAN PABLO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="SUZUKI" data-area="SOUTH LUZON"&gt;SUZUKI SAN PABLO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="SUZUKI" data-area="SOUTH LUZON"&gt;SUZUKI STA. ROSA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="FUSO" data-area="SOUTH LUZON"&gt;FUSO BATANGAS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="SOUTH LUZON"&gt;GEELY CAINTA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="SOUTH LUZON"&gt;GEELY DASMARINAS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="SOUTH LUZON"&gt;GEELY LIPA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="SOUTH LUZON"&gt;OMODA &amp;amp; JAECOO CAINTA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="SOUTH LUZON"&gt;OMODA &amp;amp; JAECOO BACOOR&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="SOUTH LUZON"&gt;OMODA &amp;amp; JAECOO CARMONA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="OMODA &amp;amp; JAECOO" data-area="SOUTH LUZON"&gt;OMODA &amp;amp; JAECOO LIPA&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="SOUTH LUZON"&gt;MG BATANGAS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="SOUTH LUZON"&gt;MG SAN PABLO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="CHANGAN" data-area="SOUTH LUZON"&gt;CHANGAN BATANGAS&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="CHANGAN" data-area="SOUTH LUZON"&gt;CHANGAN BACOOR&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;ISABELA&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="HONDA" data-area="ISABELA"&gt;HONDA ISABELA&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;PALAWAN&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="SUZUKI" data-area="PALAWAN"&gt;SUZUKI PALAWAN&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;NORTH LUZON&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="NORTH LUZON"&gt;GEELY TARLAC&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="NORTH LUZON"&gt;GEELY ANGELES&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="NORTH LUZON"&gt;GEELY BALIWAG&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="NORTH LUZON"&gt;MG MARILAO&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="MG" data-area="NORTH LUZON"&gt;MG ANGELES&lt;/li&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="CHANGAN" data-area="NORTH LUZON"&gt;CHANGAN ANGELES&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                            &lt;details data-import-preset-group&gt;\n
+                    &lt;summary&gt;CAMARINES SUR&lt;/summary&gt;\n
+                    &lt;ul&gt;\n
+                                                    &lt;li data-import-preset-entry data-brand="GEELY" data-area="CAMARINES SUR"&gt;GEELY NAGA&lt;/li&gt;\n
+                                            &lt;/ul&gt;\n
+                &lt;/details&gt;\n
+                    &lt;/div&gt;\n
+        &lt;p class="unified-import-preset-empty" data-import-preset-empty hidden&gt;No approved branches match this brand and area. Change a filter to see available presets.&lt;/p&gt;\n
+    &lt;/details&gt;\n
+&lt;/section&gt;\n
+            &lt;/div&gt;\n
+            &lt;div class="modal-footer"&gt;\n
+                &lt;button type="button" class="btn btn-secondary" data-close-dialog&gt;Cancel&lt;/button&gt;\n
+                &lt;button type="submit" class="btn btn-primary"&gt;Start Import&lt;/button&gt;\n
+            &lt;/div&gt;\n
+        &lt;/form&gt;\n
+    &lt;/div&gt;\n
+&lt;/div&gt;\n
+\n
+\n
+            &lt;/main&gt;\n
+        &lt;/div&gt;\n
+    &lt;/div&gt;\n
+        &lt;script src="http://127.0.0.1:8006/js/unified-processing.js?v=1792632402" defer&gt;&lt;/script&gt;\n
+    &lt;script src="http://127.0.0.1:8006/js/lto-request-composer.js?v=1792632083" defer&gt;&lt;/script&gt;\n
+&lt;/body&gt;\n
+&lt;/html&gt;\n
+' [UTF-8](length: 44928) contains "data-compose-request" [ASCII](length: 20).
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:710
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php:200</failure>
+        </testcase>
+        <testcase name="test_lto_staff_cannot_approve_delete_administer_review_or_use_legacy_processing_writes" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="264" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="21" time="0.050830"/>
+        <testcase name="test_supervisor_can_review_return_and_close_but_cannot_upload_or_process_vehicles" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="298" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="13" time="0.029117"/>
+        <testsuite name="Tests\Feature\OperationalAccessTest::test_active_administrators_and_managers_keep_approval_and_deletion_with_admin_only_user_management" tests="2" assertions="22" errors="0" failures="0" skipped="0" time="0.090682">
+          <testcase name="test_active_administrators_and_managers_keep_approval_and_deletion_with_admin_only_user_management with data set &quot;IT administrator&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="324" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="11" time="0.049479"/>
+          <testcase name="test_active_administrators_and_managers_keep_approval_and_deletion_with_admin_only_user_management with data set &quot;LTO manager&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="324" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="11" time="0.041204"/>
+        </testsuite>
+        <testsuite name="Tests\Feature\OperationalAccessTest::test_dealers_have_view_and_export_access_without_operational_controls" tests="1" assertions="127" errors="0" failures="0" skipped="0" time="0.611969">
+          <testcase name="test_dealers_have_view_and_export_access_without_operational_controls with data set &quot;dealer&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\OperationalAccessTest.php" line="350" class="Tests\Feature\OperationalAccessTest" classname="Tests.Feature.OperationalAccessTest" assertions="127" time="0.611969"/>
+        </testsuite>
+      </testsuite>
+      <testsuite name="Tests\Feature\ShortPaymentParticularsTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" tests="24" assertions="233" errors="0" failures="0" skipped="0" time="10.343201">
+        <testcase name="test_table_bulk_short_payment_accepts_multiple_confirmed_units_in_the_same_group" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="35" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="12" time="0.089210"/>
+        <testsuite name="Tests\Feature\ShortPaymentParticularsTest::test_short_payment_rejects_mixed_groups_when_opening_previewing_and_saving" tests="3" assertions="36" errors="0" failures="0" skipped="0" time="0.129381">
+          <testcase name="test_short_payment_rejects_mixed_groups_when_opening_previewing_and_saving with data set &quot;different branch&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="62" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="12" time="0.035679"/>
+          <testcase name="test_short_payment_rejects_mixed_groups_when_opening_previewing_and_saving with data set &quot;different brand&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="62" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="12" time="0.050804"/>
+          <testcase name="test_short_payment_rejects_mixed_groups_when_opening_previewing_and_saving with data set &quot;different area&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="62" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="12" time="0.042898"/>
+        </testsuite>
+        <testcase name="test_manual_short_payment_rows_survive_preview_and_are_saved_against_the_correct_vehicles" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="90" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="35" time="2.681960"/>
+        <testsuite name="Tests\Feature\ShortPaymentParticularsTest::test_bad_short_payment_entries_are_rejected_in_both_preview_and_store" tests="13" assertions="91" errors="0" failures="0" skipped="0" time="0.369905">
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;empty entries&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.027749"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;scalar row&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.025094"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;missing type&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.023225"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;unknown type&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.024504"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;missing amount&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.023772"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;zero amount&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.025670"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;negative amount&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.023078"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;amount above column limit&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.031053"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;fractional cents&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.025239"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;invalid amount text&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.025348"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;missing actual plate&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.065128"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;invalid actual plate&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.026403"/>
+          <testcase name="test_bad_short_payment_entries_are_rejected_in_both_preview_and_store with data set &quot;unselected vehicle&quot;" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="141" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="7" time="0.023642"/>
+        </testsuite>
+        <testcase name="test_short_payment_print_pages_keep_later_plate_numbers_and_continuous_item_numbers" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="155" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="9" time="4.230388"/>
+        <testcase name="test_short_payment_draft_requires_items_and_plate_number_is_optional_for_fees" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="197" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="4" time="0.029854"/>
+        <testcase name="test_multiple_selected_units_require_an_explicit_vehicle_on_each_payment_entry" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="207" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="5" time="0.027353"/>
+        <testcase name="test_linked_short_payment_ignores_legacy_registration_payment_tracking" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="217" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="8" time="0.136579"/>
+        <testcase name="test_existing_short_payment_view_and_pdf_exclude_carried_registration_fees_and_correct_totals" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="235" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="16" time="2.528124"/>
+        <testcase name="test_staff_confirms_short_payment_as_accomplished_in_its_view_and_parent_request" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\ShortPaymentParticularsTest.php" line="271" class="Tests\Feature\ShortPaymentParticularsTest" classname="Tests.Feature.ShortPaymentParticularsTest" assertions="17" time="0.120447"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\UnifiedProcessingTableTest" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" tests="10" assertions="136" errors="0" failures="6" skipped="0" time="1.053203">
+        <testcase name="test_legacy_request_view_groups_requested_vehicles_in_the_lto_request_queue" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="42" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="4" time="0.049288">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UnifiedProcessingTableTest::test_legacy_request_view_groups_requested_vehicles_in_the_lto_request_queue&#13;
+Failed asserting that 2 is identical to 0.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php:60</failure>
+        </testcase>
+        <testcase name="test_vehicle_and_request_searches_and_status_filters_can_be_applied_together" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="104" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="3" time="0.040684">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UnifiedProcessingTableTest::test_vehicle_and_request_searches_and_status_filters_can_be_applied_together&#13;
+Failed asserting that 0 is identical to 1.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php:122</failure>
+        </testcase>
+        <testcase name="test_unit_creation_and_request_approval_have_separate_role_scoped_selection_controls" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="135" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="13" time="0.070305">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UnifiedProcessingTableTest::test_unit_creation_and_request_approval_have_separate_role_scoped_selection_controls&#13;
+Failed asserting that 0 is identical to 2.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php:155</failure>
+        </testcase>
+        <testcase name="test_legacy_queue_filters_are_preserved_in_the_table_without_summary_cards" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="163" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="2" time="0.075803">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UnifiedProcessingTableTest::test_legacy_queue_filters_are_preserved_in_the_table_without_summary_cards&#13;
+Failed asserting that 0 is identical to 1.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php:174</failure>
+        </testcase>
+        <testcase name="test_default_view_shows_all_entries_and_keeps_secondary_filters_collapsed" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="183" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="42" time="0.090658"/>
+        <testcase name="test_request_type_filter_limits_requests_and_all_entry_restores_vehicle_rows" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="222" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="2" time="0.025929">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UnifiedProcessingTableTest::test_request_type_filter_limits_requests_and_all_entry_restores_vehicle_rows&#13;
+Failed asserting that the value at [rows] fulfills the expectations defined by the closure.
+Failed asserting that false is true.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1308
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php:232</failure>
+        </testcase>
+        <testcase name="test_for_rfp_choice_shows_only_eligible_units" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="249" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="6" time="0.066555"/>
+        <testcase name="test_one_search_finds_unrequested_units_request_fields_and_requested_vehicle_details" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="269" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="56" time="0.530569"/>
+        <testcase name="test_search_finds_preserved_vehicle_details_when_the_vehicle_was_deleted" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="287" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="2" time="0.037135">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">Tests\Feature\UnifiedProcessingTableTest::test_search_finds_preserved_vehicle_details_when_the_vehicle_was_deleted&#13;
+Failed asserting that the value at [rows] fulfills the expectations defined by the closure.
+Failed asserting that false is true.
+&#13;
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponseAssert.php:45
+C:\xampp\htdocs\JR-files\GLPS\vendor\laravel\framework\src\Illuminate\Testing\TestResponse.php:1308
+C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php:296</failure>
+        </testcase>
+        <testcase name="test_search_for_a_linked_vehicle_respects_dealer_area_visibility" file="C:\xampp\htdocs\JR-files\GLPS\tests\Feature\UnifiedProcessingTableTest.php" line="299" class="Tests\Feature\UnifiedProcessingTableTest" classname="Tests.Feature.UnifiedProcessingTableTest" assertions="6" time="0.066277"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

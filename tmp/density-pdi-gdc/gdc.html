@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Gateway Dealer Concern</title>
+
+    <link rel="preload" as="style" href="http://127.0.0.1:8004/modules/GW-GDC/public/build/assets/app-jPhVM5RI.css" /><link rel="modulepreload" as="script" href="http://127.0.0.1:8004/modules/GW-GDC/public/build/assets/app-CvomXwyO.js" /><link rel="stylesheet" href="http://127.0.0.1:8004/modules/GW-GDC/public/build/assets/app-jPhVM5RI.css" /><script type="module" src="http://127.0.0.1:8004/modules/GW-GDC/public/build/assets/app-CvomXwyO.js"></script>
+    <style>
+        :root {
+            --navy: #03111e;
+            --navy-2: #081d30;
+            --red: #f21f3a;
+            --line: #e6ebf1;
+            --muted: #718096;
+            --background: #f4f7fb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-width: 320px;
+            color: #152238;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+        }
+
+        .gateway-shell {
+            min-height: 100vh;
+            display: flex;
+        }
+
+        .gateway-sidebar {
+            width: 258px;
+            height: 100dvh;
+            position: sticky;
+            top: 0;
+            flex: 0 0 258px;
+            display: flex;
+            flex-direction: column;
+            color: #fff;
+            background:
+                radial-gradient(circle at 25% 5%, rgba(32, 94, 139, .28), transparent 27%),
+                linear-gradient(180deg, #020b14, var(--navy) 45%, #06111f);
+            box-shadow: 4px 0 20px rgba(0, 0, 0, .12);
+            transition: width .22s ease, flex-basis .22s ease;
+        }
+
+        .gateway-sidebar-top {
+            position: relative;
+        }
+
+        .gateway-collapse-button {
+            position: absolute;
+            top: 13px;
+            right: 13px;
+            width: 31px;
+            height: 31px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255, 255, 255, .18);
+            border-radius: 7px;
+            color: #fff;
+            background: rgba(255, 255, 255, .08);
+            font-size: 17px;
+            cursor: pointer;
+            transition: .2s ease;
+        }
+
+        .gateway-collapse-button:hover {
+            background: rgba(242, 31, 58, .9);
+        }
+
+        .gateway-brand-panel {
+            padding: 26px 22px 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .gateway-brand-logo {
+            width: 68px;
+            height: 68px;
+            margin: 0 auto 10px;
+            display: grid;
+            place-items: center;
+            border: 2px solid var(--red);
+            border-radius: 50%;
+            background: #fff;
+        }
+
+        .gateway-brand-logo img {
+            max-width: 54px;
+            max-height: 42px;
+            object-fit: contain;
+        }
+
+        .gateway-brand-name {
+            display: block;
+            width: 170px;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+            object-fit: contain;
+        }
+
+        .gateway-brand-system {
+            margin: 7px 0 0;
+            color: #b5c2d0;
+            font-size: 8px;
+            font-weight: 700;
+            line-height: 1.4;
+            letter-spacing: .85px;
+        }
+
+        .gateway-menu {
+            flex: 1 1 auto;
+            min-height: 0;
+            padding: 18px 12px;
+            overflow-y: auto;
+        }
+
+        .gateway-menu-label {
+            display: block;
+            margin: 16px 10px 8px;
+            color: #738397;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 1.1px;
+        }
+
+        .gateway-menu-label:first-child {
+            margin-top: 0;
+        }
+
+        .gateway-menu-link {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            margin: 4px 0;
+            padding: 10px 11px;
+            border-radius: 7px;
+            color: #e4ebf3;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: .2s ease;
+        }
+
+        .gateway-menu-link:hover {
+            background: rgba(255, 255, 255, .08);
+            color: #fff;
+        }
+
+        .gateway-menu-link.is-active {
+            background: linear-gradient(90deg, var(--red), #e71734);
+            box-shadow: 0 8px 18px rgba(242, 31, 58, .20);
+            color: #fff;
+        }
+
+        .gateway-menu-icon {
+            width: 22px;
+            height: 22px;
+            display: grid;
+            flex: 0 0 22px;
+            place-items: center;
+            border-radius: 5px;
+            color: #163247;
+            background: #fff;
+            font-size: 12px;
+        }
+
+        .gateway-menu-link.is-active .gateway-menu-icon {
+            color: var(--red);
+        }
+
+        .gateway-sidebar-bottom {
+            margin-top: auto;
+            flex: 0 0 auto;
+            padding: 14px 12px;
+            border-top: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .gateway-return-button {
+            text-decoration: none;
+            display: flex;
+            width: 100%;
+            align-items: center;
+            gap: 11px;
+            border: 0;
+            border-radius: 7px;
+            padding: 11px;
+            color: #ff4c61;
+            background: transparent;
+            font: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .gateway-return-button:hover {
+            background: rgba(242, 31, 58, .12);
+        }
+
+        .gateway-mobile-menu-button,
+        .gateway-mobile-menu-overlay {
+            display: none;
+        }
+
+        .gateway-main {
+            width: calc(100% - 258px);
+            min-width: 0;
+            transition: width .22s ease;
+        }
+
+        .gateway-topbar {
+            min-height: 66px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 14px;
+            padding: 0 22px 0 30px;
+            border-bottom: 1px solid #163553;
+            background: linear-gradient(90deg, #061426 0%, #071b31 52%, #061426 100%);
+        }
+
+        .gateway-topbar-title {
+            margin: 0;
+            flex: 0 0 auto;
+            color: #fff;
+            font-size: 19px;
+            font-weight: 800;
+        }
+
+        /* Place approved brand PNGs in public/images/brands using the
+           filenames declared below. */
+        .gateway-topbar-brand-carousel {
+            position: relative;
+            flex: 1 1 auto;
+            min-width: 0;
+            max-width: none;
+            height: 64px;
+            overflow: hidden;
+            border: 0;
+            border-radius: 0;
+            background:
+                linear-gradient(90deg, rgba(242, 31, 58, .28), transparent 12%, transparent 88%, rgba(36, 107, 253, .35)),
+                linear-gradient(90deg, #061426, #0b2948 52%, #061426);
+            box-shadow: none;
+        }
+
+        .gateway-topbar-brand-carousel::before,
+        .gateway-topbar-brand-carousel::after {
+            position: absolute;
+            z-index: 2;
+            top: 0;
+            bottom: 0;
+            width: 56px;
+            content: '';
+            pointer-events: none;
+        }
+
+        .gateway-topbar-brand-carousel::before {
+            left: 0;
+            background: linear-gradient(90deg, #071b31, transparent);
+        }
+
+        .gateway-topbar-brand-carousel::after {
+            right: 0;
+            background: linear-gradient(270deg, #071b31, transparent);
+        }
+
+        .gateway-topbar-brand-track {
+            display: flex;
+            width: max-content;
+            height: 100%;
+            align-items: center;
+            gap: 12px;
+            padding: 0 24px;
+            animation: gateway-brand-scroll 40s linear infinite;
+        }
+
+        .gateway-topbar-brand-carousel:hover .gateway-topbar-brand-track {
+            animation-play-state: paused;
+        }
+
+        .gateway-topbar-brand-card {
+            width: 128px;
+            height: 48px;
+            display: flex;
+            flex: 0 0 128px;
+            align-items: center;
+            gap: 9px;
+            padding: 5px 10px;
+            border: 1px solid rgba(91, 168, 244, .50);
+            border-radius: 8px;
+            color: #fff;
+            background: rgba(2, 17, 34, .72);
+            box-shadow: inset 0 0 18px rgba(40, 130, 255, .10);
+        }
+
+        .gateway-topbar-brand-mark {
+            width: 32px;
+            height: 32px;
+            display: grid;
+            flex: 0 0 32px;
+            place-items: center;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, .48);
+            border-radius: 50%;
+            color: #fff;
+            font-size: 10px;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .gateway-topbar-brand-mark img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #fff;
+        }
+
+        .gateway-topbar-brand-name {
+            overflow: hidden;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .25px;
+            text-overflow: ellipsis;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        @keyframes gateway-brand-scroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        .gateway-user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex: 0 0 auto;
+            margin-left: 4px;
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .gateway-user-avatar {
+            width: 38px;
+            height: 38px;
+            display: grid;
+            flex: 0 0 38px;
+            place-items: center;
+            overflow: hidden;
+            border: 2px solid rgba(255, 255, 255, .72);
+            border-radius: 50%;
+            color: #fff;
+            background: #143352;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .gateway-user-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gateway-user-name {
+            margin: 0;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .gateway-user-role {
+            margin: 3px 0 0;
+            color: #b7c9dc;
+            font-size: 11px;
+        }
+
+        .gateway-page {
+            padding: 30px 32px 42px;
+        }
+
+        .gateway-shell.is-collapsed .gateway-sidebar {
+            width: 76px;
+            flex-basis: 76px;
+        }
+
+        .gateway-shell.is-collapsed .gateway-main {
+            width: calc(100% - 76px);
+        }
+
+        .gateway-shell.is-collapsed .gateway-brand-panel {
+            padding: 52px 6px 16px;
+        }
+
+        .gateway-shell.is-collapsed .gateway-brand-logo {
+            width: 46px;
+            height: 46px;
+            margin-bottom: 0;
+        }
+
+        .gateway-shell.is-collapsed .gateway-brand-logo img {
+            max-width: 36px;
+            max-height: 30px;
+        }
+
+        .gateway-shell.is-collapsed .gateway-brand-name,
+        .gateway-shell.is-collapsed .gateway-brand-system,
+        .gateway-shell.is-collapsed .gateway-menu-link span:not(.gateway-menu-icon),
+        .gateway-shell.is-collapsed .gateway-menu-label,
+        .gateway-shell.is-collapsed .gateway-return-button span:not(.gateway-menu-icon) {
+            display: none;
+        }
+
+        .gateway-shell.is-collapsed .gateway-menu-link,
+        .gateway-shell.is-collapsed .gateway-return-button {
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .gateway-shell.is-collapsed .gateway-collapse-button {
+            right: 22px;
+        }
+
+        @media (max-width: 1180px) {
+            .gateway-topbar {
+                padding-right: 18px;
+            }
+
+            .gateway-topbar-brand-card {
+                width: 110px;
+                flex-basis: 110px;
+            }
+
+            .gateway-user-name {
+                max-width: 210px;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .gateway-mobile-menu-button {
+                position: fixed;
+                z-index: 32;
+                top: 13px;
+                left: 14px;
+                width: 40px;
+                height: 40px;
+                display: grid;
+                place-items: center;
+                border: 0;
+                border-radius: 8px;
+                color: #fff;
+                background: #081d30;
+                font-size: 21px;
+                cursor: pointer;
+            }
+
+            .gateway-mobile-menu-overlay {
+                position: fixed;
+                z-index: 30;
+                inset: 0;
+                border: 0;
+                background: rgba(0, 0, 0, .5);
+            }
+
+            .gateway-shell.is-mobile-open .gateway-mobile-menu-overlay {
+                display: block;
+            }
+
+            .gateway-sidebar {
+                position: fixed;
+                z-index: 31;
+                inset: 0 auto 0 0;
+                width: min(258px, 85vw);
+                height: 100dvh;
+                transform: translateX(-100%);
+                transition: transform .22s ease;
+            }
+
+            .gateway-shell.is-mobile-open .gateway-sidebar {
+                transform: translateX(0);
+            }
+
+            .gateway-main,
+            .gateway-shell.is-collapsed .gateway-main {
+                width: 100%;
+            }
+
+            .gateway-topbar {
+                padding: 0 18px 0 66px;
+                background: #fff;
+            }
+
+            .gateway-topbar-title {
+                color: #14213a;
+            }
+
+            .gateway-user-name {
+                color: #24364d;
+            }
+
+            .gateway-user-avatar {
+                border-color: #edf2f8;
+            }
+
+            .gateway-page {
+                padding: 20px 16px;
+            }
+
+            .gateway-user-role {
+                display: none;
+            }
+        }
+
+        @media (max-width: 960px) {
+            .gateway-topbar-brand-carousel {
+                display: none;
+            }
+        }
+
+        button.gateway-menu-link {
+            width: 100%;
+            border: 0;
+            background: transparent;
+            font: inherit;
+            cursor: pointer;
+            text-align: left;
+        }
+
+        .gateway-reset-db-btn {
+            color: #fca5a5;
+        }
+
+        .gateway-reset-db-btn:hover {
+            background: rgba(242, 31, 58, .15) !important;
+            color: #ff4c61 !important;
+        }
+
+        .gateway-reset-db-btn .gateway-reset-db-icon {
+            color: #f21f3a;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .gateway-reset-db-btn:hover .gateway-reset-db-icon {
+            color: #fff;
+            background: #f21f3a;
+        }
+
+        .gw-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+            background: rgba(3, 17, 30, 0.78);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+        }
+
+        .gw-modal-backdrop.is-open {
+            display: flex !important;
+        }
+
+        .gw-modal-card {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            background: #ffffff;
+            border-radius: 12px;
+            border: 1px solid #dce5f2;
+            box-shadow: 0 20px 45px rgba(2, 11, 20, 0.35);
+            overflow: hidden;
+            animation: gwModalFadeIn 0.2s ease-out;
+        }
+
+        @keyframes gwModalFadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.96) translateY(-8px);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .gw-modal-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            padding: 20px 24px 16px;
+            border-bottom: 1px solid #edf2f7;
+            background: #fff;
+        }
+
+        .gw-modal-icon-badge {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            border-radius: 10px;
+            background: #fee2e2;
+            color: #dc2626;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .gw-modal-title-wrap {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .gw-modal-eyebrow {
+            display: block;
+            margin: 0 0 3px;
+            color: #f21f3a;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .gw-modal-title {
+            margin: 0;
+            color: #101e33;
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.3;
+        }
+
+        .gw-modal-close-btn {
+            width: 32px;
+            height: 32px;
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
+            color: #64748b;
+            font-size: 20px;
+            cursor: pointer;
+            line-height: 1;
+            transition: .15s ease;
+        }
+
+        .gw-modal-close-btn:hover {
+            background: #f1f5f9;
+            color: #0f172a;
+        }
+
+        .gw-modal-body {
+            padding: 20px 24px;
+            color: #334155;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .gw-modal-warning-box {
+            display: flex;
+            gap: 12px;
+            padding: 12px 14px;
+            margin-bottom: 16px;
+            border: 1px solid #fecaca;
+            border-left: 4px solid #ef4444;
+            border-radius: 6px;
+            background: #fef2f2;
+            color: #991b1b;
+            font-size: 12px;
+            line-height: 1.45;
+        }
+
+        .gw-modal-warning-box strong {
+            display: block;
+            margin-bottom: 2px;
+            color: #7f1d1d;
+            font-weight: 800;
+        }
+
+        .gw-modal-description {
+            margin: 0 0 16px;
+            color: #475569;
+            font-size: 13px;
+        }
+
+        .gw-modal-field {
+            margin-top: 14px;
+        }
+
+        .gw-modal-label {
+            display: block;
+            margin-bottom: 6px;
+            color: #1e293b;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .gw-modal-input-wrap {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .gw-modal-input {
+            width: 100%;
+            height: 42px;
+            padding: 0 42px 0 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 7px;
+            color: #0f172a;
+            background: #fff;
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color .15s ease, box-shadow .15s ease;
+        }
+
+        .gw-modal-input:focus {
+            border-color: #f21f3a;
+            box-shadow: 0 0 0 3px rgba(242, 31, 58, 0.15);
+        }
+
+        .gw-modal-input.is-invalid {
+            border-color: #ef4444;
+            background: #fffafa;
+        }
+
+        .gw-modal-pwd-toggle {
+            position: absolute;
+            right: 8px;
+            width: 30px;
+            height: 30px;
+            display: grid;
+            place-items: center;
+            border: 0;
+            background: transparent;
+            color: #64748b;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .gw-modal-pwd-toggle:hover {
+            color: #0f172a;
+        }
+
+        .gw-modal-error-message {
+            margin-top: 6px;
+            color: #dc2626;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .gw-modal-footer {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 10px;
+            padding: 16px 24px;
+            border-top: 1px solid #edf2f7;
+            background: #f8fafc;
+        }
+
+        .gw-modal-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            min-height: 38px;
+            padding: 0 16px;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: .15s ease;
+        }
+
+        .gw-modal-btn-cancel {
+            border: 1px solid #cbd5e1;
+            background: #ffffff;
+            color: #475569;
+        }
+
+        .gw-modal-btn-cancel:hover {
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        .gw-modal-btn-danger {
+            border: 1px solid #dc2626;
+            background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(220, 38, 38, 0.25);
+        }
+
+        .gw-modal-btn-danger:hover {
+            background: linear-gradient(180deg, #dc2626 0%, #b91c1c 100%);
+        }
+
+        .gw-modal-btn-danger:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+    </style>
+    <link rel="stylesheet" media="screen" href="http://127.0.0.1:8004/modules/GW-GDC/public/css/workspace-density.css?v=1793671191">
+</head>
+
+<body>
+    
+    <div class="gateway-shell" id="gatewayShell">
+        <button type="button" class="gateway-mobile-menu-button" id="mobileMenuButton"
+    aria-label="Open navigation" aria-expanded="false" aria-controls="gatewaySidebar">&#9776;</button>
+<button type="button" class="gateway-mobile-menu-overlay" id="mobileMenuOverlay"
+    aria-label="Close navigation"></button>
+<aside class="gateway-sidebar" id="gatewaySidebar">
+    <div class="gateway-sidebar-top">
+        <button type="button" class="gateway-collapse-button" id="sidebarCollapseButton"
+            title="Hide or show sidebar" aria-label="Hide or show sidebar">
+            ☰
+        </button>
+
+        <div class="gateway-brand-panel">
+            <div class="gateway-brand-logo">
+                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/gateway-logo.png" alt="Gateway Logo">
+            </div>
+
+            <img class="gateway-brand-name" src="http://127.0.0.1:8004/modules/GW-GDC/public/images/no-bg-gateway-logo.png" alt="Gateway">
+            <p class="gateway-brand-system">DEALER CONCERN<br>MANAGEMENT SYSTEM</p>
+        </div>
+    </div>
+
+    <nav class="gateway-menu">
+        <span class="gateway-menu-label">MAIN MENU</span>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/dashboard">
+            <span class="gateway-menu-icon">⌂</span>
+            <span>Dashboard</span>
+        </a>
+
+                <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets">
+            <span class="gateway-menu-icon">▣</span>
+            <span>All Tickets</span>
+        </a>
+        
+                <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/submit-concern">
+            <span class="gateway-menu-icon">＋</span>
+            <span>Submit Concern</span>
+        </a>
+        
+                <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/area-queue">
+            <span class="gateway-menu-icon">⌁</span>
+            <span>Area Queue</span>
+        </a>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/support-team">
+            <span class="gateway-menu-icon">♙</span>
+            <span>Support Team</span>
+        </a>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/sla-monitor">
+            <span class="gateway-menu-icon">◷</span>
+            <span>SLA Monitor</span>
+        </a>
+        
+                <span class="gateway-menu-label">ADMINISTRATION</span>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/areas-branches">
+            <span class="gateway-menu-icon">◎</span>
+            <span>Areas & Branches</span>
+        </a>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/users">
+            <span class="gateway-menu-icon">♙</span>
+            <span>User Management</span>
+        </a>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/roles">
+            <span class="gateway-menu-icon">◈</span>
+            <span>Role Management</span>
+        </a>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/audit-logs">
+            <span class="gateway-menu-icon">◫</span>
+            <span>Audit Logs</span>
+        </a>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/settings">
+            <span class="gateway-menu-icon">⚙</span>
+            <span>System Settings</span>
+        </a>
+
+        <button type="button" class="gateway-menu-link gateway-reset-db-btn" id="openResetDbModalBtn" onclick="openResetDatabaseModal()" title="Reset Database">
+            <span class="gateway-menu-icon gateway-reset-db-icon">⟲</span>
+            <span>Reset Database</span>
+        </button>
+        
+        <span class="gateway-menu-label">ACCOUNT</span>
+
+        <a class="gateway-menu-link "
+            href="http://127.0.0.1:8004/modules/GW-GDC/public/profile">
+            <span class="gateway-menu-icon">●</span>
+            <span>My Profile</span>
+        </a>
+    </nav>
+
+    <div class="gateway-sidebar-bottom">
+        <div>
+
+            <a class="gateway-return-button" title="Back to Module" aria-label="Back to Module" href="http://127.0.0.1:8004/">
+                <span class="gateway-menu-icon">&larr;</span>
+                <span>Back to Module</span>
+            </a>
+        </div>
+    </div>
+</aside>
+
+        <main class="gateway-main">
+            <header class="gateway-topbar">
+
+                <div class="gateway-topbar-brand-carousel" aria-label="Gateway brand network">
+                    <div class="gateway-topbar-brand-track">
+                                                <div class="gateway-topbar-brand-card" title="Honda">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>H</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/honda.png"
+                                    alt="Honda logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Honda</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Suzuki">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>S</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/suzuki.png"
+                                    alt="Suzuki logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Suzuki</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Geely">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>G</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/geely.png"
+                                    alt="Geely logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Geely</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="MG">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>MG</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/mg.png"
+                                    alt="MG logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">MG</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Mitsubishi">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>M</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/mitsubishi.png"
+                                    alt="Mitsubishi logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Mitsubishi</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Changan">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>C</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/changan.png"
+                                    alt="Changan logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Changan</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Hyundai">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>H</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/hyundai.png"
+                                    alt="Hyundai logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Hyundai</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Jetour">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>J</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/jetour.png"
+                                    alt="Jetour logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Jetour</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Kia">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>K</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/kia.png"
+                                    alt="Kia logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Kia</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="JAC">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>JAC</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/jac.png"
+                                    alt="JAC logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">JAC</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Omoda">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>O</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/omoda.png"
+                                    alt="Omoda logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Omoda</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Mercedes-Benz">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>MB</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/mercedes-benz.png"
+                                    alt="Mercedes-Benz logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Mercedes-Benz</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="BRP">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>BRP</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/brp.png"
+                                    alt="BRP logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">BRP</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Honda">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>H</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/honda.png"
+                                    alt="Honda logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Honda</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Suzuki">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>S</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/suzuki.png"
+                                    alt="Suzuki logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Suzuki</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Geely">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>G</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/geely.png"
+                                    alt="Geely logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Geely</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="MG">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>MG</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/mg.png"
+                                    alt="MG logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">MG</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Mitsubishi">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>M</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/mitsubishi.png"
+                                    alt="Mitsubishi logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Mitsubishi</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Changan">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>C</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/changan.png"
+                                    alt="Changan logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Changan</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Hyundai">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>H</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/hyundai.png"
+                                    alt="Hyundai logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Hyundai</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Jetour">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>J</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/jetour.png"
+                                    alt="Jetour logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Jetour</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Kia">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>K</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/kia.png"
+                                    alt="Kia logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Kia</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="JAC">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>JAC</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/jac.png"
+                                    alt="JAC logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">JAC</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Omoda">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>O</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/omoda.png"
+                                    alt="Omoda logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Omoda</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="Mercedes-Benz">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>MB</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/mercedes-benz.png"
+                                    alt="Mercedes-Benz logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">Mercedes-Benz</span>
+                        </div>
+                                                <div class="gateway-topbar-brand-card" title="BRP">
+                            <span class="gateway-topbar-brand-mark">
+                                <span>BRP</span>
+                                <img src="http://127.0.0.1:8004/modules/GW-GDC/public/images/brands/brp.png"
+                                    alt="BRP logo" onerror="this.remove()">
+                            </span>
+                            <span class="gateway-topbar-brand-name">BRP</span>
+                        </div>
+                                            </div>
+                </div>
+
+                <a href="http://127.0.0.1:8004/modules/GW-GDC/public/profile" class="gateway-user" title="Open My Profile">
+                    <div class="gateway-user-avatar">
+                                                P
+                                            </div>
+
+                    <div>
+                        <p class="gateway-user-name">Preview User</p>
+                        <p class="gateway-user-role">Department Head / System Admin</p>
+                    </div>
+                </a>
+            </header>
+
+            <div class="gateway-page">
+                <style>
+        .dashboard-intro {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 18px;
+        }
+
+        .dashboard-eyebrow {
+            margin: 0 0 6px;
+            color: #f21f3a;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.1px;
+        }
+
+        .dashboard-heading {
+            margin: 0;
+            color: #14213a;
+            font-size: 26px;
+            font-weight: 800;
+            line-height: 1.15;
+        }
+
+        .dashboard-description {
+            max-width: 720px;
+            margin: 8px 0 0;
+            color: #68778a;
+            font-size: 13px;
+        }
+
+        .dashboard-access-badge {
+            display: inline-flex;
+            white-space: nowrap;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 12px;
+            border: 1px solid #b8d4ff;
+            border-radius: 8px;
+            color: #155cc2;
+            background: #eef6ff;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .dashboard-metric-grid {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        .dashboard-metric-card {
+            display: block;
+            min-height: 116px;
+            padding: 16px 18px;
+            border: 1px solid #e6ebf1;
+            border-radius: 11px;
+            color: inherit;
+            background: #fff;
+            box-shadow: 0 6px 20px rgba(20, 33, 58, .04);
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform .18s ease, box-shadow .18s ease;
+        }
+
+        .dashboard-metric-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(20, 33, 58, .08);
+        }
+
+        .metric-label {
+            color: #718096;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .metric-value {
+            margin: 11px 0 0;
+            color: #14213a;
+            font-size: 29px;
+            font-weight: 800;
+        }
+
+        .metric-note {
+            margin: 5px 0 0;
+            color: #8795a8;
+            font-size: 11px;
+        }
+
+        .metric-open {
+            border-top: 4px solid #246bfd;
+        }
+
+        .metric-progress {
+            border-top: 4px solid #f59e0b;
+        }
+
+        .metric-resolved {
+            border-top: 4px solid #16a34a;
+        }
+
+        .metric-closed {
+            border-top: 4px solid #7c3aed;
+        }
+
+        .metric-overdue {
+            border-top: 4px solid #ef4444;
+        }
+
+        .dashboard-content-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.55fr) minmax(280px, .85fr);
+            gap: 18px;
+            align-items: start;
+        }
+
+        .dashboard-panel {
+            overflow: hidden;
+            border: 1px solid #e6ebf1;
+            border-radius: 11px;
+            background: #fff;
+        }
+
+        .dashboard-panel-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 18px;
+            border-bottom: 1px solid #edf0f4;
+        }
+
+        .dashboard-panel-title {
+            margin: 0;
+            color: #1d2b41;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .dashboard-panel-action {
+            color: #246bfd;
+            font-size: 12px;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        .dashboard-panel-action:hover {
+            text-decoration: underline;
+        }
+
+        .dashboard-activity-list {
+            max-height: 286px;
+            overflow-y: auto;
+        }
+
+        .dashboard-activity-row {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: 12px;
+            align-items: center;
+            padding: 13px 18px;
+            border-bottom: 1px solid #edf0f4;
+            color: inherit;
+            text-decoration: none;
+            transition: background .18s ease;
+        }
+
+        .dashboard-activity-row:last-child {
+            border-bottom: 0;
+        }
+
+        .dashboard-activity-row:hover {
+            background: #f7faff;
+        }
+
+        .activity-ticket {
+            color: #246bfd;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .35px;
+        }
+
+        .activity-subject {
+            margin: 4px 0 0;
+            overflow: hidden;
+            color: #14213a;
+            font-size: 13px;
+            font-weight: 800;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .activity-meta {
+            margin: 4px 0 0;
+            overflow: hidden;
+            color: #8090a5;
+            font-size: 11px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .activity-right {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 7px;
+            min-width: 120px;
+        }
+
+        .activity-assignee {
+            max-width: 105px;
+            overflow: hidden;
+            color: #718096;
+            font-size: 11px;
+            text-align: right;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .ticket-pill {
+            display: inline-flex;
+            align-items: center;
+            border-radius: 999px;
+            padding: 5px 8px;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: capitalize;
+        }
+
+        .priority-low {
+            color: #167a45;
+            background: #e5f8ee;
+        }
+
+        .priority-medium {
+            color: #a76600;
+            background: #fff1d0;
+        }
+
+        .priority-high {
+            color: #bb2935;
+            background: #ffe7e8;
+        }
+
+        .priority-critical {
+            color: #fff;
+            background: #dc2626;
+        }
+
+        .status-open {
+            color: #165eca;
+            background: #e7f0ff;
+        }
+
+        .status-assigned {
+            color: #a76600;
+            background: #fff2d3;
+        }
+
+        .status-in_progress {
+            color: #a76600;
+            background: #fff2d3;
+        }
+
+        .status-accomplished,
+        .status-resolved {
+            color: #167a45;
+            background: #e4f8eb;
+        }
+
+        .status-closed {
+            color: #6d4bb4;
+            background: #eee8ff;
+        }
+
+        .status-cancelled {
+            color: #6b7280;
+            background: #edf0f4;
+        }
+
+        .dashboard-empty {
+            padding: 40px 20px;
+            color: #8795a8;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .quick-link-list {
+            padding: 9px;
+        }
+
+        .quick-link {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 12px 10px;
+            border-radius: 8px;
+            color: #26384f;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .quick-link:hover {
+            background: #f3f7fc;
+        }
+
+        .quick-link-icon {
+            width: 31px;
+            height: 31px;
+            display: grid;
+            flex: 0 0 31px;
+            place-items: center;
+            border-radius: 8px;
+            color: #246bfd;
+            background: #edf4ff;
+        }
+
+        @media (max-width:1100px) {
+            .dashboard-metric-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width:760px) {
+            .dashboard-intro {
+                flex-direction: column;
+            }
+
+            .dashboard-content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dashboard-activity-row {
+                grid-template-columns: 1fr;
+            }
+
+            .activity-right {
+                justify-content: flex-start;
+            }
+
+            .activity-assignee {
+                max-width: 180px;
+                text-align: left;
+            }
+        }
+
+        @media (max-width:520px) {
+            .dashboard-metric-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dashboard-heading {
+                font-size: 22px;
+            }
+        }
+    </style>
+
+    <section class="dashboard-intro">
+        <div>
+            <p class="dashboard-eyebrow">GATEWAY DEALER CONCERN MANAGEMENT SYSTEM</p>
+            <h2 class="dashboard-heading">Department Head / System Administrator</h2>
+            <p class="dashboard-description">Full access to all areas, tickets, users, roles, and system settings.</p>
+        </div>
+
+        
+                <span class="dashboard-access-badge">◉ Full Access — All Areas</span>
+            </section>
+
+    <section class="dashboard-metric-grid">
+        <a href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets?metric=open" class="dashboard-metric-card metric-open">
+            <div class="metric-label">Open Tickets</div>
+            <p class="metric-value">12</p>
+            <p class="metric-note">Open and newly assigned concerns</p>
+        </a>
+        <a href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets?metric=in_progress" class="dashboard-metric-card metric-progress">
+            <div class="metric-label">In Progress</div>
+            <p class="metric-value">8</p>
+            <p class="metric-note">Currently being handled</p>
+        </a>
+        <a href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets?metric=resolved" class="dashboard-metric-card metric-resolved">
+            <div class="metric-label">Resolved Today</div>
+            <p class="metric-value">4</p>
+            <p class="metric-note">Completed concerns today</p>
+        </a>
+        <a href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets?metric=closed" class="dashboard-metric-card metric-closed">
+            <div class="metric-label">Closed</div>
+            <p class="metric-value">25</p>
+            <p class="metric-note">Confirmed closed by dealer</p>
+        </a>
+        <a href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets?metric=accomplished" class="dashboard-metric-card metric-resolved">
+            <div class="metric-label">Accomplished</div>
+            <p class="metric-value">6</p>
+            <p class="metric-note">IT requests signed by Division Head</p>
+        </a>
+        <a href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets?metric=overdue" class="dashboard-metric-card metric-overdue">
+            <div class="metric-label">Overdue SLA</div>
+            <p class="metric-value">2</p>
+            <p class="metric-note">Tickets needing immediate action</p>
+        </a>
+    </section>
+
+    <section class="dashboard-content-grid">
+        <article class="dashboard-panel">
+            <div class="dashboard-panel-header">
+                <h3 class="dashboard-panel-title">Recent Ticket Activity</h3>
+                <a class="dashboard-panel-action" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets">View All Tickets</a>
+            </div>
+            <div class="dashboard-activity-list">
+                                                <a class="dashboard-activity-row" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets/1">
+                    <div>
+                        <div class="activity-ticket">GDC-2026-001</div>
+                        <p class="activity-subject">Computer and network support request</p>
+                        <p class="activity-meta">Sample Branch · IT Support · Updated Nov
+                            03, 2026 02:01 AM</p>
+                    </div>
+                    <div class="activity-right">
+                        <span class="activity-assignee" title="Unassigned">Unassigned</span>
+                        <span class="ticket-pill priority-regular">regular</span>
+                        <span class="ticket-pill status-in_progress">in progress</span>
+                    </div>
+                </a>
+                                                <a class="dashboard-activity-row" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets/2">
+                    <div>
+                        <div class="activity-ticket">GDC-2026-002</div>
+                        <p class="activity-subject">Computer and network support request</p>
+                        <p class="activity-meta">Sample Branch · IT Support · Updated Nov
+                            03, 2026 02:01 AM</p>
+                    </div>
+                    <div class="activity-right">
+                        <span class="activity-assignee" title="Unassigned">Unassigned</span>
+                        <span class="ticket-pill priority-regular">regular</span>
+                        <span class="ticket-pill status-in_progress">in progress</span>
+                    </div>
+                </a>
+                                                <a class="dashboard-activity-row" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets/3">
+                    <div>
+                        <div class="activity-ticket">GDC-2026-003</div>
+                        <p class="activity-subject">Computer and network support request</p>
+                        <p class="activity-meta">Sample Branch · IT Support · Updated Nov
+                            03, 2026 02:01 AM</p>
+                    </div>
+                    <div class="activity-right">
+                        <span class="activity-assignee" title="Unassigned">Unassigned</span>
+                        <span class="ticket-pill priority-regular">regular</span>
+                        <span class="ticket-pill status-in_progress">in progress</span>
+                    </div>
+                </a>
+                                                <a class="dashboard-activity-row" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets/4">
+                    <div>
+                        <div class="activity-ticket">GDC-2026-004</div>
+                        <p class="activity-subject">Computer and network support request</p>
+                        <p class="activity-meta">Sample Branch · IT Support · Updated Nov
+                            03, 2026 02:01 AM</p>
+                    </div>
+                    <div class="activity-right">
+                        <span class="activity-assignee" title="Unassigned">Unassigned</span>
+                        <span class="ticket-pill priority-regular">regular</span>
+                        <span class="ticket-pill status-in_progress">in progress</span>
+                    </div>
+                </a>
+                                                <a class="dashboard-activity-row" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets/5">
+                    <div>
+                        <div class="activity-ticket">GDC-2026-005</div>
+                        <p class="activity-subject">Computer and network support request</p>
+                        <p class="activity-meta">Sample Branch · IT Support · Updated Nov
+                            03, 2026 02:01 AM</p>
+                    </div>
+                    <div class="activity-right">
+                        <span class="activity-assignee" title="Unassigned">Unassigned</span>
+                        <span class="ticket-pill priority-regular">regular</span>
+                        <span class="ticket-pill status-in_progress">in progress</span>
+                    </div>
+                </a>
+                            </div>
+        </article>
+
+        <article class="dashboard-panel">
+            <div class="dashboard-panel-header">
+                <h3 class="dashboard-panel-title">Quick Links</h3>
+            </div>
+            <div class="quick-link-list">
+                                <a class="quick-link" href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/users"><span class="quick-link-icon">♙</span>User
+                    Management</a>
+                <a class="quick-link" href="http://127.0.0.1:8004/modules/GW-GDC/public/admin/areas-branches"><span
+                        class="quick-link-icon">◎</span>Areas &amp; Branches</a>
+                <a class="quick-link" href="http://127.0.0.1:8004/modules/GW-GDC/public/tickets"><span class="quick-link-icon">▣</span>All
+                    Tickets</a>
+                            </div>
+        </article>
+    </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const shell = document.getElementById('gatewayShell');
+            const button = document.getElementById('sidebarCollapseButton');
+            const mobileButton = document.getElementById('mobileMenuButton');
+            const mobileOverlay = document.getElementById('mobileMenuOverlay');
+            const mobileViewport = window.matchMedia('(max-width: 640px)');
+            const storageKey = 'gateway-dealer-concern-sidebar-collapsed';
+
+            if (!shell || !button) {
+                return;
+            }
+
+            shell.querySelectorAll('.gateway-menu-link, .gateway-return-button').forEach(function (link) {
+                const label = link.querySelector('span:not(.gateway-menu-icon)')?.textContent.trim();
+                if (label) {
+                    link.setAttribute('aria-label', label);
+                    if (!link.hasAttribute('title')) {
+                        link.title = label;
+                    }
+                }
+            });
+
+            let savedDesktopState = false;
+            try {
+                savedDesktopState = localStorage.getItem(storageKey) === 'true';
+            } catch (error) {
+                // Sidebar still works when browser storage is unavailable.
+            }
+
+            const applyDesktopState = function (collapsed) {
+                shell.classList.toggle('is-collapsed', collapsed);
+                button.setAttribute('aria-controls', 'gatewaySidebar');
+                button.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+                button.setAttribute('aria-label', collapsed ? 'Expand sidebar' : 'Collapse sidebar');
+                button.title = collapsed ? 'Expand sidebar' : 'Collapse sidebar';
+            };
+
+            const syncSidebar = function () {
+                applyDesktopState(!mobileViewport.matches && savedDesktopState);
+                if (!mobileViewport.matches) {
+                    closeMobileMenu();
+                }
+            };
+
+            const closeMobileMenu = function () {
+                shell.classList.remove('is-mobile-open');
+                mobileButton.setAttribute('aria-expanded', 'false');
+                mobileButton.setAttribute('aria-label', 'Open navigation');
+            };
+
+            window.closeMobileMenu = closeMobileMenu;
+
+            syncSidebar();
+            mobileViewport.addEventListener('change', syncSidebar);
+
+            mobileButton.addEventListener('click', function () {
+                const isOpen = shell.classList.toggle('is-mobile-open');
+                mobileButton.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                mobileButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+            });
+
+            mobileOverlay.addEventListener('click', closeMobileMenu);
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape') {
+                    closeMobileMenu();
+                }
+            });
+
+            button.addEventListener('click', function () {
+                if (mobileViewport.matches) {
+                    return;
+                }
+
+                savedDesktopState = !shell.classList.contains('is-collapsed');
+                applyDesktopState(savedDesktopState);
+                try {
+                    localStorage.setItem(storageKey, savedDesktopState ? 'true' : 'false');
+                } catch (error) {
+                    // Sidebar still works when browser storage is unavailable.
+                }
+            });
+        });
+    </script>
+
+        <div class="gw-modal-backdrop" id="gwResetDatabaseModal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="gwResetModalTitle">
+        <div class="gw-modal-card">
+            <div class="gw-modal-header">
+                <div class="gw-modal-icon-badge">
+                    ⚠
+                </div>
+                <div class="gw-modal-title-wrap">
+                    <span class="gw-modal-eyebrow">DATABASE ADMINISTRATION</span>
+                    <h3 class="gw-modal-title" id="gwResetModalTitle">Reset System Database</h3>
+                </div>
+                <button type="button" class="gw-modal-close-btn" id="closeGwResetModalBtn" aria-label="Close modal">×</button>
+            </div>
+
+            <form method="POST" action="http://127.0.0.1:8004/modules/GW-GDC/public/admin/database/reset" id="gwResetDatabaseForm">
+                <input type="hidden" name="_token" value="" autocomplete="off">
+                <div class="gw-modal-body">
+                    <div class="gw-modal-warning-box">
+                        <div>
+                            <strong>Warning: Reset Transactional Data</strong>
+                            This will wipe all tickets, conversation messages, file attachments, assignments, and audit logs.
+                        </div>
+                    </div>
+
+                    <p class="gw-modal-description">
+                        All user accounts, roles, and branch assignments will <strong>NOT</strong> be deleted. To confirm this action, please enter your current administrator password.
+                    </p>
+
+                    <div class="gw-modal-field">
+                        <label for="gw_admin_password" class="gw-modal-label">Administrator Password *</label>
+                        <div class="gw-modal-input-wrap">
+                            <input
+                                type="password"
+                                id="gw_admin_password"
+                                name="password"
+                                class="gw-modal-input "
+                                required
+                                placeholder="Enter administrator password"
+                                autocomplete="current-password"
+                            >
+                            <button type="button" class="gw-modal-pwd-toggle" id="toggleResetPwdBtn" aria-label="Toggle password visibility" tabindex="-1">
+                                👁
+                            </button>
+                        </div>
+
+                                            </div>
+                </div>
+
+                <div class="gw-modal-footer">
+                    <button type="button" class="gw-modal-btn gw-modal-btn-cancel" id="cancelGwResetModalBtn">
+                        Cancel
+                    </button>
+                    <button type="submit" class="gw-modal-btn gw-modal-btn-danger" id="submitGwResetModalBtn">
+                        <span>⟲</span>
+                        <span>Confirm &amp; Reset Database</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function openResetDatabaseModal() {
+            const modal = document.getElementById('gwResetDatabaseModal');
+            if (!modal) return;
+            if (typeof window.closeMobileMenu === 'function') {
+                window.closeMobileMenu();
+            }
+            modal.classList.add('is-open');
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+            const pwdInput = document.getElementById('gw_admin_password');
+            if (pwdInput) {
+                setTimeout(function () { pwdInput.focus(); }, 60);
+            }
+        }
+
+        function closeResetDatabaseModal() {
+            const modal = document.getElementById('gwResetDatabaseModal');
+            if (!modal) return;
+            modal.classList.remove('is-open');
+            modal.style.display = 'none';
+            document.body.style.overflow = '';
+            const pwdInput = document.getElementById('gw_admin_password');
+            if (pwdInput) { pwdInput.value = ''; }
+            const submitBtn = document.getElementById('submitGwResetModalBtn');
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = '<span>⟲</span> <span>Confirm &amp; Reset Database</span>';
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const modal = document.getElementById('gwResetDatabaseModal');
+            const openBtn = document.getElementById('openResetDbModalBtn');
+            const closeBtn = document.getElementById('closeGwResetModalBtn');
+            const cancelBtn = document.getElementById('cancelGwResetModalBtn');
+            const togglePwdBtn = document.getElementById('toggleResetPwdBtn');
+            const pwdInput = document.getElementById('gw_admin_password');
+            const form = document.getElementById('gwResetDatabaseForm');
+            const submitBtn = document.getElementById('submitGwResetModalBtn');
+
+            if (openBtn) {
+                openBtn.addEventListener('click', openResetDatabaseModal);
+            }
+            if (closeBtn) {
+                closeBtn.addEventListener('click', closeResetDatabaseModal);
+            }
+            if (cancelBtn) {
+                cancelBtn.addEventListener('click', closeResetDatabaseModal);
+            }
+
+            if (modal) {
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        closeResetDatabaseModal();
+                    }
+                });
+            }
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
+                    closeResetDatabaseModal();
+                }
+            });
+
+            if (togglePwdBtn && pwdInput) {
+                togglePwdBtn.addEventListener('click', function () {
+                    const isPwd = pwdInput.type === 'password';
+                    pwdInput.type = isPwd ? 'text' : 'password';
+                    togglePwdBtn.textContent = isPwd ? '🙈' : '👁';
+                });
+            }
+
+            if (form && submitBtn) {
+                form.addEventListener('submit', function () {
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<span>Resetting database...</span>';
+                });
+            }
+
+                    });
+    </script>
+    </body>
+
+</html>

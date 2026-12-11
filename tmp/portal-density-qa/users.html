@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gateway Property internal systems portal.">
+<meta name="theme-color" content="#0B0F1A">
+<title>Gateway Property | User Management</title>
+<link rel="icon" type="image/png" href="http://127.0.0.1:8004/images/G-logo-no-bg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="http://127.0.0.1:8004/build/assets/app-I7HzP9cY.css" /><link rel="modulepreload" as="script" href="http://127.0.0.1:8004/build/assets/app-Ba2HP8nT.js" /><link rel="stylesheet" href="http://127.0.0.1:8004/build/assets/app-I7HzP9cY.css" /><script type="module" src="http://127.0.0.1:8004/build/assets/app-Ba2HP8nT.js"></script></head>
+<body class="management-body">
+    <div class="portal-shell">
+        <header class="topbar"><div class="topbar__inner"><a class="brand" href="http://127.0.0.1:8004" aria-label="Gateway Property">
+    <span class="brand__copy">
+        <span class="gateway-wordmark" aria-hidden="true">
+    <span class="gateway-wordmark__art">
+        <span class="gateway-wordmark__reveal">
+            <img class="gateway-wordmark__image" src="http://127.0.0.1:8004/images/gateway-wordmark-with-trademark.svg" alt="" width="455" height="114">
+        </span>
+        <span class="gateway-wordmark__cursor"></span>
+    </span>
+    <span class="gateway-wordmark__property">
+        <span class="gateway-wordmark__property-letters"><span class="gateway-wordmark__property-letter">P</span><span class="gateway-wordmark__property-letter">R</span><span class="gateway-wordmark__property-letter">O</span><span class="gateway-wordmark__property-letter">P</span><span class="gateway-wordmark__property-letter">E</span><span class="gateway-wordmark__property-letter">R</span><span class="gateway-wordmark__property-letter">T</span><span class="gateway-wordmark__property-letter">Y</span></span>
+        <span class="gateway-wordmark__property-cursor"></span>
+    </span>
+</span>
+    </span>
+</a>
+ <details class="profile" data-profile-dropdown>
+    <summary class="profile__trigger" aria-label="Account options for Preview User">
+        <span class="profile__avatar" aria-hidden="true">PU</span>
+        <span class="profile__copy">
+            <span class="profile__role">ADMINISTRATOR</span>
+            <strong>Preview User</strong>
+        </span>
+        <svg class="profile__chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </summary>
+    <div class="profile__dropdown">
+        <div class="profile__context">
+            <strong>Preview User</strong>
+            <span class="profile__source">Gateway Property account</span>
+                    </div>
+        <nav class="profile__actions" aria-label="Account options">
+                            <a href="http://127.0.0.1:8004/admin/users">User Management</a>
+                        <form method="POST" action="http://127.0.0.1:8004/logout">
+                <input type="hidden" name="_token" value="" autocomplete="off">                <button type="submit">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 4H5v16h5m4-12 4 4-4 4m-5-4h11" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Sign out
+                </button>
+            </form>
+        </nav>
+    </div>
+</details>
+</div></header>
+        <main class="management-main management-workspace">
+            <div class="management-heading management-hero">
+                <div class="management-hero-copy">
+                    <span class="section-kicker">Administration / People &amp; access</span>
+                    <h1>User Management</h1>
+                    <p>A clear view of your people, portal accounts, and system access.</p>
+                </div>
+                <a class="management-button management-button--secondary" href="#create-user">
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    Create user
+                </a>
+            </div>
+            
+                            <div class="management-summary-grid" aria-label="Portal user overview">
+                                            <form method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" class="management-summary-form" data-admin-confirm="Read total users">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <input type="hidden" name="tab" value="users"><input type="hidden" name="page" value="1"><input type="hidden" name="filter" value="all">
+                            <button type="submit" class="management-stat  is-selected" aria-pressed="true" aria-controls="user-results">
+                                <span class="management-stat-label">Total users</span>
+                                <strong class="management-stat-value">28</strong>
+                                <span class="management-stat-note">All portal accounts</span>
+                                <span class="management-stat-action">View users <span aria-hidden="true">&rarr;</span></span>
+                            </button>
+                        </form>
+                                            <form method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" class="management-summary-form" data-admin-confirm="Read active accounts">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <input type="hidden" name="tab" value="users"><input type="hidden" name="page" value="1"><input type="hidden" name="filter" value="active">
+                            <button type="submit" class="management-stat management-stat--success " aria-pressed="false" aria-controls="user-results">
+                                <span class="management-stat-label">Active accounts</span>
+                                <strong class="management-stat-value">25</strong>
+                                <span class="management-stat-note">Enabled to sign in</span>
+                                <span class="management-stat-action">View users <span aria-hidden="true">&rarr;</span></span>
+                            </button>
+                        </form>
+                                            <form method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" class="management-summary-form" data-admin-confirm="Read inactive accounts">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <input type="hidden" name="tab" value="users"><input type="hidden" name="page" value="1"><input type="hidden" name="filter" value="inactive">
+                            <button type="submit" class="management-stat  " aria-pressed="false" aria-controls="user-results">
+                                <span class="management-stat-label">Inactive accounts</span>
+                                <strong class="management-stat-value">3</strong>
+                                <span class="management-stat-note">Sign-in disabled</span>
+                                <span class="management-stat-action">View users <span aria-hidden="true">&rarr;</span></span>
+                            </button>
+                        </form>
+                                            <form method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" class="management-summary-form" data-admin-confirm="Read password changes">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <input type="hidden" name="tab" value="users"><input type="hidden" name="page" value="1"><input type="hidden" name="filter" value="password_changes">
+                            <button type="submit" class="management-stat management-stat--warning " aria-pressed="false" aria-controls="user-results">
+                                <span class="management-stat-label">Password changes</span>
+                                <strong class="management-stat-value">2</strong>
+                                <span class="management-stat-note">Required at next sign-in</span>
+                                <span class="management-stat-action">View users <span aria-hidden="true">&rarr;</span></span>
+                            </button>
+                        </form>
+                                    </div>
+            
+            <div class="management-directory-layout">
+                <div class="management-directory-main">
+                    <section class="management-panel management-directory-panel" aria-labelledby="directory-heading">
+                        <div class="management-panel-heading">
+                            <div class="management-section-heading">
+                                <span class="management-section-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M15 3.13a4 4 0 0 1 0 7.75M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <div><h2 id="directory-heading">User directory</h2><p class="management-muted">Find a person and manage their access.</p></div>
+                            </div>
+                            <div class="management-database" title="Connected portal database">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" stroke="currentColor" stroke-width="1.7"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" stroke="currentColor" stroke-width="1.7"/></svg>
+                                <div><span>Database</span><strong>Preview directory</strong></div>
+                            </div>
+                        </div>
+                        <form class="management-read-form management-form management-directory-toolbar" method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" data-admin-confirm="Read portal users">
+                            <input type="hidden" name="_token" value="" autocomplete="off">                            <input type="hidden" name="tab" value="users">
+                            <input type="hidden" name="page" value="1">
+                            <input type="hidden" name="filter" value="all">
+                            <label>Search users<input type="search" name="search" maxlength="100" value="" placeholder="Name, username, email, or scope"></label>
+                            <button class="management-button" type="submit">Search users</button>
+                        </form>
+
+                        <div id="user-results" class="management-user-results" tabindex="-1" data-user-results>
+                                                    <div class="management-directory-results">
+                                <div><h3 class="management-result-title">All users</h3><span class="management-muted">28 users in this view</span></div>
+                                                            </div>
+                            <nav class="management-pagination management-pagination--top" aria-label="User directory pages above table">
+    <span class="management-muted">1&ndash;10 of 28 users <span aria-hidden="true">&middot;</span> Page 1 of 3</span>
+    <form method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" class="management-form management-pagination-form" data-admin-confirm="Read another page of portal users">
+        <input type="hidden" name="_token" value="" autocomplete="off">        <input type="hidden" name="tab" value="users">
+        <input type="hidden" name="search" value="">
+        <input type="hidden" name="filter" value="all">
+        <button type="submit" name="page" value="1" class="management-button management-button--secondary management-button--compact" disabled>&larr; Previous</button>
+        <button type="submit" name="page" value="2" class="management-button management-button--secondary management-button--compact" >Next &rarr;</button>
+    </form>
+</nav>
+                            <div class="management-table-wrap"><table class="management-table management-directory-table">
+                                <thead><tr><th scope="col">Person</th><th scope="col">Portal role</th><th scope="col">Status</th><th scope="col"><span class="management-sr-only">Manage user</span></th></tr></thead>
+                                <tbody>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-1" class="management-user-name" aria-label="Manage Sample Person 1">Sample Person 1</button>
+                                                        <span class="management-table-secondary">sample.person1</span>
+                                                        <span class="management-table-secondary">person1@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">ADMINISTRATOR</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-1" method="POST" action="http://127.0.0.1:8004/admin/users/1/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 1" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 1">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-2" class="management-user-name" aria-label="Manage Sample Person 2">Sample Person 2</button>
+                                                        <span class="management-table-secondary">sample.person2</span>
+                                                        <span class="management-table-secondary">person2@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-2" method="POST" action="http://127.0.0.1:8004/admin/users/2/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 2" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 2">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-3" class="management-user-name" aria-label="Manage Sample Person 3">Sample Person 3</button>
+                                                        <span class="management-table-secondary">sample.person3</span>
+                                                        <span class="management-table-secondary">person3@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-3" method="POST" action="http://127.0.0.1:8004/admin/users/3/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 3" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 3">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-4" class="management-user-name" aria-label="Manage Sample Person 4">Sample Person 4</button>
+                                                        <span class="management-table-secondary">sample.person4</span>
+                                                        <span class="management-table-secondary">person4@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-4" method="POST" action="http://127.0.0.1:8004/admin/users/4/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 4" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 4">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-5" class="management-user-name" aria-label="Manage Sample Person 5">Sample Person 5</button>
+                                                        <span class="management-table-secondary">sample.person5</span>
+                                                        <span class="management-table-secondary">person5@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-5" method="POST" action="http://127.0.0.1:8004/admin/users/5/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 5" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 5">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-6" class="management-user-name" aria-label="Manage Sample Person 6">Sample Person 6</button>
+                                                        <span class="management-table-secondary">sample.person6</span>
+                                                        <span class="management-table-secondary">person6@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-6" method="POST" action="http://127.0.0.1:8004/admin/users/6/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 6" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 6">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-7" class="management-user-name" aria-label="Manage Sample Person 7">Sample Person 7</button>
+                                                        <span class="management-table-secondary">sample.person7</span>
+                                                        <span class="management-table-secondary">person7@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-7" method="POST" action="http://127.0.0.1:8004/admin/users/7/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 7" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 7">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-8" class="management-user-name" aria-label="Manage Sample Person 8">Sample Person 8</button>
+                                                        <span class="management-table-secondary">sample.person8</span>
+                                                        <span class="management-table-secondary">person8@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-8" method="POST" action="http://127.0.0.1:8004/admin/users/8/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 8" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 8">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-9" class="management-user-name" aria-label="Manage Sample Person 9">Sample Person 9</button>
+                                                        <span class="management-table-secondary">sample.person9</span>
+                                                        <span class="management-table-secondary">person9@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-9" method="POST" action="http://127.0.0.1:8004/admin/users/9/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 9" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 9">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                            <tr class="management-clickable-row" data-user-row>
+                                            <td>
+                                                <div class="management-user-identity">
+                                                    <span class="management-user-avatar" aria-hidden="true">S</span>
+                                                    <div class="management-user-details">
+                                                        <button type="submit" form="manage-user-10" class="management-user-name" aria-label="Manage Sample Person 10">Sample Person 10</button>
+                                                        <span class="management-table-secondary">sample.person10</span>
+                                                        <span class="management-table-secondary">person10@example.test</span>
+                                                                                                            </div>
+                                                </div>
+                                            </td>
+                                            <td><span class="management-role-badge">GM</span></td>
+                                            <td>
+                                                <span class="management-status management-status--active">Active</span>
+                                                                                            </td>
+                                            <td>
+                                                <form id="manage-user-10" method="POST" action="http://127.0.0.1:8004/admin/users/10/read" class="management-form management-inline-form" data-admin-confirm="Read and manage Sample Person 10" data-user-read>
+                                                    <input type="hidden" name="_token" value="" autocomplete="off">                                                    <button class="management-button management-button--secondary management-button--compact" type="submit" aria-label="Manage Sample Person 10">Manage <span aria-hidden="true">&rarr;</span></button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                                                    </tbody>
+                            </table></div>
+                            <nav class="management-pagination " aria-label="User directory pages below table">
+    <span class="management-muted">1&ndash;10 of 28 users <span aria-hidden="true">&middot;</span> Page 1 of 3</span>
+    <form method="POST" action="http://127.0.0.1:8004/admin/users/read#user-results" class="management-form management-pagination-form" data-admin-confirm="Read another page of portal users">
+        <input type="hidden" name="_token" value="" autocomplete="off">        <input type="hidden" name="tab" value="users">
+        <input type="hidden" name="search" value="">
+        <input type="hidden" name="filter" value="all">
+        <button type="submit" name="page" value="1" class="management-button management-button--secondary management-button--compact" disabled>&larr; Previous</button>
+        <button type="submit" name="page" value="2" class="management-button management-button--secondary management-button--compact" >Next &rarr;</button>
+    </form>
+</nav>
+                                                </div>
+                    </section>
+                </div>
+
+                <aside class="management-panel management-create-panel" id="create-user" aria-labelledby="create-user-heading">
+                    <div class="management-section-heading">
+                        <span class="management-section-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M19 8v6m-3-3h6M12 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                        <div><h2 id="create-user-heading">Create portal user</h2><p class="management-muted">Add someone to Gateway Property.</p></div>
+                    </div>
+                    <form method="POST" action="http://127.0.0.1:8004/admin/users" class="management-form" data-admin-confirm="Create this portal user">
+                        <input type="hidden" name="_token" value="" autocomplete="off">                        <div class="management-field-grid">
+    <label>Full name<input name="name" required maxlength="255" value="" autocomplete="off"></label>
+    <label>Username<input name="username" required maxlength="255" pattern="[A-Za-z0-9._-]+" value="" autocomplete="off"></label>
+    <label>Email<input type="email" name="email" required maxlength="255" value="" autocomplete="off"></label>
+    <label>Portal role<select name="user_type" required>
+        <option value="ADMIN" >ADMINISTRATOR</option><option value="ITMANAGER" >ITMANAGER</option><option value="ITDIVISIONHEAD" >ITDIVISIONHEAD</option><option value="GM" >GM</option><option value="GRM" >GRM</option><option value="BOM" >BOM</option><option value="PM MANAGER" >PM MANAGER</option><option value="DIAL-A" >DIAL-A</option><option value="CE SERVICE" >CE SERVICE</option><option value="JOB CONTROLLER" >JOB CONTROLLER</option><option value="SALES MANAGER" >SALES MANAGER</option><option value="WORKSHOP SUP" >WORKSHOP SUP</option><option value="ASM" >ASM (AFTERSALES MANAGER)</option><option value="PARTS SUPERVISOR" >PARTS SUPERVISOR</option><option value="5S USERS" >5S USERS</option><option value="DEPT SUPPORT" >DEPT SUPPORT</option><option value="DEALER" >DEALER</option><option value="LTO SUPERVISOR" >LTO SUPERVISOR</option><option value="LTO STAFF" >LTO STAFF</option><option value="LTO ADMIN" >LTO ADMIN</option><option value="TECHNICIAN USERS" >TECHNICIAN USERS</option><option value="PICKUP PERSONNEL" >PICKUP PERSONNEL</option><option value="SECURITY OIC" >SECURITY OIC</option><option value="SECURITY GUARD" >SECURITY GUARD</option><option value="USER" selected>USER</option>    </select></label>
+    <label>Status<select name="is_active" required><option value="1" selected>Active</option><option value="0" >Inactive</option></select></label>
+</div>
+    <div class="management-field-grid">
+    <label>Temporary user password<input type="password" name="password" required minlength="12" maxlength="72" autocomplete="new-password" placeholder="At least 12 characters"></label>
+    <label>Confirm password<input type="password" name="password_confirmation" required minlength="12" maxlength="72" autocomplete="new-password"></label>
+</div>
+<div class="management-actions">
+    <button type="button" class="management-button management-button--secondary" data-password-generator>Generate password</button>
+    <label class="management-checkbox-label"><input type="checkbox" data-show-passwords> Show password</label>
+</div>
+<p class="management-muted" data-generated-password-note role="status" hidden>A secure temporary password has been filled in both fields. Select Show password to copy it for the user before saving.</p>
+    <p class="management-muted">The new user must change this password in the first-login modal before accessing modules.</p>
+                        <div class="management-create-note">After creating the user, open their profile to assign existing module accounts.</div>
+                        <button type="submit" class="management-button">Confirm create user</button>
+                    </form>
+                </aside>
+            </div>
+        </main>
+    </div>
+    <dialog class="admin-confirm-dialog" data-admin-confirm-dialog aria-labelledby="admin-confirm-heading" aria-describedby="admin-confirm-description">
+    <span class="section-kicker">Administrator confirmation</span>
+    <h2 id="admin-confirm-heading">Confirm your password</h2>
+    <p class="admin-confirm-action" data-admin-confirm-action></p>
+    <p id="admin-confirm-description">Enter your current administrator password to proceed with this action.</p>
+    <form method="POST" action="http://127.0.0.1:8004/admin/password/confirm" class="management-form" data-admin-confirm-password-form>
+        <input type="hidden" name="_token" value="" autocomplete="off">        <div class="auth-message auth-message--error" role="alert" data-admin-confirm-error hidden></div>
+        <label for="admin-confirm-password">Administrator password</label>
+        <input id="admin-confirm-password" name="admin_password" type="password" required maxlength="1024" autocomplete="current-password" autofocus>
+        <label class="management-checkbox-label"><input type="checkbox" data-admin-confirm-show> Show password</label>
+        <div class="management-actions admin-confirm-actions">
+            <button type="button" class="management-button management-button--secondary" data-admin-confirm-cancel>Cancel</button>
+            <button type="submit" class="management-button" data-admin-confirm-submit>Confirm and continue</button>
+        </div>
+    </form>
+</dialog>
+</body>
+</html>

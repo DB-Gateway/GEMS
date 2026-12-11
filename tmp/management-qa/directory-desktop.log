@@ -1,0 +1,9 @@
+﻿chrome.exe : [6176:12956:1026/151808.747:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration 
+response error message: DEPRECATED_ENDPOINT
+At C:\xampp\htdocs\JR-files\GETMS - Module\tmp\management-qa\capture.ps1:13 char:1
++ & 'C:/Program Files/Google/Chrome/Application/chrome.exe' --headless  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([6176:12956:102...ECATED_ENDPOINT:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+183345 bytes written to file C:\xampp\htdocs\JR-files\GETMS - Module\tmp\management-qa\directory-desktop.png

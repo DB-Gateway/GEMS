@@ -1,0 +1,358 @@
+[
+  {
+    "name": "desktop",
+    "viewport": 1440,
+    "pageWidth": 1440,
+    "hasAction": false,
+    "uniqueColors": 8,
+    "links": [
+      {
+        "module": "pms",
+        "href": "http://127.0.0.1:8004/modules/pms",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(18, 161, 80)",
+        "width": 280
+      },
+      {
+        "module": "nvpdi",
+        "href": "http://127.0.0.1:8004/modules/nvpdi",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(36, 99, 255)",
+        "width": 280
+      },
+      {
+        "module": "gac",
+        "href": "http://127.0.0.1:8004/modules/gac",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 24, 56)",
+        "width": 280
+      },
+      {
+        "module": "it-asset",
+        "href": "http://127.0.0.1:8004/modules/it-asset",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 144, 0)",
+        "width": 280
+      },
+      {
+        "module": "dealer-concern",
+        "href": "http://127.0.0.1:8004/modules/dealer-concern",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(110, 66, 189)",
+        "width": 280
+      },
+      {
+        "module": "glps",
+        "href": "http://127.0.0.1:8004/modules/glps",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(15, 118, 110)",
+        "width": 280
+      },
+      {
+        "module": "gac-mobile",
+        "href": "http://127.0.0.1:8004/modules/gac-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(212, 160, 23)",
+        "width": 280
+      },
+      {
+        "module": "pdi-mobile",
+        "href": "http://127.0.0.1:8004/modules/pdi-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(3, 105, 161)",
+        "width": 280
+      }
+    ]
+  },
+  {
+    "name": "tablet",
+    "viewport": 768,
+    "pageWidth": 768,
+    "hasAction": false,
+    "uniqueColors": 8,
+    "links": [
+      {
+        "module": "pms",
+        "href": "http://127.0.0.1:8004/modules/pms",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(18, 161, 80)",
+        "width": 229
+      },
+      {
+        "module": "nvpdi",
+        "href": "http://127.0.0.1:8004/modules/nvpdi",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(36, 99, 255)",
+        "width": 229
+      },
+      {
+        "module": "gac",
+        "href": "http://127.0.0.1:8004/modules/gac",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 24, 56)",
+        "width": 229
+      },
+      {
+        "module": "it-asset",
+        "href": "http://127.0.0.1:8004/modules/it-asset",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 144, 0)",
+        "width": 229
+      },
+      {
+        "module": "dealer-concern",
+        "href": "http://127.0.0.1:8004/modules/dealer-concern",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(110, 66, 189)",
+        "width": 229
+      },
+      {
+        "module": "glps",
+        "href": "http://127.0.0.1:8004/modules/glps",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(15, 118, 110)",
+        "width": 229
+      },
+      {
+        "module": "gac-mobile",
+        "href": "http://127.0.0.1:8004/modules/gac-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(212, 160, 23)",
+        "width": 229
+      },
+      {
+        "module": "pdi-mobile",
+        "href": "http://127.0.0.1:8004/modules/pdi-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(3, 105, 161)",
+        "width": 229
+      }
+    ]
+  },
+  {
+    "name": "mobile",
+    "viewport": 390,
+    "pageWidth": 375,
+    "hasAction": false,
+    "uniqueColors": 8,
+    "links": [
+      {
+        "module": "pms",
+        "href": "http://127.0.0.1:8004/modules/pms",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(18, 161, 80)",
+        "width": 280
+      },
+      {
+        "module": "nvpdi",
+        "href": "http://127.0.0.1:8004/modules/nvpdi",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(36, 99, 255)",
+        "width": 280
+      },
+      {
+        "module": "gac",
+        "href": "http://127.0.0.1:8004/modules/gac",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 24, 56)",
+        "width": 280
+      },
+      {
+        "module": "it-asset",
+        "href": "http://127.0.0.1:8004/modules/it-asset",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 144, 0)",
+        "width": 280
+      },
+      {
+        "module": "dealer-concern",
+        "href": "http://127.0.0.1:8004/modules/dealer-concern",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(110, 66, 189)",
+        "width": 280
+      },
+      {
+        "module": "glps",
+        "href": "http://127.0.0.1:8004/modules/glps",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(15, 118, 110)",
+        "width": 280
+      },
+      {
+        "module": "gac-mobile",
+        "href": "http://127.0.0.1:8004/modules/gac-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(212, 160, 23)",
+        "width": 280
+      },
+      {
+        "module": "pdi-mobile",
+        "href": "http://127.0.0.1:8004/modules/pdi-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(3, 105, 161)",
+        "width": 280
+      }
+    ]
+  },
+  {
+    "name": "small-mobile",
+    "viewport": 320,
+    "pageWidth": 320,
+    "hasAction": false,
+    "uniqueColors": 8,
+    "links": [
+      {
+        "module": "pms",
+        "href": "http://127.0.0.1:8004/modules/pms",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(18, 161, 80)",
+        "width": 280
+      },
+      {
+        "module": "nvpdi",
+        "href": "http://127.0.0.1:8004/modules/nvpdi",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(36, 99, 255)",
+        "width": 280
+      },
+      {
+        "module": "gac",
+        "href": "http://127.0.0.1:8004/modules/gac",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 24, 56)",
+        "width": 280
+      },
+      {
+        "module": "it-asset",
+        "href": "http://127.0.0.1:8004/modules/it-asset",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(239, 144, 0)",
+        "width": 280
+      },
+      {
+        "module": "dealer-concern",
+        "href": "http://127.0.0.1:8004/modules/dealer-concern",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(110, 66, 189)",
+        "width": 280
+      },
+      {
+        "module": "glps",
+        "href": "http://127.0.0.1:8004/modules/glps",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(15, 118, 110)",
+        "width": 280
+      },
+      {
+        "module": "gac-mobile",
+        "href": "http://127.0.0.1:8004/modules/gac-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(212, 160, 23)",
+        "width": 280
+      },
+      {
+        "module": "pdi-mobile",
+        "href": "http://127.0.0.1:8004/modules/pdi-mobile",
+        "clicks": 2,
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "icon": "rgb(3, 105, 161)",
+        "width": 280
+      }
+    ]
+  }
+]

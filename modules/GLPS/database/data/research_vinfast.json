@@ -1,0 +1,143 @@
+{
+  "checked_at": "2026-10-21",
+  "market": "Philippines",
+  "notes": [
+    "All colors below were verified on official Philippines pages or their public reservation Product-Variation data. No Vietnamese, Indian, US, or other market color lists were used.",
+    "Published PH marketing palettes differ from current reservation palettes. Both are recorded separately; current reservation choices may reflect inventory or model-year restrictions rather than every historically available PH color.",
+    "VF 8 is omitted because it is absent from the current official PH price list and PH reservation model selector.",
+    "The official VF 3 page says nine colors but actually renders ten individually labeled color selectors, including Jet Black; the actual labels are recorded without asserting a count.",
+    "For VF 6 and VF 7, official product-page palettes are model-level rather than trim-specific. The current reservation palettes were checked separately for both Eco and Plus trims and are identical."
+  ],
+  "models": [
+    {
+      "brand": "VINFAST",
+      "name": "VinFast VF 3",
+      "colors": [
+        "Summer Yellow",
+        "Iris Berry",
+        "Rose Pink",
+        "Zenith Grey",
+        "Electric Blue",
+        "Crimson Red",
+        "Aquatic Azure",
+        "Urban Mint",
+        "Infinity Blanc",
+        "Jet Black"
+      ],
+      "sources": [
+        "https://shop.vinfastauto.ph/vf3",
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EI13__2024_edition=GI10P&pid=EI13_2024&quantity=1"
+      ],
+      "notes": "Official Philippines model-wide exterior palette; current reservation choices may be fewer and stock/model-year availability varies. Official page text says nine colors but renders ten labeled color choices; all ten published labels are retained."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast VF 5 Plus",
+      "colors": [
+        "Infinity Blanc",
+        "Crimson Red",
+        "Neptune Grey",
+        "Vinfast Blue",
+        "Jet Black",
+        "Zenith Grey"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/vf5",
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EA15__2023_edition=GA12P&pid=EA15_2023&quantity=1"
+      ],
+      "notes": "Official Philippines model-wide exterior palette; current reservation choices may be fewer and stock/model-year availability varies."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast VF 6",
+      "colors": [
+        "Infinity Blanc",
+        "Crimson Red",
+        "Jet Black",
+        "Urban Mint",
+        "Zenith Grey"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/vf6",
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EB15__2023_edition=CB10P&pid=EB15_2023&quantity=1"
+      ],
+      "notes": "Official Philippines model-wide exterior palette; current reservation choices may be fewer and stock/model-year availability varies. Philippine variants: Eco and Plus; the published model-wide palette does not specify individual trim restrictions."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast VF 7",
+      "colors": [
+        "Infinity Blanc",
+        "Neptune Grey",
+        "Jet Black",
+        "Deep Ocean",
+        "Crimson Red",
+        "Zenith Grey"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/vf7",
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC15__2023_edition=GC15P&pid=EC15_2023&quantity=1"
+      ],
+      "notes": "Official Philippines model-wide exterior palette; current reservation choices may be fewer and stock/model-year availability varies. Philippine variants: Eco and Plus; the published model-wide palette does not specify individual trim restrictions."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast VF 9 Plus",
+      "colors": [
+        "Infinity Blanc",
+        "Deep Ocean",
+        "Jet Black",
+        "Neptune Grey"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/vf9",
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_PE1U__2023_edition=NE33P&pid=PE1U_2023&quantity=1"
+      ],
+      "notes": "Official Philippines model-wide exterior palette; current reservation choices may be fewer and stock/model-year availability varies."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast Herio Green",
+      "colors": [
+        "Infinity Blanc"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EA15__2023_edition=GA1XP&pid=EA15_2023&quantity=1"
+      ],
+      "notes": "Exterior colors verified in the official Philippines public reservation configurator; stock/model-year availability varies."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast Limo Green",
+      "colors": [
+        "Infinity Blanc",
+        "Jet Black",
+        "Desat Silver"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1VP&pid=EC1V_2025&quantity=1"
+      ],
+      "notes": "Exterior colors verified in the official Philippines public reservation configurator; stock/model-year availability varies."
+    },
+    {
+      "brand": "VINFAST",
+      "name": "VinFast VF MPV 7",
+      "colors": [
+        "Infinity Blanc",
+        "Jet Black"
+      ],
+      "sources": [
+        "https://vinfastauto.ph/en/price-list",
+        "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP&pid=EC1V_2025&quantity=1"
+      ],
+      "notes": "Exterior colors verified in the official Philippines public reservation configurator; stock/model-year availability varies."
+    }
+  ]
+}

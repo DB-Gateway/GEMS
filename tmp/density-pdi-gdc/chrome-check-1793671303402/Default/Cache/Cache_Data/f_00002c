@@ -1,0 +1,1806 @@
+/* GM, BOM, and GRM workspace refresh. Admin keeps the existing presentation. */
+.role-workspace {
+    --workspace-navy: #0b2239;
+    --workspace-red: #e51f32;
+    --workspace-ink: #14263b;
+    --workspace-muted: #65768b;
+    --workspace-line: #dce5ed;
+    --workspace-surface: #ffffff;
+    background: #f3f6f9;
+}
+
+.role-workspace .app-content {
+    padding: clamp(16px, 2vw, 32px);
+    background: #f3f6f9;
+}
+
+.role-workspace .app-header-clean {
+    border-bottom: 1px solid var(--workspace-line);
+    background: #ffffff;
+}
+
+.role-workspace .app-page-title h1 {
+    color: var(--workspace-ink);
+    font-size: clamp(19px, 1.7vw, 26px);
+    letter-spacing: -.025em;
+}
+
+.role-workspace .app-page-title p {
+    color: var(--workspace-muted);
+    font-size: 12px;
+}
+
+.role-workspace .sidebar-link {
+    min-height: 40px;
+    margin-bottom: 3px;
+    border-radius: 10px;
+}
+
+.role-workspace .sidebar-label {
+    font-size: 11px;
+}
+
+.role-workspace .role-command-dashboard {
+    gap: 20px;
+    min-height: 0;
+    padding-bottom: 24px;
+}
+
+.role-workspace .role-command-header {
+    position: relative;
+    align-items: center;
+    min-height: 164px;
+    padding: 28px 32px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #081d31 0%, #123858 74%, #17486d 100%);
+    box-shadow: 0 15px 34px rgba(11, 34, 57, .16);
+    color: #ffffff;
+}
+
+.role-workspace .role-command-header::after {
+    position: absolute;
+    top: -110px;
+    right: -65px;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(255, 255, 255, .17);
+    border-radius: 50%;
+    box-shadow: 0 0 0 58px rgba(255, 255, 255, .035), 0 0 0 118px rgba(255, 255, 255, .025);
+    content: "";
+    pointer-events: none;
+}
+
+.role-workspace .role-command-header > * {
+    position: relative;
+    z-index: 1;
+}
+
+.role-workspace .role-command-eyebrow {
+    color: #ff7581;
+    font-size: 10px;
+    letter-spacing: .16em;
+}
+
+.role-workspace .role-command-header h2 {
+    margin-top: 8px;
+    color: #ffffff;
+    font-size: clamp(24px, 2.4vw, 34px);
+    line-height: 1.12;
+}
+
+.role-workspace .role-command-header p {
+    max-width: 650px;
+    margin-top: 10px;
+    color: #ccdae7;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.role-workspace .role-command-buttons {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.role-workspace .role-command-button {
+    min-height: 43px;
+    padding: 0 18px;
+    border-color: rgba(255, 255, 255, .32);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, .10);
+    color: #ffffff;
+    font-size: 11px;
+}
+
+.role-workspace .role-command-button.primary {
+    border-color: var(--workspace-red);
+    background: var(--workspace-red);
+}
+
+.role-workspace .role-command-button:hover,
+.role-workspace .role-command-button:focus-visible {
+    background: #ffffff;
+    color: var(--workspace-navy);
+}
+
+.role-workspace .role-kpi-grid {
+    gap: 12px;
+}
+
+.role-workspace .role-kpi-card {
+    min-height: 116px;
+    padding: 18px;
+    border-color: var(--workspace-line);
+    border-radius: 15px;
+    background: var(--workspace-surface);
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+.role-workspace .role-kpi-card::after {
+    top: 0;
+    bottom: auto;
+    width: 42px;
+    height: 3px;
+    left: 18px;
+    border-radius: 0 0 3px 3px;
+}
+
+.role-workspace .role-kpi-icon {
+    width: 39px;
+    height: 39px;
+    flex-basis: 39px;
+    border-radius: 10px;
+    background: var(--tone-bg);
+    box-shadow: none;
+    color: var(--tone);
+    font-size: 16px;
+}
+
+.role-workspace .role-kpi-card small {
+    color: #52657a;
+    font-size: 11px;
+}
+
+.role-workspace .role-kpi-card strong {
+    margin-top: 6px;
+    color: var(--workspace-ink);
+    font-size: 29px;
+}
+
+.role-workspace .role-kpi-card div span {
+    margin-top: 7px;
+    font-size: 10px;
+}
+
+.role-workspace .role-command-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(270px, 320px);
+    gap: 16px;
+}
+
+.role-workspace .role-command-main,
+.role-workspace .role-command-side {
+    gap: 16px;
+}
+
+.role-workspace .role-release-brief {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    min-height: 128px;
+    padding: 23px 26px;
+    border: 1px solid #cedeed;
+    border-radius: 15px;
+    background: linear-gradient(110deg, #f0f6fc 0%, #ffffff 80%);
+}
+
+.role-workspace .role-release-brief-copy > span {
+    color: #cf2034;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+
+.role-workspace .role-release-brief h3 {
+    margin: 6px 0;
+    color: var(--workspace-ink);
+    font-size: clamp(17px, 1.5vw, 21px);
+}
+
+.role-workspace .role-release-brief p {
+    max-width: 590px;
+    margin: 0;
+    color: var(--workspace-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.role-workspace .role-release-brief-actions {
+    display: flex;
+    flex: 0 0 auto;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.role-workspace .role-release-brief-actions a {
+    display: inline-flex;
+    min-height: 36px;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 12px;
+    border: 1px solid #b9cad9;
+    border-radius: 8px;
+    color: var(--workspace-navy);
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.role-workspace .role-release-brief-actions .role-release-brief-primary {
+    border-color: var(--workspace-navy);
+    background: var(--workspace-navy);
+    color: #ffffff;
+}
+
+.role-workspace .role-action-card,
+.role-workspace .role-record-card,
+.role-workspace .role-branch-card {
+    border-color: var(--workspace-line);
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+.role-workspace .role-action-card header,
+.role-workspace .role-record-card header {
+    min-height: 66px;
+    padding: 16px 20px;
+}
+
+.role-workspace .role-action-card header span,
+.role-workspace .role-record-card header span,
+.role-workspace .role-branch-card > span {
+    font-size: 9px;
+}
+
+.role-workspace .role-action-card header h3,
+.role-workspace .role-record-card header h3 {
+    margin-top: 5px;
+    color: var(--workspace-ink);
+    font-size: 16px;
+}
+
+.role-workspace .role-record-card header a {
+    font-size: 11px;
+}
+
+.role-workspace .role-record-table th,
+.role-workspace .role-record-table td {
+    padding: 14px 16px;
+    font-size: 11px;
+}
+
+.role-workspace .role-record-table th {
+    font-size: 10px;
+    letter-spacing: .06em;
+}
+
+.role-workspace .role-status-pill {
+    font-size: 10px;
+}
+
+.role-workspace .role-action-list {
+    max-height: none;
+}
+
+.role-workspace .role-action-row {
+    padding: 14px 17px;
+}
+
+.role-workspace .role-action-row strong,
+.role-workspace .role-branch-card strong {
+    font-size: 12px;
+}
+
+.role-workspace .role-action-row span,
+.role-workspace .role-action-row b,
+.role-workspace .role-branch-card small {
+    font-size: 10px;
+}
+
+.role-workspace .role-action-row small {
+    font-size: 9px;
+}
+
+.role-workspace .role-quick-actions {
+    gap: 8px;
+    padding: 15px;
+}
+
+.role-workspace .role-quick-actions a {
+    min-height: 54px;
+    padding: 10px;
+    background: #f8fafc;
+    font-size: 10px;
+}
+
+.role-workspace .role-branch-card {
+    padding: 18px;
+}
+
+/* Release planning opens in a table for the three role workspaces. */
+.role-workspace .release-calendar-page {
+    padding-bottom: 32px;
+}
+
+.role-workspace .release-page-heading {
+    margin-bottom: 18px;
+}
+
+.role-workspace .release-page-heading p {
+    font-size: 12px;
+}
+
+.role-workspace .release-summary-grid {
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.role-workspace .release-summary-card {
+    min-height: 108px;
+    padding: 17px;
+    border-color: var(--workspace-line);
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(13, 40, 65, .04);
+}
+
+.role-workspace .release-summary-symbol {
+    border-radius: 10px;
+}
+
+.role-workspace .release-summary-card > div > span {
+    font-size: 11px;
+}
+
+.role-workspace .release-summary-card small {
+    font-size: 10px;
+}
+
+.role-workspace .release-view-switch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 16px;
+    padding: 18px 20px;
+    border: 1px solid var(--workspace-line);
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.role-workspace .release-view-switch > div:first-child {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.role-workspace .release-view-switch span {
+    color: var(--workspace-red);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+
+.role-workspace .release-view-switch strong {
+    color: var(--workspace-ink);
+    font-size: 17px;
+}
+
+.role-workspace .release-view-switch small {
+    color: var(--workspace-muted);
+    font-size: 11px;
+}
+
+.role-workspace .release-view-switch-actions {
+    display: flex;
+    gap: 5px;
+    padding: 4px;
+    border: 1px solid #e2e9f0;
+    border-radius: 10px;
+    background: #f4f7fa;
+}
+
+.role-workspace .release-view-switch-actions a {
+    padding: 9px 14px;
+    border-radius: 7px;
+    color: #52657a;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.role-workspace .release-view-switch-actions a.active {
+    background: var(--workspace-navy);
+    box-shadow: 0 2px 7px rgba(11, 34, 57, .16);
+    color: #ffffff;
+}
+
+.role-workspace .release-role-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+.role-workspace .release-role-layout .release-date-sidebar {
+    position: static;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+.role-workspace .release-calendar-card,
+.role-workspace .release-selected-card,
+.role-workspace .release-day-list-card {
+    border-color: var(--workspace-line);
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+.role-workspace .release-calendar-toolbar {
+    min-height: 68px;
+    padding: 14px 20px;
+}
+
+.role-workspace .release-calendar-toolbar h3 {
+    color: var(--workspace-ink);
+    font-size: 17px;
+}
+
+.role-workspace .release-calendar-navigation a {
+    min-height: 36px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.role-workspace .release-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.role-workspace .release-schedule-table {
+    width: 100%;
+    min-width: 790px;
+    border-collapse: collapse;
+}
+
+.role-workspace .release-schedule-table th {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--workspace-line);
+    background: #f7f9fb;
+    color: #52657a;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: .06em;
+    text-align: left;
+    text-transform: uppercase;
+}
+
+.role-workspace .release-schedule-table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #e9eef3;
+    color: #43566a;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+.role-workspace .release-schedule-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.role-workspace .release-schedule-table tbody tr:hover {
+    background: #f8fbfe;
+}
+
+.role-workspace .release-schedule-table td strong,
+.role-workspace .release-schedule-table td span:not(.release-table-status) {
+    display: block;
+}
+
+.role-workspace .release-schedule-table td strong {
+    color: var(--workspace-ink);
+    font-size: 12px;
+}
+
+.role-workspace .release-schedule-table td span:not(.release-table-status) {
+    margin-top: 4px;
+    color: var(--workspace-muted);
+    font-size: 11px;
+}
+
+.role-workspace .release-schedule-table td > a {
+    color: #13538a;
+    font-size: 11px;
+    font-weight: 850;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.role-workspace .release-table-status {
+    display: inline-flex;
+    align-items: center;
+    min-height: 27px;
+    padding: 4px 9px;
+    border: 1px solid #cfe0f1;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: #1d5b94;
+    font-size: 10px;
+    font-weight: 850;
+    white-space: nowrap;
+}
+
+.role-workspace .release-table-status.ready,
+.role-workspace .release-table-status.released {
+    border-color: #afe0c8;
+    background: #ecfdf5;
+    color: #087d50;
+}
+
+.role-workspace .release-table-status.with_damage,
+.role-workspace .release-table-status.cancelled {
+    border-color: #f2c0c8;
+    background: #fff1f2;
+    color: #b42338;
+}
+
+.role-workspace .release-table-empty {
+    padding: 45px 18px !important;
+    color: var(--workspace-muted) !important;
+    text-align: center;
+}
+
+@media (max-width: 1250px) {
+    .role-workspace .role-command-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .role-workspace .role-command-side {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .role-workspace .role-branch-card {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 800px) {
+    .role-workspace .role-command-header,
+    .role-workspace .role-release-brief,
+    .role-workspace .release-view-switch {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .role-workspace .role-command-header {
+        padding: 24px;
+    }
+
+    .role-workspace .role-command-buttons {
+        justify-content: flex-start;
+    }
+
+    .role-workspace .role-release-brief-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .role-workspace .release-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .role-workspace .release-role-layout .release-date-sidebar {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Role release schedule: selected-day cards with the calendar in a modal. */
+.role-workspace .role-release-day-workspace {
+    overflow: hidden;
+    border: 1px solid var(--workspace-line);
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .05);
+}
+
+.role-workspace .role-release-day-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 22px;
+    border-bottom: 1px solid var(--workspace-line);
+    background: linear-gradient(110deg, #f4f8fc 0%, #ffffff 75%);
+}
+
+.role-workspace .role-release-day-header > div:first-child > span,
+.role-workspace .role-release-request-title > div > span {
+    color: var(--workspace-red);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+
+.role-workspace .role-release-day-header h3 {
+    margin: 5px 0 0;
+    color: var(--workspace-ink) !important;
+    font-size: 22px;
+}
+
+.role-workspace .role-release-day-header p {
+    margin: 5px 0 0;
+    color: #52657a;
+    font-size: 11px;
+}
+
+.role-workspace .role-release-day-actions,
+.role-workspace .role-release-override-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 7px;
+}
+
+.role-workspace .role-release-calendar-button,
+.role-workspace .role-release-day-secondary,
+.role-workspace .role-release-override-actions button {
+    display: inline-flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 13px;
+    border: 1px solid var(--workspace-navy);
+    border-radius: 8px;
+    background: var(--workspace-navy);
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.role-workspace .role-release-day-secondary {
+    border-color: #c9d7e4;
+    background: #ffffff;
+    color: #193a58;
+}
+
+.role-workspace .role-release-override-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 16px 20px 0;
+    padding: 13px 15px;
+    border: 1px solid #ded0f5;
+    border-radius: 10px;
+    background: #f8f4ff;
+}
+
+.role-workspace .role-release-override-summary > div:first-child {
+    min-width: 0;
+    flex: 1;
+}
+
+.role-workspace .role-release-override-summary strong {
+    color: #6738a4 !important;
+    font-size: 11px;
+}
+
+.role-workspace .role-release-override-summary p {
+    margin: 4px 0 0;
+    color: #675d75;
+    font-size: 10px;
+}
+
+.role-workspace .role-release-override-summary > span {
+    color: #6738a4;
+    font-size: 14px;
+    font-weight: 850;
+    white-space: nowrap;
+}
+
+.role-workspace .role-release-override-actions button {
+    min-height: 32px;
+    padding: 6px 9px;
+    border-color: #cbb8eb;
+    background: #ffffff;
+    color: #6738a4;
+}
+
+.role-workspace .role-release-override-actions button.danger {
+    border-color: #efbcc4;
+    color: #b42338;
+}
+
+.role-workspace .role-release-request-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 16px;
+}
+
+.role-workspace .role-release-request-card {
+    display: grid;
+    min-width: 0;
+    grid-template-columns: 128px minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px;
+    border: 1px solid #cbd9e8;
+    border-radius: 13px;
+    background: #f8fbff;
+    box-shadow: 0 3px 12px rgba(14, 42, 68, .045);
+}
+
+.role-workspace .role-release-request-image {
+    display: flex;
+    min-height: 178px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    padding: 8px;
+    border-radius: 10px;
+    background: #edf3f8;
+}
+
+.role-workspace .role-release-request-image img {
+    display: block;
+    width: 100%;
+    max-width: 118px;
+    max-height: 132px;
+    object-fit: contain;
+}
+
+.role-workspace .role-release-request-image span {
+    color: #6a7b8e;
+    font-size: 8px;
+    text-align: center;
+}
+
+.role-workspace .role-release-request-content {
+    min-width: 0;
+}
+
+.role-workspace .role-release-request-title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.role-workspace .role-release-request-title h4 {
+    margin: 3px 0 0;
+    color: #071a36 !important;
+    font-size: 16px;
+    line-height: 1.15;
+}
+
+.role-workspace .role-release-request-title p {
+    margin: 3px 0 8px;
+    color: #526684;
+    font-size: 10px;
+}
+
+.role-workspace .role-release-request-title p strong {
+    color: #24425e !important;
+}
+
+.role-workspace .role-release-request-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin: 0;
+}
+
+.role-workspace .role-release-request-facts > div {
+    min-width: 0;
+    min-height: 48px;
+    padding: 7px;
+    border: 1px solid #d4dfeb;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.role-workspace .role-release-request-facts dt {
+    margin-bottom: 3px;
+    color: #607995;
+    font-size: 8px;
+    text-transform: uppercase;
+}
+
+.role-workspace .role-release-request-facts dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+    color: #102b48;
+    font-size: 9px;
+    font-weight: 750;
+    line-height: 1.35;
+}
+
+.role-workspace .role-release-card-section,
+.role-workspace .role-release-request-notes {
+    margin-top: 10px;
+}
+
+.role-workspace .role-release-card-section > strong {
+    color: #344e67 !important;
+    font-size: 9px;
+    text-transform: uppercase;
+}
+
+.role-workspace .role-release-work-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 6px;
+}
+
+.role-workspace .role-release-work-list span {
+    padding: 5px 7px;
+    border: 1px solid #cdddec;
+    border-radius: 999px;
+    background: #eef6fc;
+    color: #245478;
+    font-size: 8px;
+}
+
+.role-workspace .role-release-request-notes {
+    padding: 9px 11px;
+    border-left: 3px solid #f5a400;
+    border-radius: 7px;
+    background: #fff8df;
+}
+
+.role-workspace .role-release-request-notes p {
+    margin: 0 0 4px;
+    color: #654500;
+    font-size: 9px;
+    line-height: 1.45;
+}
+
+.role-workspace .role-release-request-notes p:last-child {
+    margin-bottom: 0;
+}
+
+.role-workspace .role-release-request-alert {
+    margin-top: 9px;
+    padding: 8px 10px;
+    border-radius: 7px;
+    background: #fff0f2;
+    color: #a91f34;
+    font-size: 9px;
+}
+
+.role-workspace .role-release-request-content > footer {
+    display: flex;
+    margin-top: 9px;
+}
+
+.role-workspace .role-release-request-content > footer a,
+.role-workspace .role-release-request-content > footer button {
+    display: inline-flex;
+    width: 100%;
+    min-height: 36px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 11px;
+    border: 1px solid var(--workspace-navy);
+    border-radius: 8px;
+    background: var(--workspace-navy);
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.role-workspace .role-release-request-content > footer a .workspace-icon:last-child,
+.role-workspace .role-release-request-content > footer button .workspace-icon:last-child {
+    margin-left: auto;
+}
+
+.role-workspace .role-release-request-content > footer a:hover,
+.role-workspace .role-release-request-content > footer button:hover {
+    border-color: #1d5278;
+    background: #1d5278;
+}
+
+.role-workspace .role-release-empty-day {
+    grid-column: 1 / -1;
+    display: grid;
+    min-height: 240px;
+    place-items: center;
+    align-content: center;
+    gap: 8px;
+    border: 1px dashed #c7d5e3;
+    border-radius: 12px;
+    background: #f8fafc;
+    color: #607287;
+    text-align: center;
+}
+
+.role-workspace .role-release-empty-day .workspace-icon {
+    width: 30px;
+    height: 30px;
+}
+
+.role-workspace .role-release-empty-day p {
+    margin: 0;
+    color: #607287;
+    font-size: 11px;
+}
+
+.role-workspace .role-release-calendar-dialog {
+    display: flex;
+    width: min(1220px, calc(100vw - 40px));
+    max-height: calc(100vh - 40px);
+    flex-direction: column;
+}
+
+.role-workspace .role-release-calendar-modal-body {
+    min-height: 0;
+    overflow: auto;
+}
+
+.role-workspace .role-release-calendar-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--workspace-line);
+}
+
+.role-workspace .role-release-calendar-toolbar strong,
+.role-workspace .role-release-calendar-toolbar small {
+    display: block;
+}
+
+.role-workspace .role-release-calendar-toolbar strong {
+    color: var(--workspace-ink) !important;
+    font-size: 15px;
+}
+
+.role-workspace .role-release-calendar-toolbar small {
+    margin-top: 3px;
+    color: #607287 !important;
+    font-size: 9px !important;
+}
+
+.role-workspace .role-release-calendar-dialog .release-calendar-day {
+    min-height: 110px;
+}
+
+.role-workspace .role-release-calendar-dialog .release-calendar-legend {
+    padding: 11px 14px;
+}
+
+@media (max-width: 1180px) {
+    .role-workspace .role-release-request-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    .role-workspace .role-release-day-header,
+    .role-workspace .role-release-override-summary,
+    .role-workspace .role-release-calendar-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .role-workspace .role-release-day-actions {
+        width: 100%;
+        justify-content: stretch;
+    }
+
+    .role-workspace .role-release-day-actions > * {
+        flex: 1;
+    }
+
+    .role-workspace .role-release-request-card {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .role-workspace .role-release-request-image {
+        min-height: 175px;
+    }
+
+    .role-workspace .role-release-request-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .role-workspace .role-release-calendar-dialog {
+        width: calc(100vw - 20px);
+        max-height: calc(100vh - 20px);
+    }
+
+    .role-workspace .role-release-calendar-dialog .release-weekdays,
+    .role-workspace .role-release-calendar-dialog .release-calendar-grid {
+        min-width: 720px;
+    }
+}
+
+@media (max-width: 600px) {
+    .role-workspace .app-content {
+        padding: 14px;
+    }
+
+    .role-workspace .role-kpi-grid--4,
+    .role-workspace .role-kpi-grid--5,
+    .role-workspace .role-kpi-grid--6 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .role-workspace .role-kpi-card {
+        min-height: 112px;
+        padding: 14px;
+    }
+
+    .role-workspace .role-kpi-icon {
+        display: none;
+    }
+
+    .role-workspace .role-command-side {
+        display: flex;
+    }
+
+    .role-workspace .release-view-switch > div:first-child {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .role-workspace .release-view-switch-actions {
+        width: 100%;
+    }
+
+    .role-workspace .release-view-switch-actions a {
+        flex: 1;
+        text-align: center;
+    }
+}
+
+/* Keep text on the dark dashboard banner readable after the global typography rules. */
+body.role-workspace .app-content .role-command-header h2 {
+    color: #ffffff !important;
+}
+
+body.role-workspace .app-content .role-command-header p {
+    color: #dbe8f3 !important;
+}
+
+body.role-workspace .app-content .role-command-header .role-command-eyebrow {
+    color: #ff8994;
+}
+
+.role-workspace .role-release-view-switch {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 5px;
+    padding: 4px;
+    border: 1px solid #cbd9e6;
+    border-radius: 10px;
+    background: #eaf1f8;
+}
+
+.role-workspace .role-release-view-switch a {
+    display: inline-flex;
+    min-height: 39px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border-radius: 7px;
+    color: #16324f;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.role-workspace .role-release-view-switch a.active {
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(11, 34, 57, .11);
+    color: var(--workspace-navy);
+}
+
+.role-workspace .role-release-view-switch a:hover,
+.role-workspace .role-release-view-switch a:focus-visible {
+    background: var(--workspace-navy);
+    color: #ffffff;
+}
+
+.role-workspace .role-dashboard-release-card {
+    overflow: hidden;
+    border: 1px solid var(--workspace-line);
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+.role-workspace .role-dashboard-release-head {
+    display: flex;
+    min-height: 70px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--workspace-line);
+}
+
+.role-workspace .role-dashboard-release-head > div {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    min-width: 0;
+}
+
+.role-workspace .role-dashboard-release-head span {
+    color: var(--workspace-red);
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+
+.role-workspace .role-dashboard-release-head h3 {
+    margin: 0;
+    color: var(--workspace-ink) !important;
+    font-size: 17px;
+}
+
+.role-workspace .role-dashboard-release-head small {
+    color: var(--workspace-muted) !important;
+    font-size: 10px !important;
+}
+
+.role-workspace .role-dashboard-month-nav {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 6px;
+}
+
+.role-workspace .role-dashboard-month-nav a {
+    display: inline-grid;
+    min-width: 36px;
+    min-height: 36px;
+    place-items: center;
+    padding: 0 10px;
+    border: 1px solid #ccd9e5;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #314d68;
+    font-size: 11px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.role-workspace .role-dashboard-month-nav a:hover,
+.role-workspace .role-dashboard-month-nav a:focus-visible {
+    border-color: #7da4c5;
+    background: #edf5fb;
+}
+
+.role-workspace .role-dashboard-release-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.role-workspace .role-dashboard-release-table {
+    width: 100%;
+    min-width: 790px;
+    border-collapse: collapse;
+}
+
+.role-workspace .role-dashboard-release-table th,
+.role-workspace .role-dashboard-release-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #e8eef3;
+    color: #263d53;
+    font-size: 11px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.role-workspace .role-dashboard-release-table th {
+    background: #f6f9fb;
+    color: #425b72 !important;
+    font-size: 10px !important;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.role-workspace .role-dashboard-release-table tr:last-child td {
+    border-bottom: 0;
+}
+
+.role-workspace .role-dashboard-release-table tbody tr:hover,
+.role-workspace .role-dashboard-release-table tbody tr.is-selected {
+    background: #f0f7fd;
+}
+
+.role-workspace .role-dashboard-release-table tbody tr.is-selected {
+    box-shadow: inset 3px 0 0 #2877df;
+}
+
+.role-workspace .role-dashboard-date-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #123f65;
+    text-decoration: none;
+}
+
+.role-workspace .role-dashboard-date-link > span,
+.role-workspace .role-dashboard-date-link strong,
+.role-workspace .role-dashboard-date-link small {
+    display: block;
+}
+
+.role-workspace .role-dashboard-date-link strong {
+    color: #173a58 !important;
+    font-size: 11px;
+}
+
+.role-workspace .role-dashboard-date-link small {
+    margin-top: 2px;
+    color: #5c7083 !important;
+    font-size: 9px !important;
+}
+
+.role-workspace .role-dashboard-select-date {
+    display: inline-grid;
+    width: 33px;
+    height: 33px;
+    place-items: center;
+    border: 1px solid #cadce9;
+    border-radius: 8px;
+    background: #f0f6fb;
+    color: #13538a;
+}
+
+.role-workspace .role-dashboard-select-date:hover,
+.role-workspace .role-dashboard-select-date:focus-visible {
+    background: #dcecf9;
+}
+
+.role-workspace .role-dashboard-calendar-weekdays,
+.role-workspace .role-dashboard-calendar-grid {
+    display: grid;
+    min-width: 650px;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.role-workspace .role-dashboard-calendar {
+    overflow-x: auto;
+}
+
+.role-workspace .role-dashboard-calendar-weekdays span {
+    padding: 9px;
+    border-right: 1px solid #e2e9ef;
+    border-bottom: 1px solid #dce5ed;
+    background: #f6f9fb;
+    color: #4c6277;
+    font-size: 10px;
+    font-weight: 800;
+    text-align: center;
+}
+
+.role-workspace .role-dashboard-calendar-weekdays span:last-child {
+    border-right: 0;
+}
+
+.role-workspace .role-dashboard-calendar-day {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 105px;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    border-right: 1px solid #e2e9ef;
+    border-bottom: 1px solid #e2e9ef;
+    background: #ffffff;
+    color: #31485e;
+    text-decoration: none;
+    transition: background-color .16s ease, box-shadow .16s ease;
+}
+
+.role-workspace .role-dashboard-calendar-day:nth-child(7n) {
+    border-right: 0;
+}
+
+.role-workspace .role-dashboard-calendar-day:hover,
+.role-workspace .role-dashboard-calendar-day:focus-visible {
+    z-index: 1;
+    background: #eef6fc;
+    box-shadow: inset 0 0 0 2px #73a3ca;
+}
+
+.role-workspace .role-dashboard-calendar-day.is-selected {
+    background: #eaf4ff;
+    box-shadow: inset 0 0 0 2px #2877df;
+}
+
+.role-workspace .role-dashboard-calendar-day.is-outside-month {
+    background: #f8fafc;
+    opacity: .55;
+}
+
+.role-workspace .role-dashboard-calendar-day.near {
+    background: #fff9eb;
+}
+
+.role-workspace .role-dashboard-calendar-day.full {
+    background: #fff0f2;
+}
+
+.role-workspace .role-dashboard-calendar-day.overridden {
+    background: #f7f2ff;
+}
+
+.role-workspace .role-dashboard-calendar-date {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #263c51;
+    font-size: 11px;
+    font-weight: 850;
+}
+
+.role-workspace .role-dashboard-calendar-date small {
+    color: #087d50 !important;
+    font-size: 8px !important;
+    font-weight: 800 !important;
+}
+
+.role-workspace .role-dashboard-calendar-day > strong {
+    margin-top: auto;
+    color: #173a58 !important;
+    font-size: 17px;
+}
+
+.role-workspace .role-dashboard-calendar-day > small {
+    color: #5b6f83 !important;
+    font-size: 9px !important;
+}
+
+.role-workspace .role-dashboard-calendar-day > b {
+    color: #6e3fb0;
+    font-size: 8px;
+}
+
+.workspace-icon {
+    display: inline-block;
+    flex: 0 0 auto;
+    vertical-align: middle;
+}
+
+.role-workspace .role-table-heading,
+.role-workspace .role-table-value,
+.role-workspace .release-table-heading,
+.role-workspace .release-schedule-table td .release-table-value {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.role-workspace .role-table-heading .workspace-icon,
+.role-workspace .release-table-heading .workspace-icon {
+    color: #476480;
+}
+
+.role-workspace .role-table-value .workspace-icon,
+.role-workspace .release-table-value .workspace-icon {
+    color: #527392;
+}
+
+.role-workspace .role-record-table td,
+.role-workspace .release-schedule-table td {
+    color: #263d53;
+}
+
+.role-workspace .role-action-row small,
+.role-workspace .role-action-empty {
+    color: #52657a;
+}
+
+.role-workspace .role-release-selected-card {
+    padding: 18px;
+    border-color: var(--workspace-line);
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+.role-workspace .role-release-selected-card .release-selected-heading span,
+.role-workspace .role-release-selected-card .release-selected-capacity span {
+    color: #52657a;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.role-workspace .role-release-selected-card .release-selected-heading h3 {
+    color: var(--workspace-ink) !important;
+    font-size: 17px;
+}
+
+.role-workspace .role-release-selected-card .release-selected-count {
+    min-width: 72px;
+    color: #14578d !important;
+    font-size: 13px !important;
+}
+
+.role-workspace .role-release-selected-card .release-selected-capacity > div {
+    min-height: 92px;
+    gap: 4px;
+    padding: 8px 2px;
+    text-align: center;
+}
+
+.role-workspace .role-release-selected-card .release-selected-capacity .workspace-icon {
+    color: #326996;
+}
+
+.role-workspace .role-release-selected-card .release-selected-capacity strong {
+    color: var(--workspace-ink) !important;
+    font-size: 18px;
+}
+
+.role-workspace .role-selected-date-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    margin-top: 10px;
+}
+
+.role-workspace .role-selected-date-nav a {
+    padding: 5px 3px;
+    color: #155985;
+    font-size: 10px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.role-workspace .role-selected-date-nav a:hover,
+.role-workspace .role-selected-date-nav a:focus-visible {
+    text-decoration: underline;
+}
+
+.role-workspace .role-release-selected-card .release-primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.role-workspace .release-schedule-table td > a.release-table-day-link {
+    display: inline-grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 1px solid #cadce9;
+    border-radius: 8px;
+    background: #f0f6fb;
+    color: #13538a;
+}
+
+.role-workspace .release-schedule-table td > a.release-table-day-link:hover {
+    background: #dcecf9;
+}
+
+.role-workspace .release-override-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 12px 0;
+}
+
+.role-workspace .release-override-toolbar .override-action {
+    min-height: 34px;
+    padding: 7px 10px;
+}
+
+@media (max-width: 800px) {
+    .role-workspace .role-release-view-switch {
+        width: 100%;
+    }
+
+    .role-workspace .role-release-view-switch a {
+        flex: 1;
+    }
+
+    .role-workspace .role-dashboard-release-head,
+    .role-workspace .role-dashboard-release-head > div {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .role-workspace .role-dashboard-release-head > div {
+        gap: 3px;
+    }
+}
+
+/* Compact dashboard-style cards for the GRM and GM release calendar. */
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card {
+    --release-tone: #2563eb;
+    --release-tone-bg: #eff6ff;
+    position: relative;
+    min-height: 76px;
+    gap: 10px;
+    padding: 12px;
+    overflow: hidden;
+    border-color: var(--workspace-line);
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card::after,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card::after {
+    position: absolute;
+    top: 0;
+    bottom: auto;
+    left: 12px;
+    width: 34px;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--release-tone);
+    content: "";
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card.green,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card.green {
+    --release-tone: #10a66a;
+    --release-tone-bg: #ecfdf5;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card.red,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card.red {
+    --release-tone: #e52b42;
+    --release-tone-bg: #fff1f2;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card.purple,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card.purple {
+    --release-tone: #7c3aed;
+    --release-tone-bg: #f5f3ff;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card.orange,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card.orange {
+    --release-tone: #f59e0b;
+    --release-tone-bg: #fff7ed;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-symbol,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-symbol {
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--release-tone-bg);
+    color: var(--release-tone);
+    font-size: 9px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card > div > span,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card > div > span {
+    color: #52657a;
+    font-size: 10px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card strong,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card strong {
+    margin-top: 3px;
+    color: var(--release-tone);
+    font-size: 20px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .release-summary-card small,
+body.role-workspace .release-calendar-page.gm-release-calendar .release-summary-card small {
+    margin-top: 4px;
+    color: #64748b;
+    font-size: 9px !important;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar a.release-summary-card:hover,
+body.role-workspace .release-calendar-page.grm-release-calendar a.release-summary-card:focus-visible,
+body.role-workspace .release-calendar-page.gm-release-calendar a.release-summary-card:hover,
+body.role-workspace .release-calendar-page.gm-release-calendar a.release-summary-card:focus-visible {
+    transform: translateY(-2px);
+    border-color: var(--release-tone);
+    box-shadow: 0 8px 22px rgba(15, 35, 60, .1);
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-day-workspace,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-day-workspace {
+    border-color: var(--workspace-line);
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-day-header,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-day-header {
+    padding: 16px 18px;
+    background: #ffffff;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-day-header h3,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-day-header h3 {
+    font-size: 16px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-day-header p,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-day-header p {
+    font-size: 10px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-grid,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-grid {
+    gap: 10px;
+    padding: 12px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-card,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-card {
+    position: relative;
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 10px;
+    padding: 11px;
+    border-color: var(--workspace-line);
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(13, 40, 65, .045);
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-card::after,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-card::after {
+    position: absolute;
+    top: 0;
+    left: 12px;
+    width: 34px;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--workspace-red);
+    content: "";
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-image,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-image {
+    min-height: 148px;
+    border-radius: 10px;
+    background: #f3f6f9;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-image img,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-image img {
+    max-width: 94px;
+    max-height: 108px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-day-header > div:first-child > span,
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-title > div > span,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-day-header > div:first-child > span,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-title > div > span {
+    font-size: 8px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-title h4,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-title h4 {
+    font-size: 14px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-title p,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-title p {
+    font-size: 9px;
+}
+
+body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-facts > div,
+body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-facts > div {
+    min-height: 44px;
+    border-radius: 9px;
+}
+
+@media (max-width: 800px) {
+    body.role-workspace .release-calendar-page.grm-release-calendar .role-release-day-header,
+    body.role-workspace .release-calendar-page.gm-release-calendar .role-release-day-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-card,
+    body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-card {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    body.role-workspace .release-calendar-page.grm-release-calendar .role-release-request-image,
+    body.role-workspace .release-calendar-page.gm-release-calendar .role-release-request-image {
+        min-height: 140px;
+    }
+}
+
+/* Release Queue Number Badge */
+.dashboard-release-queue-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #0e2a44;
+    color: #ffffff;
+    font-size: 8.5px;
+    font-weight: 800;
+    line-height: 1.2;
+    white-space: nowrap;
+    letter-spacing: .02em;
+    vertical-align: middle;
+}
+
+.dashboard-release-queue-number.is-tbd {
+    background: #d97706;
+    color: #ffffff;
+}
+
+.grm-queue-badge-line {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 3px;
+    line-height: 1;
+}
+
+.role-release-card-kicker-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 2px;
+}
+
+.filter-print-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 38px;
+    height: 38px;
+    padding: 0 14px;
+    border: 1px solid #0f172a;
+    border-radius: 6px;
+    background: #0f172a;
+    color: #ffffff !important;
+    font-size: 11px;
+    font-weight: 750;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all .15s ease;
+}
+
+.filter-print-button:hover {
+    background: #1e293b;
+    border-color: #1e293b;
+    color: #ffffff !important;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 5px rgba(15, 23, 42, .12);
+}
+
+.filter-print-button svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+}

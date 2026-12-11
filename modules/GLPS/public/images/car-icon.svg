@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" width="100%" height="100%" role="img" aria-label="Vehicle icon">
+  <defs>
+    <linearGradient id="glpsCarBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="55%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="glpsCarGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="glpsCarRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="glpsCarShadow" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Ground contact shadow -->
+  <ellipse cx="80" cy="69" rx="66" ry="4" fill="#0f172a" opacity="0.25"/>
+
+  <!-- Main Vehicle Silhouette & Body -->
+  <g filter="url(#glpsCarShadow)">
+    <!-- Car body profile -->
+    <path d="M 16 54 
+             C 17 50, 20 47, 24 47 
+             L 32 47 
+             C 34 38, 41 32, 50 32 
+             C 59 32, 66 38, 68 47 
+             L 100 47 
+             C 102 38, 109 32, 118 32 
+             C 127 32, 134 38, 136 47 
+             L 146 47 
+             C 151 47, 153 50, 151 55 
+             C 149 59, 144 61, 137 61 
+             L 22 61 
+             C 17 61, 14 58, 16 54 Z"
+          fill="#1e293b"/>
+
+    <path d="M 16 52 
+             C 16 48, 20 44, 26 43 
+             L 42 38 
+             L 58 23 
+             C 63 18, 70 17, 78 17 
+             L 104 17 
+             C 114 17, 120 21, 124 27 
+             L 137 38 
+             L 147 41 
+             C 152 43, 154 47, 151 52 
+             L 148 56 
+             L 135 56 
+             C 133 46, 126 40, 118 40 
+             C 110 40, 103 46, 101 56 
+             L 67 56 
+             C 65 46, 58 40, 50 40 
+             C 42 40, 35 46, 33 56 
+             L 20 56 
+             C 16 56, 15 54, 16 52 Z" 
+          fill="url(#glpsCarBody)"/>
+
+    <!-- Roof and Cabin Windows -->
+    <!-- Rear side window -->
+    <path d="M 62 25 
+             L 74 25 
+             L 74 38 
+             L 46 38 
+             Z" 
+          fill="url(#glpsCarGlass)" opacity="0.9"/>
+
+    <!-- Front side window -->
+    <path d="M 78 25 
+             L 102 25 
+             C 109 25, 115 28, 118 33 
+             L 122 38 
+             L 78 38 
+             Z" 
+          fill="url(#glpsCarGlass)" opacity="0.9"/>
+
+    <!-- B-pillar separator -->
+    <line x1="76" y1="23" x2="76" y2="39" stroke="#334155" stroke-width="2.5"/>
+
+    <!-- Side mirror -->
+    <path d="M 116 35 C 118 33, 123 34, 124 37 C 124 39, 120 40, 117 39 Z" fill="#334155"/>
+
+    <!-- Character lines / Door outlines -->
+    <path d="M 44 43 L 140 43" stroke="#64748b" stroke-width="1" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 75 39 L 75 54" stroke="#334155" stroke-width="1.2" opacity="0.7"/>
+    <path d="M 104 39 L 102 54" stroke="#334155" stroke-width="1.2" opacity="0.7"/>
+
+    <!-- Door handles -->
+    <rect x="80" y="42" width="7" height="2" rx="1" fill="#cbd5e1" opacity="0.8"/>
+    <rect x="107" y="42" width="7" height="2" rx="1" fill="#cbd5e1" opacity="0.8"/>
+
+    <!-- Headlight (Front right) -->
+    <path d="M 143 43 L 149 44 C 151 46, 149 48, 146 48 L 141 47 Z" fill="#38bdf8" opacity="0.9"/>
+
+    <!-- Taillight (Rear left) -->
+    <path d="M 18 45 C 16 47, 17 50, 20 50 L 22 47 Z" fill="#ef4444" opacity="0.95"/>
+  </g>
+
+  <!-- Wheels -->
+  <!-- Rear Wheel -->
+  <g>
+    <circle cx="50" cy="55" r="14" fill="#0f172a"/>
+    <circle cx="50" cy="55" r="9" fill="url(#glpsCarRim)"/>
+    <circle cx="50" cy="55" r="4" fill="#334155"/>
+    <circle cx="50" cy="55" r="1.5" fill="#f8fafc"/>
+    <!-- Rim Spokes -->
+    <line x1="50" y1="47" x2="50" y2="63" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="42" y1="55" x2="58" y2="55" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="44" y1="49" x2="56" y2="61" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="44" y1="61" x2="56" y2="49" stroke="#64748b" stroke-width="1.2"/>
+  </g>
+
+  <!-- Front Wheel -->
+  <g>
+    <circle cx="118" cy="55" r="14" fill="#0f172a"/>
+    <circle cx="118" cy="55" r="9" fill="url(#glpsCarRim)"/>
+    <circle cx="118" cy="55" r="4" fill="#334155"/>
+    <circle cx="118" cy="55" r="1.5" fill="#f8fafc"/>
+    <!-- Rim Spokes -->
+    <line x1="118" y1="47" x2="118" y2="63" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="110" y1="55" x2="126" y2="55" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="112" y1="49" x2="124" y2="61" stroke="#64748b" stroke-width="1.2"/>
+    <line x1="112" y1="61" x2="124" y2="49" stroke="#64748b" stroke-width="1.2"/>
+  </g>
+</svg>

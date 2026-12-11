@@ -1,0 +1,147 @@
+﻿[
+    {
+        "model":  "VF 3",
+        "id":  "EI13_2024_GI10P",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc",
+                       "Summer Yellow",
+                       "Zenith Grey",
+                       "Urban Mint"
+                   ],
+        "variants":  [
+                         "VF 3"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EI13__2024_edition=GI10P\u0026pid=EI13_2024\u0026quantity=1"
+    },
+    {
+        "model":  "VF 5",
+        "id":  "EA15_2023_GA12P",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc",
+                       "Zenith Grey"
+                   ],
+        "variants":  [
+                         "VF 5",
+                         "Herio Green"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EA15__2023_edition=GA12P\u0026pid=EA15_2023\u0026quantity=1"
+    },
+    {
+        "model":  "Herio Green",
+        "id":  "EA15_2023_GA1XP",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc"
+                   ],
+        "variants":  [
+                         "VF 5",
+                         "Herio Green"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EA15__2023_edition=GA1XP\u0026pid=EA15_2023\u0026quantity=1"
+    },
+    {
+        "model":  "VF 6",
+        "id":  "EB15_2023_CB10P",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc",
+                       "Zenith Grey",
+                       "Urban Mint"
+                   ],
+        "variants":  [
+                         "VF 6 Eco",
+                         "VF 6 Plus"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EB15__2023_edition=CB10P\u0026pid=EB15_2023\u0026quantity=1"
+    },
+    {
+        "model":  "VF 6",
+        "id":  "EB15_2023_CB12P",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc",
+                       "Zenith Grey",
+                       "Urban Mint"
+                   ],
+        "variants":  [
+                         "VF 6 Eco",
+                         "VF 6 Plus"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EB15__2023_edition=CB12P\u0026pid=EB15_2023\u0026quantity=1"
+    },
+    {
+        "model":  "VF 7",
+        "id":  "EC15_2023_GC15P",
+        "available":  true,
+        "colors":  [
+                       "Jet Black",
+                       "Zenith Grey",
+                       "Infinity Blanc"
+                   ],
+        "variants":  [
+                         "VF 7 Eco",
+                         "VF 7 Plus"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC15__2023_edition=GC15P\u0026pid=EC15_2023\u0026quantity=1"
+    },
+    {
+        "model":  "VF 7",
+        "id":  "EC15_2023_GC12P",
+        "available":  true,
+        "colors":  [
+                       "Jet Black",
+                       "Zenith Grey",
+                       "Infinity Blanc"
+                   ],
+        "variants":  [
+                         "VF 7 Eco",
+                         "VF 7 Plus"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC15__2023_edition=GC12P\u0026pid=EC15_2023\u0026quantity=1"
+    },
+    {
+        "model":  "VF 9",
+        "id":  "PE1U_2023_NE33P",
+        "available":  true,
+        "colors":  [
+                       "Jet Black",
+                       "Infinity Blanc",
+                       "Deep Ocean"
+                   ],
+        "variants":  [
+                         "VF 9 Plus"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_PE1U__2023_edition=NE33P\u0026pid=PE1U_2023\u0026quantity=1"
+    },
+    {
+        "model":  "Limo Green",
+        "id":  "EC1V_2025_SL1VP",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc",
+                       "Jet Black",
+                       "Desat Silver"
+                   ],
+        "variants":  [
+                         "VF MPV 7",
+                         "Limo Green"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1VP\u0026pid=EC1V_2025\u0026quantity=1"
+    },
+    {
+        "model":  "VF MPV 7",
+        "id":  "EC1V_2025_SL1WP",
+        "available":  true,
+        "colors":  [
+                       "Infinity Blanc",
+                       "Jet Black"
+                   ],
+        "variants":  [
+                         "VF MPV 7",
+                         "Limo Green"
+                     ],
+        "source":  "https://shop.vinfastauto.ph/on/demandware.store/Sites-Vinfast-PH-Site/en_PH/Product-Variation?dwvar_EC1V__2025_edition=SL1WP\u0026pid=EC1V_2025\u0026quantity=1"
+    }
+]

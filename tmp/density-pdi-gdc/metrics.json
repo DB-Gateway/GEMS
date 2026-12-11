@@ -1,0 +1,266 @@
+[
+  {
+    "module": "gdc",
+    "name": "desktop",
+    "before": {
+      "viewport": 1440,
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 675,
+      "metricHeight": 148,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 1440,
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 597,
+      "metricHeight": 119,
+      "labelFont": "14px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "gdc",
+    "name": "laptop",
+    "before": {
+      "viewport": 1024,
+      "width": 1009,
+      "height": 1045,
+      "contentHeight": 979,
+      "metricHeight": 421,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 1024,
+      "width": 1009,
+      "height": 793,
+      "contentHeight": 727,
+      "metricHeight": 216,
+      "labelFont": "14px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "gdc",
+    "name": "mobile",
+    "before": {
+      "viewport": 390,
+      "width": 375,
+      "height": 1773,
+      "contentHeight": 1707,
+      "metricHeight": 856,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 390,
+      "width": 375,
+      "height": 1232,
+      "contentHeight": 1166,
+      "metricHeight": 351,
+      "labelFont": "14px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "gdc",
+    "name": "small-mobile",
+    "before": {
+      "viewport": 320,
+      "width": 320,
+      "height": 1810,
+      "contentHeight": 1744,
+      "metricHeight": 856,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 320,
+      "width": 320,
+      "height": 1276,
+      "contentHeight": 1210,
+      "metricHeight": 366,
+      "labelFont": "14px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi",
+    "name": "desktop",
+    "before": {
+      "viewport": 1440,
+      "width": 1425,
+      "height": 976,
+      "contentHeight": 822,
+      "metricHeight": 116,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 1440,
+      "width": 1425,
+      "height": 957,
+      "contentHeight": 833,
+      "metricHeight": 122,
+      "labelFont": "13px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi",
+    "name": "laptop",
+    "before": {
+      "viewport": 1024,
+      "width": 1009,
+      "height": 1779,
+      "contentHeight": 1640,
+      "metricHeight": 372,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 1024,
+      "width": 1009,
+      "height": 1531,
+      "contentHeight": 1405,
+      "metricHeight": 219,
+      "labelFont": "13px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi",
+    "name": "mobile",
+    "before": {
+      "viewport": 390,
+      "width": 375,
+      "height": 2006,
+      "contentHeight": 1855,
+      "metricHeight": 484,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 390,
+      "width": 375,
+      "height": 1924,
+      "contentHeight": 1777,
+      "metricHeight": 421,
+      "labelFont": "13px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi",
+    "name": "small-mobile",
+    "before": {
+      "viewport": 320,
+      "width": 305,
+      "height": 2020,
+      "contentHeight": 1869,
+      "metricHeight": 484,
+      "labelFont": "12px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 320,
+      "width": 305,
+      "height": 1937,
+      "contentHeight": 1790,
+      "metricHeight": 435,
+      "labelFont": "13px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi-admin",
+    "name": "desktop",
+    "before": {
+      "viewport": 1440,
+      "width": 1425,
+      "height": 1748,
+      "contentHeight": 1632,
+      "metricHeight": 73,
+      "labelFont": "9px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 1440,
+      "width": 1425,
+      "height": 1410,
+      "contentHeight": 1294,
+      "metricHeight": 133,
+      "labelFont": "12px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi-admin",
+    "name": "laptop",
+    "before": {
+      "viewport": 1024,
+      "width": 1009,
+      "height": 3004,
+      "contentHeight": 2888,
+      "metricHeight": 349,
+      "labelFont": "8px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 1024,
+      "width": 1009,
+      "height": 2833,
+      "contentHeight": 2717,
+      "metricHeight": 285,
+      "labelFont": "12px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi-admin",
+    "name": "mobile",
+    "before": {
+      "viewport": 390,
+      "width": 375,
+      "height": 3557,
+      "contentHeight": 3411,
+      "metricHeight": 616,
+      "labelFont": "8px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 390,
+      "width": 375,
+      "height": 3297,
+      "contentHeight": 3151,
+      "metricHeight": 397,
+      "labelFont": "12px",
+      "stylesheetLoaded": true
+    }
+  },
+  {
+    "module": "pdi-admin",
+    "name": "small-mobile",
+    "before": {
+      "viewport": 320,
+      "width": 305,
+      "height": 3686,
+      "contentHeight": 3540,
+      "metricHeight": 616,
+      "labelFont": "8px",
+      "stylesheetLoaded": false
+    },
+    "after": {
+      "viewport": 320,
+      "width": 305,
+      "height": 3461,
+      "contentHeight": 3315,
+      "metricHeight": 475,
+      "labelFont": "12px",
+      "stylesheetLoaded": true
+    }
+  }
+]

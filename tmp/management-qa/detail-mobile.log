@@ -1,0 +1,7 @@
+﻿chrome.exe : 101925 bytes written to file C:\xampp\htdocs\JR-files\GETMS - Module\tmp\management-qa\detail-mobile.png
+At C:\xampp\htdocs\JR-files\GETMS - Module\tmp\management-qa\capture.ps1:13 char:1
++ & 'C:/Program Files/Google/Chrome/Application/chrome.exe' --headless  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (101925 bytes wr...tail-mobile.png:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

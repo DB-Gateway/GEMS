@@ -1,0 +1,964 @@
+TAP version 13
+# Subtest: another dropdown in the same selected group moves the existing composer and keeps entered values
+not ok 1 - another dropdown in the same selected group moves the existing composer and keeps entered values
+  ---
+  duration_ms: 25.3629
+  type: 'test'
+  location: 'C:\\xampp\\htdocs\\JR-files\\GLPS\\tests\\JavaScript\\.drag-drop-baseline-check.test.mjs:189:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected "actual" to be reference-equal to "expected":
+    + actual - expected
+    ... Skipped lines
+    
+      <ref *5> Element [EventTarget] {
+        Symbol(events.maxEventTargetListeners): 10,
+        Symbol(events.maxEventTargetListenersWarned): false,
+        Symbol(kEvents): undefined,
+        Symbol(kHandlers): undefined,
+    +   attributes: {
+    +     'data-export-content-ignore': '',
+    +     'data-row-composer': ''
+    +   },
+    -   attributes: {},
+        checked: false,
+        children: [
+    +     <ref *4> Element [EventTarget] {
+    -     <ref *1> Element [EventTarget] {
+            Symbol(events.maxEventTargetListeners): 10,
+            Symbol(events.maxEventTargetListenersWarned): false,
+    +       Symbol(kEvents): undefined,
+    -       Symbol(kEvents): SafeMap(1) {
+    -         'click' => <ref *6> {
+    -           next: Listener {
+    -             callback: [Function (anonymous)],
+    -             flags: 0,
+    -             listener: [Function (anonymous)],
+    -             next: undefined,
+    -             previous: [Circular *6]
+    -           },
+    -           resistStopPropagation: false,
+    -           size: 1
+    -         }
+    -       },
+            Symbol(kHandlers): undefined,
+            attributes: {},
+            checked: false,
+            children: [
+    +         <ref *3> Element [EventTarget] {
+    -         Element [EventTarget] {
+                Symbol(events.maxEventTargetListeners): 10,
+                Symbol(events.maxEventTargetListenersWarned): false,
+    +           Symbol(kEvents): undefined,
+    -           Symbol(kEvents): SafeMap(1) {
+    -             'change' => <ref *3> {
+    -               next: <ref *2> Listener {
+    -                 callback: [Function (anonymous)],
+    -                 flags: 0,
+    -                 listener: [Function (anonymous)],
+    -                 next: Listener {
+    -                   callback: [Function (anonymous)],
+    -                   flags: 0,
+    -                   listener: [Function (anonymous)],
+    -                   next: undefined,
+    -                   previous: [Circular *2]
+    -                 },
+    -                 previous: [Circular *3]
+    -               },
+    -               resistStopPropagation: false,
+    -               size: 2
+    -             }
+    -           },
+                Symbol(kHandlers): undefined,
+                attributes: {},
+                checked: false,
+    +           children: [
+    +             <ref *1> Element [EventTarget] {
+    +               Symbol(events.maxEventTargetListeners): 10,
+    +               Symbol(events.maxEventTargetListenersWarned): false,
+    +               Symbol(kEvents): undefined,
+    +               Symbol(kHandlers): undefined,
+    +               attributes: {},
+    +               checked: false,
+    +               children: [
+    +                 Element [EventTarget] {
+    +                   Symbol(events.maxEventTargetListeners): 10,
+    +                   Symbol(events.maxEventTargetListenersWarned): false,
+    +                   Symbol(kEvents): SafeMap(1) {
+    +                     'click' => <ref *2> {
+    +                       next: Listener {
+    +                         callback: [Function: closeComposer],
+    +                         flags: 0,
+    +                         listener: [Function: closeComposer],
+    +                         next: undefined,
+    +                         previous: [Circular *2]
+    +                       },
+    +                       resistStopPropagation: false,
+    +                       size: 1
+    +                     }
+    +                   },
+    +                   Symbol(kHandlers): undefined,
+    +                   attributes: {},
+    +                   checked: false,
+    +                   children: [],
+    +                   classList: {
+    +                     add: [Function: add],
+    +                     contains: [Function: contains],
+    +                     remove: [Function: remove],
+    +                     toggle: [Function: toggle]
+    +                   },
+    +                   dataset: {
+    +                     cancelRequestComposer: ''
+    +                   },
+    +                   disabled: false,
+    +                   hidden: false,
+    +                   parent: [Circular *1],
+    +                   style: {
+    +                     setProperty: [Function: setProperty]
+    +                   },
+    +                   tag: 'a'
+    +                 },
+    +                 Element [EventTarget] {
+    +                   Symbol(events.maxEventTargetListeners): 10,
+    +                   Symbol(events.maxEventTargetListenersWarned): false,
+    +                   Symbol(kEvents): undefined,
+    +                   Symbol(kHandlers): undefined,
+    +                   attributes: {},
+    +                   checked: false,
+    +                   children: [],
+    +                   classList: {
+    +                     add: [Function: add],
+    +                     contains: [Function: contains],
+    +                     remove: [Function: remove],
+    +                     toggle: [Function: toggle]
+    +                   },
+    +                   dataset: {},
+    +                   disabled: false,
+    +                   focused: true,
+    +                   hidden: false,
+    +                   id: 'composerRequestedDate',
+    +                   parent: [Circular *1],
+    +                   style: {
+    +                     setProperty: [Function: setProperty]
+    +                   },
+    +                   tag: 'input',
+    +                   value: '2026-11-01'
+    +                 },
+    +                 Element [EventTarget] {
+    +                   Symbol(events.maxEventTargetListeners): 10,
+    +                   Symbol(events.maxEventTargetListenersWarned): false,
+    +                   Symbol(kEvents): undefined,
+    +                   Symbol(kHandlers): undefined,
+    +                   attributes: {},
+    +                   checked: false,
+    +                   children: [],
+    +                   classList: {
+    +                     add: [Function: add],
+    +                     contains: [Function: contains],
+    +                     remove: [Function: remove],
+    +                     toggle: [Function: toggle]
+    +                   },
+    +                   dataset: {},
+    +                   disabled: false,
+    +                   hidden: false,
+    +                   name: 'record_ids[]',
+    +                   parent: [Circular *1],
+    +                   style: {
+    +                     setProperty: [Function: setProperty]
+    +                   },
+    +                   tag: 'input',
+    +                   value: '1'
+    +                 },
+    +                 Element [EventTarget] {
+    +                   Symbol(events.maxEventTargetListeners): 10,
+    +                   Symbol(events.maxEventTargetListenersWarned): false,
+    +                   Symbol(kEvents): undefined,
+    +                   Symbol(kHandlers): undefined,
+    +                   attributes: {},
+    +                   checked: false,
+    +                   children: [],
+    +                   classList: {
+    +                     add: [Function: add],
+    +                     contains: [Function: contains],
+    +                     remove: [Function: remove],
+    +                     toggle: [Function: toggle]
+    +                   },
+    +                   dataset: {},
+    +                   disabled: false,
+    +                   hidden: false,
+    +                   name: 'record_ids[]',
+    +                   parent: [Circular *1],
+    +                   style: {
+    +                     setProperty: [Function: setProperty]
+    +                   },
+    +                   tag: 'input',
+    +                   value: '3'
+    +                 }
+    +               ],
+    +               classList: {
+    +                 add: [Function: add],
+    +                 contains: [Function: contains],
+    +                 remove: [Function: remove],
+    +                 toggle: [Function: toggle]
+    -           children: [],
+    -           classList: {
+    -             add: [Function: add],
+    -             contains: [Function: contains],
+    -             remove: [Function: remove],
+    -             toggle: [Function: toggle]
+    -           },
+    -           dataset: {
+    -             area: 'NCR',
+    -             branch: 'HONDA MAKATI',
+    -             brand: 'HONDA',
+    -             composeType: 'registration',
+    -             unitSelect: ''
+    -           },
+    -           disabled: false,
+    -           hidden: false,
+    -           parent: [Circular *1],
+    -           style: {
+    -             setProperty: [Function: setProperty]
+    -           },
+    -           tag: 'input',
+    -           value: '2'
+    -         },
+    -         Element [EventTarget] {
+    -           Symbol(events.maxEventTargetListeners): 10,
+    -           Symbol(events.maxEventTargetListenersWarned): false,
+    -           Symbol(kEvents): SafeMap(1) {
+    -             'click' => <ref *4> {
+    -               next: Listener {
+    -                 callback: [Function (anonymous)],
+    -                 flags: 0,
+    -                 listener: [Function (anonymous)],
+    -                 next: undefined,
+    -                 previous: [Circular *4]
+                    },
+    +               dataset: {
+    +                 composeType: 'registration',
+    +                 requestComposer: ''
+    +               },
+    +               disabled: false,
+    +               hidden: false,
+    +               parent: [Circular *3],
+    +               style: {
+    +                 setProperty: [Function: setProperty]
+    +               },
+    +               tag: 'form'
+    -               resistStopPropagation: false,
+    -               size: 1
+                  }
+    +           ],
+    -           },
+    -           Symbol(kHandlers): undefined,
+    -           attributes: {},
+    -           checked: false,
+    -           children: [],
+                classList: {
+                  add: [Function: add],
+                  contains: [Function: contains],
+                  remove: [Function: remove],
+                  toggle: [Function: toggle]
+                },
+    +           className: 'unified-row-composer-content',
+    +           dataset: {},
+    -           dataset: {
+    -             composeRequest: '',
+    -             composeType: 'registration'
+    -           },
+                disabled: false,
+                hidden: false,
+    +           parent: [Circular *4],
+    -           href: 'http://localhost/lto?search=Customer&compose_record=2&compose_type=registration',
+    -           parent: [Circular *1],
+                style: {
+                  setProperty: [Function: setProperty]
+                },
+    +           tag: 'div'
+    -           tag: 'a'
+              }
+            ],
+            classList: {
+              add: [Function: add],
+              contains: [Function: contains],
+    ...
+            },
+    +       colSpan: 2,
+    -       className: '',
+    -       dataset: {
+    -         unitSelectionCell: ''
+    -       },
+    -       disabled: false,
+    -       hidden: false,
+    -       parent: [Circular *5],
+    -       style: {
+    -         setProperty: [Function: setProperty]
+    -       },
+    -       tag: 'td',
+    -       title: ''
+    -     },
+    -     Element [EventTarget] {
+    -       Symbol(events.maxEventTargetListeners): 10,
+    -       Symbol(events.maxEventTargetListenersWarned): false,
+    -       Symbol(kEvents): undefined,
+    -       Symbol(kHandlers): undefined,
+    -       attributes: {},
+    -       checked: false,
+    -       children: [],
+    -       classList: {
+    -         add: [Function: add],
+    -         contains: [Function: contains],
+    -         remove: [Function: remove],
+    -         toggle: [Function: toggle]
+    -       },
+            dataset: {},
+            disabled: false,
+            hidden: false,
+            parent: [Circular *5],
+            style: {
+    ...
+        },
+    +   className: 'unified-row-composer',
+    -   className: '',
+        dataset: {
+    +     exportContentIgnore: '',
+    +     rowComposer: ''
+    -     recordId: '2',
+    -     rowKind: 'unit'
+        },
+        disabled: false,
+    +   hidden: true,
+    +   id: 'unitRequestComposer',
+    +   parent: <ref *12> Element [EventTarget] {
+    -   hidden: false,
+    -   parent: <ref *13> Element [EventTarget] {
+          Symbol(events.maxEventTargetListeners): 10,
+          Symbol(events.maxEventTargetListenersWarned): false,
+          Symbol(kEvents): undefined,
+          Symbol(kHandlers): undefined,
+          attributes: {},
+          checked: false,
+          children: [
+    +       <ref *10> Element [EventTarget] {
+    -       <ref *11> Element [EventTarget] {
+              Symbol(events.maxEventTargetListeners): 10,
+              Symbol(events.maxEventTargetListenersWarned): false,
+              Symbol(kEvents): undefined,
+              Symbol(kHandlers): undefined,
+              attributes: {},
+              checked: false,
+              children: [
+    +           <ref *6> Element [EventTarget] {
+    -           <ref *7> Element [EventTarget] {
+                  Symbol(events.maxEventTargetListeners): 10,
+                  Symbol(events.maxEventTargetListenersWarned): false,
+                  Symbol(kEvents): SafeMap(1) {
+    +               'click' => <ref *11> {
+    -               'click' => <ref *12> {
+                      next: Listener {
+                        callback: [Function (anonymous)],
+                        flags: 0,
+                        listener: [Function (anonymous)],
+                        next: undefined,
+    +                   previous: [Circular *11]
+    -                   previous: [Circular *12]
+                      },
+                      resistStopPropagation: false,
+                      size: 1
+                    }
+                  },
+    ...
+                      Symbol(kEvents): SafeMap(1) {
+    +                   'change' => <ref *8> {
+    +                     next: <ref *7> Listener {
+    -                   'change' => <ref *9> {
+    -                     next: <ref *8> Listener {
+                            callback: [Function (anonymous)],
+                            flags: 0,
+                            listener: [Function (anonymous)],
+                            next: Listener {
+                              callback: [Function (anonymous)],
+    ...
+                              next: undefined,
+    +                         previous: [Circular *7]
+    -                         previous: [Circular *8]
+                            },
+    +                       previous: [Circular *8]
+    -                       previous: [Circular *9]
+                          },
+                          resistStopPropagation: false,
+                          size: 2
+                        }
+                      },
+    ...
+                      hidden: false,
+    +                 parent: [Circular *6],
+    -                 parent: [Circular *7],
+                      style: {
+                        setProperty: [Function: setProperty]
+                      },
+                      tag: 'input',
+                      value: '1'
+    ...
+                      Symbol(kEvents): SafeMap(1) {
+    +                   'click' => <ref *9> {
+    -                   'click' => <ref *10> {
+                          next: Listener {
+                            callback: [Function (anonymous)],
+                            flags: 0,
+                            listener: [Function (anonymous)],
+                            next: undefined,
+    +                       previous: [Circular *9]
+    -                       previous: [Circular *10]
+                          },
+                          resistStopPropagation: false,
+                          size: 1
+                        }
+                      },
+    ...
+                      href: 'http://localhost/lto?search=Customer&compose_record=1&compose_type=registration',
+    +                 parent: [Circular *6],
+    -                 parent: [Circular *7],
+                      style: {
+                        setProperty: [Function: setProperty]
+                      },
+                      tag: 'a'
+                    }
+    ...
+                  hidden: false,
+    +             parent: [Circular *10],
+    -             parent: [Circular *11],
+                  style: {
+                    setProperty: [Function: setProperty]
+                  },
+                  tag: 'td',
+                  title: ''
+    ...
+                  hidden: false,
+    +             parent: [Circular *10],
+    -             parent: [Circular *11],
+                  style: {
+                    setProperty: [Function: setProperty]
+                  },
+                  tag: 'td'
+                }
+    ...
+              hidden: false,
+    +         parent: [Circular *12],
+    -         parent: [Circular *13],
+              style: {
+                setProperty: [Function: setProperty]
+              },
+              tag: 'tr'
+            },
+    +       <ref *17> Element [EventTarget] {
+    -       [Circular *5],
+    -       <ref *18> Element [EventTarget] {
+              Symbol(events.maxEventTargetListeners): 10,
+              Symbol(events.maxEventTargetListenersWarned): false,
+              Symbol(kEvents): undefined,
+              Symbol(kHandlers): undefined,
+              attributes: {},
+              checked: false,
+              children: [
+    +           <ref *13> Element [EventTarget] {
+    -           <ref *14> Element [EventTarget] {
+                  Symbol(events.maxEventTargetListeners): 10,
+                  Symbol(events.maxEventTargetListenersWarned): false,
+                  Symbol(kEvents): SafeMap(1) {
+    +               'click' => <ref *18> {
+    -               'click' => <ref *19> {
+                      next: Listener {
+                        callback: [Function (anonymous)],
+                        flags: 0,
+                        listener: [Function (anonymous)],
+                        next: undefined,
+    +                   previous: [Circular *18]
+    -                   previous: [Circular *19]
+                      },
+                      resistStopPropagation: false,
+                      size: 1
+                    }
+                  },
+    ...
+                      Symbol(kEvents): SafeMap(1) {
+    +                   'change' => <ref *15> {
+    +                     next: <ref *14> Listener {
+    -                   'change' => <ref *16> {
+    -                     next: <ref *15> Listener {
+                            callback: [Function (anonymous)],
+                            flags: 0,
+                            listener: [Function (anonymous)],
+                            next: Listener {
+                              callback: [Function (anonymous)],
+    ...
+                              next: undefined,
+    +                         previous: [Circular *14]
+    -                         previous: [Circular *15]
+                            },
+    +                       previous: [Circular *15]
+    -                       previous: [Circular *16]
+                          },
+                          resistStopPropagation: false,
+                          size: 2
+                        }
+                      },
+                      Symbol(kHandlers): undefined,
+                      attributes: {},
+    +                 checked: false,
+    -                 checked: true,
+                      children: [],
+                      classList: {
+                        add: [Function: add],
+                        contains: [Function: contains],
+                        remove: [Function: remove],
+    ...
+                      hidden: false,
+    +                 parent: [Circular *13],
+    -                 parent: [Circular *14],
+                      style: {
+                        setProperty: [Function: setProperty]
+                      },
+                      tag: 'input',
+    +                 value: '2'
+    -                 value: '3'
+                    },
+                    Element [EventTarget] {
+                      Symbol(events.maxEventTargetListeners): 10,
+                      Symbol(events.maxEventTargetListenersWarned): false,
+                      Symbol(kEvents): SafeMap(1) {
+    +                   'click' => <ref *16> {
+    -                   'click' => <ref *17> {
+                          next: Listener {
+                            callback: [Function (anonymous)],
+                            flags: 0,
+                            listener: [Function (anonymous)],
+                            next: undefined,
+    +                       previous: [Circular *16]
+    -                       previous: [Circular *17]
+                          },
+                          resistStopPropagation: false,
+                          size: 1
+                        }
+                      },
+                      Symbol(kHandlers): undefined,
+    +                 attributes: {},
+    -                 attributes: {
+    -                   'aria-expanded': 'false'
+    -                 },
+                      checked: false,
+                      children: [],
+                      classList: {
+                        add: [Function: add],
+                        contains: [Function: contains],
+    ...
+                      hidden: false,
+    +                 href: 'http://localhost/lto?search=Customer&compose_record=2&compose_type=registration',
+    +                 parent: [Circular *13],
+    -                 href: 'http://localhost/lto?search=Customer&compose_record=3&compose_type=registration',
+    -                 parent: [Circular *14],
+                      style: {
+                        setProperty: [Function: setProperty]
+                      },
+                      tag: 'a'
+                    }
+    ...
+                  hidden: false,
+    +             parent: [Circular *17],
+    -             parent: [Circular *18],
+                  style: {
+                    setProperty: [Function: setProperty]
+                  },
+                  tag: 'td',
+                  title: ''
+    ...
+                  hidden: false,
+    +             parent: [Circular *17],
+    -             parent: [Circular *18],
+                  style: {
+                    setProperty: [Function: setProperty]
+                  },
+                  tag: 'td'
+                }
+    ...
+              },
+    +         className: '',
+    -         className: 'rfp-selected-row',
+              dataset: {
+    +           recordId: '2',
+    -           recordId: '3',
+                rowKind: 'unit'
+              },
+              disabled: false,
+              hidden: false,
+    +         parent: [Circular *12],
+    -         parent: [Circular *13],
+              style: {
+                setProperty: [Function: setProperty]
+              },
+              tag: 'tr'
+            },
+    +       <ref *23> Element [EventTarget] {
+    -       <ref *24> Element [EventTarget] {
+              Symbol(events.maxEventTargetListeners): 10,
+              Symbol(events.maxEventTargetListenersWarned): false,
+              Symbol(kEvents): undefined,
+              Symbol(kHandlers): undefined,
+    +         attributes: {},
+    -         attributes: {
+    -           'data-export-content-ignore': '',
+    -           'data-row-composer': ''
+    -         },
+              checked: false,
+              children: [
+    +           <ref *19> Element [EventTarget] {
+    -           <ref *23> Element [EventTarget] {
+                  Symbol(events.maxEventTargetListeners): 10,
+                  Symbol(events.maxEventTargetListenersWarned): false,
+    +             Symbol(kEvents): SafeMap(1) {
+    +               'click' => <ref *24> {
+    +                 next: Listener {
+    +                   callback: [Function (anonymous)],
+    +                   flags: 0,
+    +                   listener: [Function (anonymous)],
+    +                   next: undefined,
+    +                   previous: [Circular *24]
+    +                 },
+    +                 resistStopPropagation: false,
+    +                 size: 1
+    +               }
+    +             },
+    -             Symbol(kEvents): undefined,
+                  Symbol(kHandlers): undefined,
+                  attributes: {},
+                  checked: false,
+                  children: [
+    +               Element [EventTarget] {
+    -               <ref *22> Element [EventTarget] {
+                      Symbol(events.maxEventTargetListeners): 10,
+                      Symbol(events.maxEventTargetListenersWarned): false,
+    +                 Symbol(kEvents): SafeMap(1) {
+    +                   'change' => <ref *21> {
+    +                     next: <ref *20> Listener {
+    +                       callback: [Function (anonymous)],
+    +                       flags: 0,
+    +                       listener: [Function (anonymous)],
+    +                       next: Listener {
+    +                         callback: [Function (anonymous)],
+    +                         flags: 0,
+    +                         listener: [Function (anonymous)],
+    +                         next: undefined,
+    +                         previous: [Circular *20]
+    +                       },
+    +                       previous: [Circular *21]
+    +                     },
+    +                     resistStopPropagation: false,
+    +                     size: 2
+    +                   }
+    +                 },
+    -                 Symbol(kEvents): undefined,
+                      Symbol(kHandlers): undefined,
+                      attributes: {},
+    +                 checked: true,
+    +                 children: [],
+    +                 classList: {
+    +                   add: [Function: add],
+    +                   contains: [Function: contains],
+    +                   remove: [Function: remove],
+    +                   toggle: [Function: toggle]
+    +                 },
+    +                 dataset: {
+    +                   area: 'NCR',
+    +                   branch: 'HONDA MAKATI',
+    +                   brand: 'HONDA',
+    +                   composeType: 'registration',
+    +                   unitSelect: ''
+    +                 },
+    +                 disabled: false,
+    +                 hidden: false,
+    +                 parent: [Circular *19],
+    +                 style: {
+    +                   setProperty: [Function: setProperty]
+    +                 },
+    +                 tag: 'input',
+    +                 value: '3'
+    +               },
+    +               Element [EventTarget] {
+    +                 Symbol(events.maxEventTargetListeners): 10,
+    +                 Symbol(events.maxEventTargetListenersWarned): false,
+    +                 Symbol(kEvents): SafeMap(1) {
+    +                   'click' => <ref *22> {
+    +                     next: Listener {
+    +                       callback: [Function (anonymous)],
+    +                       flags: 0,
+    +                       listener: [Function (anonymous)],
+    +                       next: undefined,
+    +                       previous: [Circular *22]
+    -                 checked: false,
+    -                 children: [
+    -                   <ref *20> Element [EventTarget] {
+    -                     Symbol(events.maxEventTargetListeners): 10,
+    -                     Symbol(events.maxEventTargetListenersWarned): false,
+    -                     Symbol(kEvents): undefined,
+    -                     Symbol(kHandlers): undefined,
+    -                     attributes: {},
+    -                     checked: false,
+    -                     children: [
+    -                       Element [EventTarget] {
+    -                         Symbol(events.maxEventTargetListeners): 10,
+    -                         Symbol(events.maxEventTargetListenersWarned): false,
+    -                         Symbol(kEvents): SafeMap(1) {
+    -                           'click' => <ref *21> {
+    -                             next: Listener {
+    -                               callback: [Function: closeComposer],
+    -                               flags: 0,
+    -                               listener: [Function: closeComposer],
+    -                               next: undefined,
+    -                               previous: [Circular *21]
+    -                             },
+    -                             resistStopPropagation: false,
+    -                             size: 1
+    -                           }
+    -                         },
+    -                         Symbol(kHandlers): undefined,
+    -                         attributes: {},
+    -                         checked: false,
+    -                         children: [],
+    -                         classList: {
+    -                           add: [Function: add],
+    -                           contains: [Function: contains],
+    -                           remove: [Function: remove],
+    -                           toggle: [Function: toggle]
+    -                         },
+    -                         dataset: {
+    -                           cancelRequestComposer: ''
+    -                         },
+    -                         disabled: false,
+    -                         hidden: false,
+    -                         parent: [Circular *20],
+    -                         style: {
+    -                           setProperty: [Function: setProperty]
+    -                         },
+    -                         tag: 'a'
+    -                       },
+    -                       Element [EventTarget] {
+    -                         Symbol(events.maxEventTargetListeners): 10,
+    -                         Symbol(events.maxEventTargetListenersWarned): false,
+    -                         Symbol(kEvents): undefined,
+    -                         Symbol(kHandlers): undefined,
+    -                         attributes: {},
+    -                         checked: false,
+    -                         children: [],
+    -                         classList: {
+    -                           add: [Function: add],
+    -                           contains: [Function: contains],
+    -                           remove: [Function: remove],
+    -                           toggle: [Function: toggle]
+    -                         },
+    -                         dataset: {},
+    -                         disabled: false,
+    -                         focused: true,
+    -                         hidden: false,
+    -                         id: 'composerRequestedDate',
+    -                         parent: [Circular *20],
+    -                         style: {
+    -                           setProperty: [Function: setProperty]
+    -                         },
+    -                         tag: 'input',
+    -                         value: '2026-11-01'
+    -                       },
+    -                       Element [EventTarget] {
+    -                         Symbol(events.maxEventTargetListeners): 10,
+    -                         Symbol(events.maxEventTargetListenersWarned): false,
+    -                         Symbol(kEvents): undefined,
+    -                         Symbol(kHandlers): undefined,
+    -                         attributes: {},
+    -                         checked: false,
+    -                         children: [],
+    -                         classList: {
+    -                           add: [Function: add],
+    -                           contains: [Function: contains],
+    -                           remove: [Function: remove],
+    -                           toggle: [Function: toggle]
+    -                         },
+    -                         dataset: {},
+    -                         disabled: false,
+    -                         hidden: false,
+    -                         name: 'record_ids[]',
+    -                         parent: [Circular *20],
+    -                         style: {
+    -                           setProperty: [Function: setProperty]
+    -                         },
+    -                         tag: 'input',
+    -                         value: '1'
+    -                       },
+    -                       Element [EventTarget] {
+    -                         Symbol(events.maxEventTargetListeners): 10,
+    -                         Symbol(events.maxEventTargetListenersWarned): false,
+    -                         Symbol(kEvents): undefined,
+    -                         Symbol(kHandlers): undefined,
+    -                         attributes: {},
+    -                         checked: false,
+    -                         children: [],
+    -                         classList: {
+    -                           add: [Function: add],
+    -                           contains: [Function: contains],
+    -                           remove: [Function: remove],
+    -                           toggle: [Function: toggle]
+    -                         },
+    -                         dataset: {},
+    -                         disabled: false,
+    -                         hidden: false,
+    -                         name: 'record_ids[]',
+    -                         parent: [Circular *20],
+    -                         style: {
+    -                           setProperty: [Function: setProperty]
+    -                         },
+    -                         tag: 'input',
+    -                         value: '3'
+    -                       }
+    -                     ],
+    -                     classList: {
+    -                       add: [Function: add],
+    -                       contains: [Function: contains],
+    -                       remove: [Function: remove],
+    -                       toggle: [Function: toggle]
+                          },
+    +                     resistStopPropagation: false,
+    +                     size: 1
+    -                     dataset: {
+    -                       composeType: 'registration',
+    -                       requestComposer: ''
+    -                     },
+    -                     disabled: false,
+    -                     hidden: false,
+    -                     parent: [Circular *22],
+    -                     style: {
+    -                       setProperty: [Function: setProperty]
+    -                     },
+    -                     tag: 'form'
+                        }
+    +                 },
+    +                 Symbol(kHandlers): undefined,
+    +                 attributes: {
+    +                   'aria-expanded': 'false'
+    +                 },
+    +                 checked: false,
+    +                 children: [],
+    -                 ],
+                      classList: {
+                        add: [Function: add],
+                        contains: [Function: contains],
+                        remove: [Function: remove],
+                        toggle: [Function: toggle]
+                      },
+    +                 dataset: {
+    +                   composeRequest: '',
+    +                   composeType: 'registration'
+    +                 },
+    -                 className: 'unified-row-composer-content',
+    -                 dataset: {},
+                      disabled: false,
+                      hidden: false,
+    +                 href: 'http://localhost/lto?search=Customer&compose_record=3&compose_type=registration',
+    +                 parent: [Circular *19],
+    -                 parent: [Circular *23],
+                      style: {
+                        setProperty: [Function: setProperty]
+                      },
+    +                 tag: 'a'
+    -                 tag: 'div'
+                    }
+                  ],
+                  classList: {
+                    add: [Function: add],
+                    contains: [Function: contains],
+    ...
+                  },
+    +             className: '',
+    +             dataset: {
+    +               unitSelectionCell: ''
+    +             },
+    +             disabled: false,
+    +             hidden: false,
+    +             parent: [Circular *23],
+    +             style: {
+    +               setProperty: [Function: setProperty]
+    +             },
+    +             tag: 'td',
+    +             title: ''
+    +           },
+    +           Element [EventTarget] {
+    +             Symbol(events.maxEventTargetListeners): 10,
+    +             Symbol(events.maxEventTargetListenersWarned): false,
+    +             Symbol(kEvents): undefined,
+    +             Symbol(kHandlers): undefined,
+    +             attributes: {},
+    +             checked: false,
+    +             children: [],
+    +             classList: {
+    +               add: [Function: add],
+    +               contains: [Function: contains],
+    +               remove: [Function: remove],
+    +               toggle: [Function: toggle]
+    +             },
+    -             colSpan: 2,
+                  dataset: {},
+                  disabled: false,
+                  hidden: false,
+    +             parent: [Circular *23],
+    -             parent: [Circular *24],
+                  style: {
+                    setProperty: [Function: setProperty]
+                  },
+                  tag: 'td'
+                }
+    ...
+              },
+    +         className: 'rfp-selected-row',
+    -         className: 'unified-row-composer',
+              dataset: {
+    +           recordId: '3',
+    +           rowKind: 'unit'
+    -           exportContentIgnore: '',
+    -           rowComposer: ''
+              },
+              disabled: false,
+    +         hidden: false,
+    +         parent: [Circular *12],
+    -         hidden: true,
+    -         id: 'unitRequestComposer',
+    -         parent: [Circular *13],
+              style: {
+                setProperty: [Function: setProperty]
+              },
+              tag: 'tr'
+            },
+    +       [Circular *5]
+          ],
+          classList: {
+            add: [Function: add],
+            contains: [Function: contains],
+            remove: [Function: remove],
+    ...
+            children: [
+    +         [Circular *12]
+    -         [Circular *13]
+            ],
+            classList: {
+              add: [Function: add],
+              contains: [Function: contains],
+              remove: [Function: remove],
+    
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 100.3433
